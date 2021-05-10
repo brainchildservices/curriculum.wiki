@@ -1,6 +1,26 @@
 Welcome to the Brainchild School Syllabus
 
 
+We have Following different streams
+
+* [HTML](introduction.md) (2 days)
+    * [Jump Into HTML Straight Away](freecodecamp.md#html)
+    * [CSS Practicals](freecodecamp.md#css)
+    * [Create Your First HTML page](createhtmlpage.md)
+    * [Understanding Browsers](webbrowsers.md)
+    * [What are websites](website.md)
+
+* [Bootstrap](introduction.md) (3 days)
+    * [Bootstrap practicals](bootstrap.md#html)
+    * [Bootstrap Grid](bootstrap.md#css)
+    * [Bootstrap layouts](bootstrap.md)
+    * [bootstrap Components](bootstrap.md)
+    * [Bootstrap Excercises](bootstrap.md)
+
+
+
+
+
 * [Introduction](introduction.md)
     * [Hello world](introduction.md#hello-world)
     * [Program structure](introduction.md#program-structure)
