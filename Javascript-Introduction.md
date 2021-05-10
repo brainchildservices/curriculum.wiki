@@ -1,6 +1,6 @@
 PART 1
 # INTRODUCTION (30 Mins)
-## •	Basic Introduction to the language.
+## •	Basic Introduction to the language. [Basic-Introduction-to-the-language](Basic-Introduction-to-the-language)
 ## •	How to use JavaScript
 
 HELLO WORLD! (1 Hour)
