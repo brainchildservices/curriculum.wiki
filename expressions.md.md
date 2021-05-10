@@ -1,27 +1,27 @@
-C# Operator
+**C# Operator**
 
 Operators are used to perform operations on variables and values.
 
 https://dotnetfiddle.net/ksXJJo
 
-Basic Arithmetic Operators
+**Basic Arithmetic Operators**
 
 https://dotnetfiddle.net/UQEmab
 
-//Increment and Decrement operator
+**Increment and Decrement operator**
 
 https://dotnetfiddle.net/czEXLi
 
-//Difference between Increment and Decrement Operator
+**Difference between Increment and Decrement Operator**
 https://dotnetfiddle.net/pzQRjz
 
-//Assignment Operators
+**Assignment Operators**
 https://dotnetfiddle.net/Nhops1
 
-//Comparison Operators 
+**Comparison Operators **
 https://dotnetfiddle.net/kISXsB
 
-Logical Operators
+**Logical Operators**
 https://dotnetfiddle.net/ANhzwJ
 
 **What is a C# expressions?**
@@ -63,10 +63,10 @@ false                                 false                                false
 
 **What are Conditional logical operators?**
 
-![](https://brainchildservices.slack.com/files/U01Q62CT12P/F021KELS4CU/image.png)
+![](https://i.ibb.co/1LYHJWh/image-7.png)
 
 **What is the difference between Post and Pre increment operator?**
-![](https://files.slack.com/files-pri/T018TS0QG0Y-F0216GLLV3Q/image.png)
+![](https://i.ibb.co/4N9Gh94/image-6.png)
 
 Not done:
 Expression classifications
