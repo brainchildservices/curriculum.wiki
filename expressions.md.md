@@ -61,9 +61,8 @@ division : 10 / 5 evaluates to 2
 Modulo (Remainder) : 16 % 3 evaluates to 1
 
 **What are Logical operators?**
-Logical operators are used to perform logical operation such as and, or. Logical operators operates on boolean expressions (true and false) and returns boolean values. Logical operators are used in decision making and loops.
+Logical operators are used to perform logical operation such as and, or. Logical operators operates on boolean expressions (true and false) and returns boolean values. Logical operators are used in decision making and loops.  
                                        **C# Logical operators**
-***
 
 
 | Operand 1 | Operand 2 | OR (||) | AND (&&) |
