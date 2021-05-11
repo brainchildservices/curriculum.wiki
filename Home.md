@@ -63,6 +63,8 @@ We have Following different streams
     * [Boolean expressions](expressions.md#boolean-expressions)
 * [C# Math class](mathclass.md)
 
+* [C# Basic Input and Output](inputoutput.md)
+
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
