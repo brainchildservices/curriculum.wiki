@@ -61,6 +61,8 @@ We have Following different streams
     * [Assignment operators](expressions.md#assignment-operators)
     * [Constant expressions](expressions.md#constant-expressions)
     * [Boolean expressions](expressions.md#boolean-expressions)
+* [C# Math class](mathclass.md)
+
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
