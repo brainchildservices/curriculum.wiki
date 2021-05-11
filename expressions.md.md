@@ -44,6 +44,14 @@ Operator	Operator Name	         Description
 --	       Decrement	                Decrement value by 1
 !	   Logical Negation (Not)	Inverts the value of a boolean 
 
+| Operator	| Operator Name	        | Description                        |
+| --------------| ----------------------| -----------------------------------|
+| +             | Unary Plus	        | Leaves the sign of operand as it is|
+| -	        | Unary Minus           | Inverts the sign of operand        |
+| ++            | Increment             | Increment value by 1               |
+| --	        | Decrement	        | Decrement value by 1              |
+| !             | Logical Negation (Not)| Inverts the value of a boolean     |
+
 **What are Arithmetic operators?**
 Arithmetic operators are used to perform arithmetic operations such as addition, subtraction, multiplication, division, Modulo.
 Addition : 6 + 3 evaluates to 9
