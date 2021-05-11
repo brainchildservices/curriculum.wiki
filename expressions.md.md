@@ -99,6 +99,7 @@ Console.WriteLine(x > y);
 ```
 
 **C# - Conditional Operator / Ternary Operator ?:**
+https://www.youtube.com/watch?v=BAf6rB36v8I
 C# includes a decision-making operator ?: which is called the conditional operator or ternary operator. It is the short form of the if else conditions.  
 
 Syntax:  
