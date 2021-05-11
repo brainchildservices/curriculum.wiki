@@ -98,6 +98,14 @@ int y = 9;
 Console.WriteLine(x > y);
 ```
 
+**C# - Conditional Operator / Ternary Operator ?:**
+C# includes a decision-making operator ?: which is called the conditional operator or ternary operator. It is the short form of the if else conditions.  
+
+Syntax:  
+`datatype variable= comparison expression ? true_condtion : false_condtion;`
+https://dotnetfiddle.net/UkaQIj
+
+
 **_Assignment_**:
 * 1 Declare two double variables and assign values to them. Perform Basic Arithmetic Operations on the two numbers.
 * 2 Declare an integer variable and assign value to it. Perform pre increment on the number. Print the result. Perform post increment on the same variable and print the result.
@@ -110,8 +118,8 @@ Add 5 to the variable and store it to the same variable. Print ne w value of the
 Subtract 15 from the variable and store it to the same variable. Print new value of the variable.  
 Multiply variable by 5 and store it to the  same variable. Print ne w value of the variable.  
 Divide variable by 5 and store it to the same variable. Print new value of the variable.  
-Find the remainder when the variable is divided by 7 and store it to the same variable. Print new value of the variable.  
-
+Find the remainder when the variable is divided by 7 and store it to the same variable. Print new value of the variable.
+* 8 Using ternary operator assign grade to a student. Declare an integer mark and assign value to it. If mark is more than 90, assign grade A otherwise assign grade B. Print the grade received
 
 
 Not done:
