@@ -62,12 +62,13 @@ Modulo (Remainder) : 16 % 3 evaluates to 1
 
 **What are Logical operators?**
 Logical operators are used to perform logical operation such as and, or. Logical operators operates on boolean expressions (true and false) and returns boolean values. Logical operators are used in decision making and loops.
-                                        C# Logical operators
-Operand 1                    Operand 2                     OR (||)                     AND (&&)
-true                                  true                               true                         true
-true                                  false                               true                        false
-false                                 true                                true                         false
-false                                 false                                false                       false
+                                        ### C# Logical operators
+| Operand 1 |  Operand 2 |    OR (||)    |    AND (&&)   | 
+| ----------| -----------| --------------|---------------|
+| true      |    true    |    true       |     true      |                        
+| true      |    false   |    true       |     true      |                      
+| false     |    true    |    true       |     true      | 
+| false     |   false    |    false      |     true      |                      
 
 **What are Conditional logical operators?**
 
