@@ -75,11 +75,12 @@ Logical operators are used to perform logical operation such as and, or. Logical
 
 
 | Operand 1 | Operand 2 | OR (||) | AND (&&) |  
-|-----------|-----------|---------|----------|  
+|:---------:|:---------:|:-------:|:--------:|   
 | True      | True      | True    | True     |  
 | True      | False     | True    | False    |  
 | False     | True      | True    | False    |  
 | False     | False     | False   | False    |  
+
                       
 
 **What are Conditional logical operators?**
