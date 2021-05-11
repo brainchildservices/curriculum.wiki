@@ -122,9 +122,7 @@ Find the remainder when the variable is divided by 7 and store it to the same va
 * 8 Using ternary operator assign grade to a student. Declare an integer mark and assign value to it. If mark is more than 90, assign grade A otherwise assign grade B. Print the grade received
 
 
-Not done:
+Skipped:
 * Expression classifications
 * Primary expressions
-* Conditional operator
 * Constant expressions
-* What are Conditional operator?
