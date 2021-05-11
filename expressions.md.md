@@ -95,14 +95,14 @@ Logical operators are used to perform logical operation such as and, or. Logical
 * 2 Declare an integer variable and assign value to it. Perform pre increment on the number. Print the result. Perform post increment on the same variable and print the result.
 * 3 Declare an integer and assign value to it. Declare second integer and assign value to it using Pre decrement of first integer. Print the value of the second variable
 * 4 Declare an integer and assign value to it. Declare another integer of assign value to it using Post decrement of first integer. Print the value of the second variable
-* 5 Declare two integers x and y and assign values to them. Print true if x and y is between 20 and 100 using AND operator without using if condition.
-* 6 Declare two integers x and y and assign values to them. Print true if x or y is a positive integer using OR operator without using if condition.
-* 7 Declare an integer variable. Using Assignment Operators,
-*   Add 5 to the variable and store it to the same variable. Print ne w value of the variable.
-*   Subtract 15 from the variable and store it to the same variable. Print new value of the variable.
-*   Multiply variable by 5 and store it to the  same variable. Print ne w value of the variable.
-*   Divide variable by 5 and store it to the same variable. Print new value of the variable.
-*   Find the remainder when the variable is divided by 7 and store it to the same variable. Print new value of the variable.
+* 5 Declare two integers x and y and assign values to them. Print true/false based on if x and y is between 20 and 100 using AND operator
+* 6 Declare two integers x and y and assign values to them. Print true/false based on if x or y is a positive integer using OR operator
+* 7 Declare an integer variable. Using Assignment Operators,  
+Add 5 to the variable and store it to the same variable. Print ne w value of the variable.  
+Subtract 15 from the variable and store it to the same variable. Print new value of the variable.  
+Multiply variable by 5 and store it to the  same variable. Print ne w value of the variable.  
+Divide variable by 5 and store it to the same variable. Print new value of the variable.  
+Find the remainder when the variable is divided by 7 and store it to the same variable. Print new value of the variable.  
 
 
 
