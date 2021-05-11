@@ -91,10 +91,12 @@ Logical operators are used to perform logical operation such as and, or. Logical
 ![](https://i.ibb.co/4N9Gh94/image-6.png)
 
 **What is Boolean expression?**
-A Boolean expression is a C# expression that returns a Boolean value: True or False.
-`int x = 10;`
-`int y = 9;`
-`Console.WriteLine(x > y);`
+A Boolean expression is a C# expression that returns a Boolean value: True or False.  
+```
+int x = 10;
+int y = 9;
+Console.WriteLine(x > y);
+```
 
 **_Assignment_**:
 * 1 Declare two double variables and assign values to them. Perform Basic Arithmetic Operations on the two numbers.
