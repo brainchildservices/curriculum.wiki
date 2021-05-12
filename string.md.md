@@ -25,7 +25,7 @@ Q1. Write a program to store the following sentence to a string
 **_In honor of Nurses Week, show gratitude to those who take time to make sure we, and the people we love, are comfortable. They spend countless hours caring for us._**  
 Print the length of the string.  
 Print the 5th character of the string.  
-Print the 6th left last.
+Print the 6th character from last.
 Print the index of the letter g  
 Print the sentence in UpperCase  
 Print the sentence in LowerCase  
