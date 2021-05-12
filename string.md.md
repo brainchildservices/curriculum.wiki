@@ -6,6 +6,7 @@ What is String Length?
 What do you mean by String Concatenation?  
 
 What is String Interpolation?  
+
 Works with C# 6 and above  
 
 How to access each character of a string?  
@@ -30,6 +31,19 @@ Print the sentence in UpperCase
 Print the sentence in LowerCase  
 
 Q2. Write a program to store the name of a book(string), author of the book(string), price of the book(decimal), Number of copies sold(int), Year of release(int)
-Make string: The book, _**NameOfBook **_ was released in the year, _**ReleaseYear**_. The book was written by _**Author**_ .  _**Number_Of_Copies **_ copies of the book was sold at Rs. _**Price **_ per book.
+Make string: The book, _**NameOfBook**_ was released in the year, _**ReleaseYear**_. The book was written by _**Author**_ .  _**Number_Of_Copies**_ copies of the book was sold at Rs. _**Price**_ per book.
+Eg: The book, My Life was released in the year, 1998. The book was written by John Peters. 1990333 copies of the book was sold at Rs. 185 per book  
+
+Print the above string using:
+* String concatenation + operator  
+* String interpolation $  
+* String Format 
+
+Q3. Write a program to print the following paragraph using single Console.WriteLine() statement:   
+The dog, "Kevin" was sitting on a bench. As the wind picked up, John/James heard a rumbling sound from a distance.  
+ "It was the minister", Peter exclaimed.  
+They saw the sun set in the ocean and it was getting "darker" and "darker".
+
+
 
 
