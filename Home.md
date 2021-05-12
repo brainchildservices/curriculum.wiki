@@ -65,6 +65,8 @@ We have Following different streams
 
 * [C# Basic Input and Output](inputoutput.md)
 
+* [C# String](string.md)
+
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
