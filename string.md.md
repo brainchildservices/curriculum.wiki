@@ -3,19 +3,27 @@ What is C# String?
 
 What is String Length?  
 
-What do you mean by String Concatenation?  
+**What do you mean by String Concatenation?**  
 
-What is String Interpolation?  
+The + operator can be used between strings to combine them. This is called concatenation.
+![image](https://user-images.githubusercontent.com/46965212/118079916-ad7dad00-b3d6-11eb-8152-258649f3784d.png)
 
-Works with C# 6 and above  
 
-How to access each character of a string?  
+**What is String Interpolation?**  
+
+Another option of string concatenation, is string interpolation, which substitutes values of variables into placeholders in a string. Note that you do not have to worry about spaces, like with concatenation:  
+![image](https://user-images.githubusercontent.com/46965212/118079974-d00fc600-b3d6-11eb-88dd-7f40e3331156.png)
+
+**How to access each character of a string?**  
+
+You can access the characters in a string by referring to its index number inside square brackets [].  
+![image](https://user-images.githubusercontent.com/46965212/118080022-f33a7580-b3d6-11eb-9f6a-4765b9d7ac81.png)
 
 What are escape characters?  
 
 What is String.Format?  
 
-String.Format() method formats strings in a desired format by inserting objects and variables with specified space and alignments into another strings and literals. It is also often used to format strings into specific formats. 
+String.Format() method formats strings in a desired format by inserting objects and variables with specified space and alignments into another strings and literals. It is also often used to format strings into specific formats.  
 
 https://dotnetfiddle.net/2dBw4w
 
