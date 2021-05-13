@@ -17,7 +17,7 @@ We have Following different streams
     * [bootstrap Components](bootstrap.md)
     * [Bootstrap Excercises](bootstrap.md)
 
-* [JavaScript](introduction.md) (3 days)
+* [JavaScript](introduction.md) (1 week)
     * [Basic Introduction to the language](jsbasic.md#html)
     * [How to use JavaScript](jshowto.md#html)
 
