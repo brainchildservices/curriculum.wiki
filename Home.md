@@ -108,6 +108,8 @@ We have Following different streams
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
 
+JAVASCRIPT
+
 * [JavaScript](introduction.md) (1 week)
     * [Basic Introduction to the language](jsbasic.md#html)
     * [How to use JavaScript](jshowto.md#html)
