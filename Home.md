@@ -11,6 +11,38 @@ We have Following different streams
     * [What are websites](website.md)
 
 * [CSS](introduction.md) ()
+    * [CSS Introduction](cssintroduction.md) (1 day)
+        * [CSS Syntax](csssyntax.md#html)
+        * [CSS Comment](csscomment.md#html)
+
+    * [CSS How-To](howtousecss.md) (1 day)
+        * [Inline CSS](inlinecss.md#html)
+        * [Internal CSS](internalcss.md#html)
+        * [External CSS](externalcss.md#html)
+        * [Implementation of all with example](howtousecss.md#html) 
+
+    * [CSS Selectors](selectorscss.md) (1 day)
+        * [Element Selector](elementselector.md#html)
+        * [Id Selector](idselector.md#html)
+        * [Class Selector](classselector.md#html)
+        * [Implementation of all with example](selectorcss.md#html)
+
+    * [Font Styling](fontstyling.md) (1 day)
+        * [Font type](fonttype.md#html)
+        * [Color](color.md#html)
+        * [Weight](weight.md#html)
+        * [Size](size.md#html)
+        * [Alignment](alignment.md#html)
+        * [Case](case.md#html)
+        * [Line height](lineheight.md#html)
+
+    * [Float properties](floatproperties.md) ()
+
+    * [Box model](boxmodel.md) (half day)
+        * [Margin](margin.md#html)
+        * [Border](border.md#html)
+        * [Padding](padding.md#html)
+
 
 * [TOOLS](tools.md) ()
     * [Visual Studio Code](visualstudiocode.md) (1 week)
