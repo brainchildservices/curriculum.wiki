@@ -12,8 +12,8 @@ We have Following different streams
 
 2. [CSS](introduction.md) ()
     1. [CSS Introduction](cssintroduction.md) (2 hour)
-    2. [CSS Syntax](csssyntax.md#html)
-    3. [CSS Comment](csscomment.md#html)
+        * [CSS Syntax](csssyntax.md#html)
+        * [CSS Comment](csscomment.md#html)
 
     * [CSS How-To](howtousecss.md) (half day)
         * [Inline CSS](inlinecss.md#html)
