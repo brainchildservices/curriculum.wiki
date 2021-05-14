@@ -60,7 +60,7 @@ We have Following different streams
         * [How to Audit Your Website with DevTools Console](devtools.md#html)
 
 * [Bootstrap](introduction.md) (3 days)
-    * [Introduction](BSintroduction.md) (1 week)
+    * [Introduction](BSintroduction.md) 
         * [what is bootstrap](whatBS.md#html)
         * [why using bootstrap](whyBS.md#html)
         * [Explain a basic bootstrap template](basicexampleBS.md#html)
