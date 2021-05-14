@@ -10,12 +10,28 @@ We have Following different streams
     * [Understanding Browsers](webbrowsers.md)
     * [What are websites](website.md)
 
+* [CSS](introduction.md) ()
+
+* [TOOLS](tools.md) ()
+    * [Visual Studio Code](visualstudiocode.md) (1 week)
+        * [Installation](visualstudiocode.md#html)
+        * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
+    * [Dev Tools](devtools.md) (1 week)
+        * [Introduction(Test for different resolution, Network Tab, CSS property instruction)](devtools.md#html)
+        * [How to Access?](devtools.md#html)
+        * [How using for Website Diagnosis](devtools.md#html)
+        * [How Perform Live Edits to a Webpage](devtools.md#html)
+        * [How Debug JavaScript Code with the DevTools Console](devtools.md#html)
+        * [How to Audit Your Website with DevTools Console](devtools.md#html)
+
 * [Bootstrap](introduction.md) (3 days)
     * [Bootstrap practicals](bootstrap.md#html)
     * [Bootstrap Grid](bootstrap.md#css)
     * [Bootstrap layouts](bootstrap.md)
     * [bootstrap Components](bootstrap.md)
     * [Bootstrap Excercises](bootstrap.md)
+
+* [TROUBLESHOOTING](troubleshooting.md) ()
 
 * [JavaScript](introduction.md) (1 week)
     * [Basic Introduction to the language](jsbasic.md#html)
@@ -72,6 +88,8 @@ We have Following different streams
     * [Do Not Declare Strings, Numbers and Booleans as Objects, Why?](jsobjects.md#html)
     * [Default Value?](jsobjects.md#html)
     * [Complicated Exercise.](jsobjects.md#html)
+
+* [DEBUGGING](debugging.md) ()
 
 
 
