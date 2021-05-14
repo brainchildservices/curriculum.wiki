@@ -10,10 +10,10 @@ We have Following different streams
     4. [Understanding Browsers](webbrowsers.md)
     5. [What are websites](website.md)
 
-* [CSS](introduction.md) ()
-    * [CSS Introduction](cssintroduction.md) (2 hour)
-        * [CSS Syntax](csssyntax.md#html)
-        * [CSS Comment](csscomment.md#html)
+2. [CSS](introduction.md) ()
+    11. [CSS Introduction](cssintroduction.md) (2 hour)
+    22. [CSS Syntax](csssyntax.md#html)
+    33. [CSS Comment](csscomment.md#html)
 
     * [CSS How-To](howtousecss.md) (half day)
         * [Inline CSS](inlinecss.md#html)
