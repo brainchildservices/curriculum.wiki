@@ -11,17 +11,17 @@ We have Following different streams
     * [What are websites](website.md)
 
 * [CSS](introduction.md) ()
-    * [CSS Introduction](cssintroduction.md) (1 day)
+    * [CSS Introduction](cssintroduction.md) (2 hour)
         * [CSS Syntax](csssyntax.md#html)
         * [CSS Comment](csscomment.md#html)
 
-    * [CSS How-To](howtousecss.md) (1 day)
+    * [CSS How-To](howtousecss.md) (half day)
         * [Inline CSS](inlinecss.md#html)
         * [Internal CSS](internalcss.md#html)
         * [External CSS](externalcss.md#html)
         * [Implementation of all with example](howtousecss.md#html) 
 
-    * [CSS Selectors](selectorscss.md) (1 day)
+    * [CSS Selectors](selectorscss.md) (half day)
         * [Element Selector](elementselector.md#html)
         * [Id Selector](idselector.md#html)
         * [Class Selector](classselector.md#html)
@@ -35,6 +35,7 @@ We have Following different streams
         * [Alignment](alignment.md#html)
         * [Case](case.md#html)
         * [Line height](lineheight.md#html)
+        * [Implementation of all with example](fontstyling.md#html)
 
     * [Float properties](floatproperties.md) ()
 
