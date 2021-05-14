@@ -4,8 +4,8 @@ Welcome to the Brainchild School Syllabus
 We have Following different streams
 
 1. [HTML](introduction.md) (2 days)
-    1. * [Jump Into HTML Straight Away](freecodecamp.md#html)
-1.     * [CSS Practicals](freecodecamp.md#css)
+    1. [Jump Into HTML Straight Away](freecodecamp.md#html)
+    2. [CSS Practicals](freecodecamp.md#css)
 1.     * [Create Your First HTML page](createhtmlpage.md)
 1.     * [Understanding Browsers](webbrowsers.md)
 1.     * [What are websites](website.md)
