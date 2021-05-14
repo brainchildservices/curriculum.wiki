@@ -9,6 +9,8 @@ We have Following different streams
     3. [Create Your First HTML page](createhtmlpage.md)
     4. [Understanding Browsers](webbrowsers.md)
     5. [What are websites](website.md)
+001. JAVASCRIPT
+    a. [JavaScript](introduction.md) (1 week)
 
 2. [CSS](introduction.md) ()
     1. [CSS Introduction](cssintroduction.md) (2 hour)
