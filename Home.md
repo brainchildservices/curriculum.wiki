@@ -11,7 +11,7 @@ We have Following different streams
 
 2. [CSS](introduction.md) ()
     * HC005BSL - [CSS Practicals](freecodecamp.md#css) 
-    * HC006ASL - [Revision of CSS Basics](HC006ASL.md)
+    * HC006AID - [Revision of CSS Basics](HC006AID.md)
     
     * [Float properties](floatproperties.md) ()
 
