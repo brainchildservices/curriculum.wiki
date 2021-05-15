@@ -5,14 +5,14 @@ design a simple html page with skills and html table  as following contents
 *below section should be converted to heading and and unordered list in HTML*
 
 SUMMARY 
-1+ years of experience as software engineer trainee at Brainchild Didactics
-Good Exposure to working as a Full Stack developer in designing, developing and 
-testing n-Tier Client/Server Web based Applications using Microsoft .Net Core Framework and SQL Server 
-with Agile Development Methodology. 
-Self-motivated team player with a passion for solving analytical problems and thirst for new technologies
+1+ years of experience as software engineer trainee at Brainchild Didactics  
+Good Exposure to working as a Full Stack developer in designing, developing and   
+testing n-Tier Client/Server Web based Applications using Microsoft .Net Core Framework and SQL Server  
+with Agile Development Methodology.  
+Self-motivated team player with a passion for solving analytical problems and thirst for new technologies  
 Expertise in Microsoft Technologies like C#, ASP.NET Core 3.0 and .NET 5, ASPT.NET Core MVC, Entity 
-Framework core, ADO.Net, Dapper, SQL Server, We API, RESTful Services, IIS 7, Azure Cloud.
-Exposure to working with a team of 10 members, code reviews and project discussions, resolve technical issues and mentoring.
+Framework core, ADO.Net, Dapper, SQL Server, We API, RESTful Services, IIS 7, Azure Cloud.  
+Exposure to working with a team of 10 members, code reviews and project discussions, resolve technical issues and mentoring.  
 
 
 *below section should be converted to heading and and unordered list in HTML*
@@ -29,7 +29,7 @@ TDD
 Experience in enforcing quality using code 
 reviews
 
-Below section should be converted to a html table with two columns. Right section should be first column and second section should be next column
+Below section should be converted to a html table with two columns. first section should be first column and second section should be next column
 
 MICROSOFT TECHNOLOGIES | C#, .NET FRAMEWORK, ASP.NET CORE, ASP.NET MVC, 
 RAZOR PAGES, ADO.NET, ENTITY FRAMEWORK, 
