@@ -4,45 +4,15 @@ Welcome to the Brainchild School Syllabus
 We have Following different streams
 
 1. [HTML]() (2 days)
-  * HT001AID - [What are websites](HT001AID-introduction.md)
+   * HT001AID - [What are websites](HT001AID-introduction.md)
    * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)
-   * HT003APT - [Design a simple HTML page with your image and decription](freecodecamp.md#html) https://bootstrapmade.com/demo/MyResume/
-   * HT004APT - [Design a simple HTML page with your image and decription](HT004APT.md#html) https://bootstrapmade.com/demo/MyResume/
-
-    1. [Jump Into HTML Straight Away](freecodecamp.md#html)
-    2. [CSS Practicals](freecodecamp.md#css)
-    3. [Create Your First HTML page](createhtmlpage.md)
-    4. [Understanding Browsers](webbrowsers.md)
-    5. [What are websites](website.md)
-
+   * HT003APT - [Design a simple HTML page with your image and decription](HT004APT.md) https://bootstrapmade.com/demo/MyResume/
+   * HT004APT - [Design a simple HTML page with portfolio contents](HT004APT.md)
 
 2. [CSS](introduction.md) ()
-    1. [CSS Introduction](cssintroduction.md) (2 hour)
-        * [CSS Syntax](csssyntax.md#html)
-        * [CSS Comment](csscomment.md#html)
-
-    * [CSS How-To](howtousecss.md) (half day)
-        * [Inline CSS](inlinecss.md#html)
-        * [Internal CSS](internalcss.md#html)
-        * [External CSS](externalcss.md#html)
-        * [Implementation of all with example](howtousecss.md#html) 
-
-    * [CSS Selectors](selectorscss.md) (half day)
-        * [Element Selector](elementselector.md#html)
-        * [Id Selector](idselector.md#html)
-        * [Class Selector](classselector.md#html)
-        * [Implementation of all with example](selectorcss.md#html)
-
-    * [Font Styling](fontstyling.md) (1 day)
-        * [Font type](fonttype.md#html)
-        * [Color](color.md#html)
-        * [Weight](weight.md#html)
-        * [Size](size.md#html)
-        * [Alignment](alignment.md#html)
-        * [Case](case.md#html)
-        * [Line height](lineheight.md#html)
-        * [Implementation of all with example](fontstyling.md#html)
-
+    * HC005BSL - [CSS Practicals](freecodecamp.md#css) 
+    * HC002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)
+    
     * [Float properties](floatproperties.md) ()
 
     * [Box model](boxmodel.md) (half day)
