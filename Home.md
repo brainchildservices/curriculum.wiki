@@ -3,16 +3,27 @@ Welcome to the Brainchild School Syllabus
 
 We have Following different streams
 
+[Orientation](Orientation.md) 
+
+
+
 1. [HTML]() (2 days)
-   * HT001AID - [What are websites](HTMLintroduction.md)
-   * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)
-   * HT003APT - [Design a simple HTML page with your image and decription](HT003APT.md) 
-   * HT004APT - [Design a simple HTML page with portfolio contents](HT004APT.md)
+   * HT001AID - [What are websites](HTMLintroduction.md) 
+   * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)  
+   * HT003APT - [Design a simple HTML page with your image and description](HT003APT.md) 
+   * HT004APT - [Design HTML page with portfolio contents](HT004APT.md)
+   * HT005ACH - attempt challenge https://onecompiler.com/challenges/3wcemy788/html-basics-challenge
+   * HT006ALC - (Live Coding) create a folder, inside simple html page in vscode, integrate above task into single file.
 
 2. [CSS](introduction.md) ()
     * HC005BSL - [CSS Practicals](freecodecamp.md#css) 
     * HC006AID - [Revision of CSS Basics](HC006AID.md)
-    
+     SL Freecodecamp
+ PT Image and description add CSS 
+Onecompiler.com
+ PT skills and summary add CSS (vscode)
+Onecompiler.com
+
     * [Float properties](floatproperties.md) ()
 
     * [Box model](boxmodel.md) (half day)
@@ -21,7 +32,13 @@ We have Following different streams
         * [Padding](padding.md#html)
 
 
-* [TOOLS](tools.md) ()
+* [TOOLS](tools.md) 
+  ID Vs code introduction
+  ID Git and version control
+  ID GitHub login
+  PT - create a repository locally and push to GitHub repo. Onecompiler.com
+
+
     * [Visual Studio Code](visualstudiocode.md) (1 week)
         * [Installation](visualstudiocode.md#html)
         * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
