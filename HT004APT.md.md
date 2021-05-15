@@ -34,13 +34,21 @@ Below section should be converted to a html table with two columns. Right sectio
 MICROSOFT TECHNOLOGIES | C#, .NET FRAMEWORK, ASP.NET CORE, ASP.NET MVC, 
 RAZOR PAGES, ADO.NET, ENTITY FRAMEWORK, 
 DAPPER, ASP.NET CORE WEB API, ISS
+
 FRONT END TECHNOLOGIES |  HTML5, CSS3, JavaScript, JQuery, Bootstrap, AJAX, XML, 
 JSON
+
 TOOLS & PROCESSES | Scrum/ Kanban, Cluhouse.io, GitHub Project Management
+
 PROTOCOLS Open API/Swagger, HTTP
+
 DATABASES | SQL Server, PostgreSQL
+
 IDE | Visual Studio Code, Microsoft Visual Studio,SSMS
+
 CLOUD COMPUTING | Azure
+
 VERSION CONTROL | GIT,Github
+
 WEB SERVICES | RESTful API
 
