@@ -6,7 +6,7 @@ We have Following different streams
 1. [HTML]() (2 days)
    * HT001AID - [What are websites](HT001AID-introduction.md)
    * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)
-   * HT003APT - [Design a simple HTML page with your image and decription](HT004APT.md) https://bootstrapmade.com/demo/MyResume/
+   * HT003APT - [Design a simple HTML page with your image and decription](HT003APT.md) 
    * HT004APT - [Design a simple HTML page with portfolio contents](HT004APT.md)
 
 2. [CSS](introduction.md) ()
