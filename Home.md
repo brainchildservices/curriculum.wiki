@@ -16,32 +16,25 @@ We have Following different streams
    * HT006ALC - (Live Coding) create a folder, inside simple html page in vscode, integrate above task into single file.
 
 2. [CSS](introduction.md) ()
-    * HC005BSL - [CSS Practicals](freecodecamp.md#css) 
-    * HC006AID - [Revision of CSS Basics](HC006AID.md)
-     SL Freecodecamp
- PT Image and description add CSS 
-Onecompiler.com
- PT skills and summary add CSS (vscode)
-Onecompiler.com
-
-    * [Float properties](floatproperties.md) ()
-
-    * [Box model](boxmodel.md) (half day)
+    * HC007BSL - [CSS Practicals](freecodecamp.md#css) 
+    * TL008AID - [Browser Developer Toolbar introduction](devtoolbar.md#css)
+    * HC009AID - [Revision of CSS Basics](cssrevision.md) 
+    * HC010APT - [adding CSS HT003APT -Image and description  ](addingCSSHT003APT.md)  Onecompiler.com
+    * HC011APT - [adding css to HT004APT skills and summary](addingCSSHT004APT.md) Onecompiler.com
+    * HC012BSL - [Float properties](floatproperties.md) video link
+    * HC013AID - [Box model](boxmodel.md) 2
         * [Margin](margin.md#html)
         * [Border](border.md#html)
         * [Padding](padding.md#html)
-
-
 * [TOOLS](tools.md) 
-  ID Vs code introduction
-  ID Git and version control
-  ID GitHub login
-  PT - create a repository locally and push to GitHub repo. Onecompiler.com
+   * TL013AID - [VS code introduction](vscodeintroduction.md) 1.5
+           * [Visual Studio Code](visualstudiocode.md) (1 week)
+              * [Installation](visualstudiocode.md#html)
+              * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
+   * TL014AID - [Git and version control](gitandversioncontrol.md)  1.5
+   * TL015APT - [create a repository locally and push to GitHub repo](vscodeintroduction.md) 
 
-
-    * [Visual Studio Code](visualstudiocode.md) (1 week)
-        * [Installation](visualstudiocode.md#html)
-        * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
+ 
     * [Dev Tools](devtools.md) (1 week)
         * [Introduction(Test for different resolution, Network Tab, CSS property instruction)](devtools.md#html)
         * [How to Access?](devtools.md#html)
