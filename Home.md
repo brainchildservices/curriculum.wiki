@@ -188,6 +188,8 @@ JAVASCRIPT
       using these debugging tips
 
 
+[ACTIVITIES](activities.md)
+    * Image puzzle team game
 
 
 * [C# Introduction](introduction.md)
