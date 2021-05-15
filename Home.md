@@ -176,16 +176,15 @@ JAVASCRIPT
     * [Complicated Exercise.](jsobjects.md#html)
 
 * [DEBUGGING](debugging.md) ()
-    * Debug given CSS
-    * Edit the source code directly 
-      from chrome
-    * Debug JS using VS Code
-    * Debug JS using vs code 
-      extension chrome debugger
-    * Debug your C# code and inspect 
-      variables using VS code
-    * Inspect your code thoroughly 
-      using these debugging tips
+    * [Debug given CSS](debugging.md#html)
+    * [Edit the source code directly 
+      from chrome](debugging.md#html)
+    * [Debug JS using VS Code] (debugging.md#html)
+    * [Debug JS using vs code 
+      extension chrome debugger] (debugging.md#html)
+    * [Debug your C# code and inspect variables using VS code] (debugging.md#html)
+    * [Inspect your code thoroughly 
+      using these debugging tips] (debugging.md#html)
 
 
 [ACTIVITIES](activities.md)
