@@ -187,8 +187,8 @@ JAVASCRIPT
       using these debugging tips](debugging.md#html)
 
 
-[ACTIVITIES](activities.md)
-    * Image puzzle team game
+* [ACTIVITIES](activities.md)
+    * [Image puzzle team game](puzzle.md#html)
 
 
 * [C# Introduction](introduction.md)
