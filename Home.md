@@ -107,14 +107,14 @@ We have Following different streams
     * [Bootstrap Excercises](bootstrap.md)
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
-    * Validate your HTML code
-    * Do your CSS validation
-    * Examine and edit your webpage 
-      through box mode
-    * Check why your content is not 
-      aligned correctly
-    * Analyze and format given code 
-      for syntax errors
+    * [Validate your HTML code](troubleshooting.md#html)
+    * [Do your CSS validation](troubleshooting.md#html)
+    * [Examine and edit your webpage 
+      through box mode](troubleshooting.md#html)
+    * [Check why your content is not 
+      aligned correctly](troubleshooting.md#html)
+    * [Analyze and format given code 
+      for syntax errors](troubleshooting.md#html)
 
 
 JAVASCRIPT
