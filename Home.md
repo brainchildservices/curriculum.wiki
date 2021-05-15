@@ -4,7 +4,11 @@ Welcome to the Brainchild School Syllabus
 We have Following different streams
 
 1. [HTML]() (2 days)
-    * HT001AID - [introduction.md](HT001AID-introduction.md),.m
+  * HT001AID - [What are websites](HT001AID-introduction.md)
+   * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)
+   * HT003APT - [Design a simple HTML page with your image and decription](freecodecamp.md#html) https://bootstrapmade.com/demo/MyResume/
+   * HT004APT - [Design a simple HTML page with your image and decription](HT004APT.md#html) https://bootstrapmade.com/demo/MyResume/
+
     1. [Jump Into HTML Straight Away](freecodecamp.md#html)
     2. [CSS Practicals](freecodecamp.md#css)
     3. [Create Your First HTML page](createhtmlpage.md)
