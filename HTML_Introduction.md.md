@@ -35,5 +35,24 @@ WHAT IS A SEARCH ENGINE
         - Search engine : is a website that helps people find web pages from other websites.
 
 * UI/UX
+UI DESIGN 
+    - User interface design is a purely digital practice. It considers all the visual,
+        interactive elements of a product interface—including buttons, icons, spacing, 
+        typography, color schemes, and responsive design.
+    - The goal of UI design is to visually guide the user through a product’s interface.
+        It’s all about creating an intuitive experience that doesn’t require the user to think too much!
+
+UX DESIGN 
+    - User experience design is the process of developing and improving the quality of interaction
+        between a user and all facets of a company.
+    - UX design is NOT about visuals; it focuses on the overall feel of the experience.
+
 * sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. ) 
+These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
+Sure you can add colors to the milestones in our path.
+    - https://jeriebentoadvocates.com/
+    - brainchildschool.com
+    - brainchildservices.com
+    - planshub.in
+
 * market opportunity ( Salary rate project, Scope, Future) 
