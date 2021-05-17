@@ -69,3 +69,16 @@ Sure you can add colors to the milestones in our path.
     - planshub.in
 
 * **market opportunity ( Salary rate project, Scope, Future)** 
+
+    - Full-stack development is one of the milestones in the field of advanced technology. 
+      It’s also the most demanding professions around the world. 
+      In the past 1 year, there has been an increase of over 30% of jobs for full-stack developers in India.
+
+    - Are you thinking if full stack developers are in demand? Or what’s the scope of full-stack development in 2020? 
+      As mentioned earlier, A full-stack developer’s career is the most demanding and fulfilling one.
+      It involves a combination of work at the front-end and back-end to build website applications. 
+
+    - You’ll be glad to know that full-stack development jobs are considered one of the highest paying jobs in India. 
+      This is primarily because of its demand and the lack of skilled professionals in this domain. On average, 
+      a full-stack developer in India earns INR 9.24 LPA. The pay varies depending on experience, job location, 
+      company size, etc. An experienced full-stack developer can earn INR 16 LPA, and a fresher can expect minimum INR 5–6 LPA to start with.
