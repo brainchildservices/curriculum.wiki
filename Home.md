@@ -222,9 +222,9 @@ JAVASCRIPT
 
 * [C# String](string.md)  
 
-* [C# Conditions and If Statements](C#if.md)
+* [C# Conditions and If Statements](Cif.md)
 
-* [C# Switch](C#Switch.md)
+* [C# Switch](CSwitch.md)
 
 
 * [Statements](statements.md)
