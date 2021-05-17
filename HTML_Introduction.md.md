@@ -38,11 +38,11 @@ WHAT IS A WEB BROWSER
     - "A web browser, or simply 'browser,' is an application used to access and view websites. Common web browsers include Microsoft Edge, Internet     Explorer, Google Chrome, Mozilla Firefox, and Apple Safari. 
       The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
 
-HTML 
-    - Hyper Text Markup Language
-    - Standard Markup Language for creating webpages
-    - Structure of a Web page
-    - HTML Elements tell how to display content
+HTML
+   - Hyper Text Markup Language
+   - Standard Markup Language for creating webpages
+   - Structure of a Web page
+   - HTML Elements tell how to display content
 
 * **UI/UX**
 
