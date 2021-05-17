@@ -10,3 +10,5 @@ CREATE A SIMPLE HTML PAGE WITH YOUR PHOTO AND SELF DESCRIPTION
        in passport size( photo should not have to be passport photo but only size)
 2. Text content should be added below your photo image . 
        The content need to be your self introduction that can be put in your biodata/resume.
+3. Use any of this code editors for your task
+   - https://codepen.io/BrainchildSchool/pens/
