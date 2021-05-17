@@ -224,6 +224,9 @@ JAVASCRIPT
 
 * [C# Conditions and If Statements](C#if.md)
 
+* [C# Switch](C#Switch.md)
+
+
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
