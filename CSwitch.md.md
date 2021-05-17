@@ -8,11 +8,34 @@ We use a switch statement instead of if-else statements because if-else statemen
 break statement is used to exit from the switch statement.
 goto statement can be used to go to a different case of the switch statement.
 
+![image](https://user-images.githubusercontent.com/46965212/118484444-daaec000-b734-11eb-8999-c4b5b3e27af4.png)
+
 Example 1: Expression with integer  
 https://dotnetfiddle.net/LbJpOA
 
 Example 2: Expression with string  
 https://dotnetfiddle.net/on5aZp
 
-Example 2: When same case can have multiple answers  
+Example 3: Switch statement with grouped cases
 https://dotnetfiddle.net/8yLXIw
+
+Exercise:
+Q7: Write a program to take a weekday number from the user and accordingly print the day of the week.
+Test Data :
+Enter a weekday number: 5
+Expected Output :
+Its Thursday.
+
+Q2: Write a program to take a month number from the user and accordingly print the month of the year.
+Test Data :
+Enter a month number: 3
+Expected Output :
+Its March.
+
+Q3: Write a program that takes 2 numbers from the user. Next the user is asked to enter any of the arithmetic operator(+,-,*,/). Based on the arithmetic operator entered the user should be displayed the result of number1 operator number 2
+Test Data:
+Enter number 1: 10
+Enter number 2: 5
+Enter arithmetic operator: /
+Expected Output :
+The quotient of 10 divided by 5 is 2
