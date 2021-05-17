@@ -58,7 +58,7 @@ UX DESIGN
         between a user and all facets of a company.
     - UX design is NOT about visuals; it focuses on the overall feel of the experience.
 
-* **sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. ) **
+* **sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. )**
 
 These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
 Sure you can add colors to the milestones in our path.
