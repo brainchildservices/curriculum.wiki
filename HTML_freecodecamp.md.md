@@ -10,5 +10,5 @@ FREECODECAMP
 LOGIN TO CODE
    - https://www.freecodecamp.org/
 
-START YOUR CODING WITH HTML
+START YOUR CODING WITH HTML(1 DAY)
    - https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
