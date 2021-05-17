@@ -39,3 +39,17 @@ Enter number 2: 5
 Enter arithmetic operator: /
 Expected Output :
 The quotient of 10 divided by 5 is 2
+
+Q4: Write a program to enter month number and print number of days in month. (Use Switch statement with grouped cases)  
+Test Data:  
+Enter a number: 1  
+Expected Output :  
+31 days  
+
+Q5: Write a program to create calculator using switch Statement
+Test Data:  
+Enter first integer: 10  
+Enter the operand (+, -, *, /): *  
+Enter first integer: 20  
+Expected Output :  
+10*20=200
