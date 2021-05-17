@@ -34,6 +34,16 @@ WHAT IS A SEARCH ENGINE
         - Browser : is a piece of software that retrieves and displays web pages
         - Search engine : is a website that helps people find web pages from other websites.
 
+WHAT IS A WEB BROWSER 
+    - "A web browser, or simply 'browser,' is an application used to access and view websites. Common web browsers include Microsoft Edge, Internet     Explorer, Google Chrome, Mozilla Firefox, and Apple Safari. 
+      The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
+
+HTML 
+    - Hyper Text Markup Language
+    - Standard Markup Language for creating webpages
+    - Structure of a Web page
+    - HTML Elements tell how to display content
+
 * UI/UX
 
 UI DESIGN 
@@ -49,6 +59,7 @@ UX DESIGN
     - UX design is NOT about visuals; it focuses on the overall feel of the experience.
 
 * sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. ) 
+
 These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
 Sure you can add colors to the milestones in our path.
     - https://jeriebentoadvocates.com/
