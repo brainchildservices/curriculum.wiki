@@ -10,7 +10,7 @@ We have Following different streams
 1. [HTML]() (2 days)
    * HT001AID - [What are websites](HTML_Introduction.md) 
    * HT002ASL - [Jump Into HTML Straight Away](freecodecamp.md#html)  
-   * HT003APT - [Design a simple HTML page with your image and description](HT003APT.md) 
+   * HT003APT - [Design a simple HTML page with your image and description](HTMLpage_image_description.md) 
    * HT004APT - [Design HTML page with portfolio contents](HT004APT.md)
    * HT005ACH - attempt challenge https://onecompiler.com/challenges/3wcemy788/html-basics-challenge
    * HT006ALC - (Live Coding) create a folder, inside simple html page in vscode, integrate above task into single file.
