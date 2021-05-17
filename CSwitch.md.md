@@ -52,4 +52,4 @@ Enter first integer: 10
 Enter the operand (+, -, *, /): *  
 Enter first integer: 20  
 Expected Output :  
-10*20=200
+10 * 20=200
