@@ -39,10 +39,10 @@ WHAT IS A WEB BROWSER
       The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
 
 HTML
-   - Hyper Text Markup Language
-   - Standard Markup Language for creating webpages
-   - Structure of a Web page
-   - HTML Elements tell how to display content
+ - Hyper Text Markup Language
+ - Standard Markup Language for creating webpages
+ - Structure of a Web page
+ - HTML Elements tell how to display content
 
 * **UI/UX**
 
