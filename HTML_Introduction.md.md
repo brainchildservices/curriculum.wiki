@@ -1,4 +1,4 @@
-*  What is internet, websites, browsers
+*  **What is internet, websites, browsers**
      
 WHAT IS INTERNET
     - The Internet is a vast network that connects computers all over the world. 
@@ -44,7 +44,7 @@ HTML
     - Structure of a Web page
     - HTML Elements tell how to display content
 
-* UI/UX
+* **UI/UX**
 
 UI DESIGN 
     - User interface design is a purely digital practice. It considers all the visual,
@@ -58,7 +58,7 @@ UX DESIGN
         between a user and all facets of a company.
     - UX design is NOT about visuals; it focuses on the overall feel of the experience.
 
-* sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. ) 
+* **sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. ) **
 
 These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
 Sure you can add colors to the milestones in our path.
@@ -67,4 +67,4 @@ Sure you can add colors to the milestones in our path.
     - brainchildservices.com
     - planshub.in
 
-* market opportunity ( Salary rate project, Scope, Future) 
+* **market opportunity ( Salary rate project, Scope, Future)** 
