@@ -102,5 +102,20 @@ Enter arithmetic operator: /
 Expected Output :  
 The quotient of 10 divided by 5 is 2  
 
+Q11. C# program to check whether a character is alphabet, digit or special character.  
+Test Data:  
+Enter a character: 3  
+Expected Output :   
+3 is a digit  
+
+Q12. Write a program to enter month number and print number of days in month.  
+Test Data:  
+Enter a number: 1  
+Expected Output :    
+31 days  
+
+
+
+
 
 
