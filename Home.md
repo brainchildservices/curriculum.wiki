@@ -220,7 +220,9 @@ JAVASCRIPT
 
 * [C# Basic Input and Output](inputoutput.md)
 
-* [C# String](string.md)
+* [C# String](string.md)  
+
+* [C# Conditions and If Statements](C#if.md)
 
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
