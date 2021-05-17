@@ -13,7 +13,7 @@ We have Following different streams
    * HT003APT - [Design a simple HTML page with your image and description](HTMLpage_image_description.md) 
    * HT004APT - [Design HTML page with portfolio contents](HTMLpage_portfolio.md)
    * HT005ACH - [Test your HTML coding skill.](HTML_challenge.md)
-   * HT006ALC - [HTML Live Coding](HTML_live_coding.md) 
+   * HT006ALC - [HTML Live Coding](HTML_live_coding.md#html) 
 
 2. [CSS](introduction.md) ()
     * HC007BSL - [CSS Practicals](freecodecamp.md#css) 
