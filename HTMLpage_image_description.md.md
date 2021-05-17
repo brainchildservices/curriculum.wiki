@@ -5,7 +5,8 @@ https://codepen.io/BrainchildSchool/pen/NWprWxB
 2. Content below photo should be thie rself introduction which they should put on thier biodata /resume
 
 CREATE A SIMPLE HTML PAGE WITH YOUR PHOTO AND SELF DESCRIPTION 
-    1. Your photo should be professional. It should not exceed a size of 100 mb 
+
+1. Your photo should be professional. It should not exceed a size of 100 mb 
        in passport size( photo should not have to be passport photo but only size)
-    2. Text content should be added below your photo image . 
+2. Text content should be added below your photo image . 
        The content need to be your self introduction that can be put in your biodata/resume.
