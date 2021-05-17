@@ -35,6 +35,7 @@ WHAT IS A SEARCH ENGINE
         - Search engine : is a website that helps people find web pages from other websites.
 
 * UI/UX
+
 UI DESIGN 
     - User interface design is a purely digital practice. It considers all the visual,
         interactive elements of a product interface—including buttons, icons, spacing, 
