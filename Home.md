@@ -22,7 +22,7 @@ We have Following different streams
     * HC010APT - [adding CSS HT003APT -Image and description  ](addingCSS_HT003APT.md)  Onecompiler.com
     * HC011APT - [adding CSS to HT004APT skills and summary](addingCSS_HT004APT.md) Onecompiler.com
     * HC012BSL - [Float properties](floatproperties.md) video link
-    * HC013AID - [Box model](boxmodel.md) 2
+    * HC013AID - [Box model](CSS_boxmodel.md) 2
         
 * [TOOLS](tools.md) 
    * TL013AID - [VS code introduction](vscodeintroduction.md) 1.5
