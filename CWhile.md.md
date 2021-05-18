@@ -49,8 +49,13 @@ Expected Output :
 ...  
 12 X 10 = 120  
 
-Q5: Write a program to print a right angled triangle like one below using asterisk *  
-![image](https://user-images.githubusercontent.com/46965212/118595515-d7651400-b7c8-11eb-9489-4ed1219231d6.png)
+Q5.1: Write a program to print a pattern like one below using asterisk *  
+Expected output:  
+![image](https://user-images.githubusercontent.com/46965212/118651229-f1bbe380-b802-11eb-9093-a5027fd7f281.png)  
+
+
+Q5.2 Write a program to print a right angled triangle like one below using asterisk *  
+![image](https://user-images.githubusercontent.com/46965212/118651496-3f385080-b803-11eb-9981-c6b89a46f3bd.png)
 
 Q6: Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118596242-0aa7a300-b7c9-11eb-8774-66be227e658f.png)  
@@ -72,7 +77,7 @@ Test Data :
 Input the number : 5  
 Expected Output :  
 The Factorial of 5 is: 120  
-Hint: 5! means 1*2*3*4*5  
+Hint: 5! means 1x2x3x4x5  
 
 Q10. Write a C# program to take an input number from the user. Print odd numbers from 1 to the number entered by the user.
 Test Data :  
