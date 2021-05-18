@@ -7,15 +7,7 @@
    *  You can place data into these containers and then refer to the data simply by naming the container.
    *  You can also declare multiple variables with the same var keyword
 
-*  **HOW TO DECLARE and ASSIGN VALUE TO VARIABLES?**
 
-   *  `var name;` //Declared a variable.
-   *  `var name = "Brainchild";` //Declaring and assigning value to a variable.
-
-   OR
-   *  `var name;`
-
-      `name="Brainchild";`
 
 *  **NAMING VARIABLES?**
       * Though you can name the variables as you like, it is a good programming practice to give descriptive and meaningful names to the variables. Moreover, variable names should start with a letter and they are case sensitive. Hence the variables **studentname** and **studentName** are different because the letter n in a name is different (n and N).
