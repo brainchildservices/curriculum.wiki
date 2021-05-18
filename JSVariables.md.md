@@ -24,3 +24,9 @@
      1. var cannot be a variable name, var is a Reserved Keyword
      2. A variable name Should not Start with Numbers
      3. Special Characters are not allowed.
+
+
+* **Exercise**
+
+Exercise 1:- https://jsfiddle.net/e0v41z28/4/
+Exercise 2:- https://jsfiddle.net/e0v41z28/6/
