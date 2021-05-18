@@ -102,7 +102,7 @@ We have Following different streams
       for syntax errors](troubleshooting.md#html)
 
 
-JAVASCRIPT
+[JAVASCRIPT]()
 
 * [JavaScript](introduction.md) (1 week)
     * [Basic Introduction to the language](jsbasic.md#html)
