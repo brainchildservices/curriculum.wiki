@@ -230,6 +230,8 @@ We have Following different streams
 
 * [C# Break and Continue](BreakAndContinue.md)
 
+* [C# Arrays](CSharpArray.md)
+
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
