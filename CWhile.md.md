@@ -38,7 +38,17 @@ Number-5 :2
 Sum of numbers entered is 10  
 Average of numbers entered is 2  
 
-Q4: 
+Q4: Write a program to show the multiplication table of a given integer.  
+Test Data :  
+Input the number (Table to be calculated) : 12  
+Expected Output :  
+12 X 1 = 12  
+12 X 2 = 24  
+12 X 3 = 36  
+...  
+...  
+12 X 10 = 120  
+
 
 
 
