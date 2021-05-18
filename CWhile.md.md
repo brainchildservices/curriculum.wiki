@@ -23,9 +23,23 @@ Q1. Write a program in C# Sharp to display the first 10 natural numbers.
 Expected Output :
 1 2 3 4 5 6 7 8 9 10
 
-Q2. Write a C# Sharp program to find the product of 10 natural numbers starting from 20. Go to the editor
+Q2. Write a C# Sharp program to find the product of 10 natural numbers starting from 20.  
 Expected Output :
 The product is : 1168737792
+
+Q3: Write a program to read 5 numbers from keyboard (use while loop) and find their sum and average.  
+Test Data :  
+Input the 10 numbers :  
+Number-1 :2  
+Number-2 :2  
+Number-3 :2  
+Number-4 :2  
+Number-5 :2  
+Sum of numbers entered is 10  
+Average of numbers entered is 2  
+
+Q4: 
+
 
 
 
