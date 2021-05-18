@@ -1,12 +1,12 @@
 CSS BOX MODEL 
 
-    - CSS box model is a container which contains multiple properties including borders, margin, padding and the content itself. 
-    - It is used to create the design and layout of web pages. It can be used as a toolkit for customizing the layout of different elements. 
-    - The web browser renders every element as a rectangular box according to the CSS box model.
+- CSS box model is a container which contains multiple properties including borders, margin, padding and the content itself. 
+- It is used to create the design and layout of web pages. It can be used as a toolkit for customizing the layout of different elements. 
+- The web browser renders every element as a rectangular box according to the CSS box model.
 
     - Border Area
-        - It is the area between the box’s padding and margin. 
-        - Its dimensions are given by the width and height of border.
+          * It is the area between the box’s padding and margin. 
+          * Its dimensions are given by the width and height of border.
             - border-width: - The width can be set as a specific size (in px, pt, cm, em, etc) or by using one of the three pre-defined values: thin, medium, or thick.
                             - The border-width property can have from one to four values (for the top border, right border, bottom border, and the left border):
             - border-style: - The border-style property specifies what kind of border to display.
