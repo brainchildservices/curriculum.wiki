@@ -68,3 +68,35 @@
             - The HSL color model defines a given color according to its hue, saturation, and lightness components. An optional alpha component represents the color's transparency.
 
             - Many designers find HSL more intuitive than RGB, since it allows hue, saturation, and lightness to each be adjusted independently. HSL can also make it easier to create a set of matching colors (such as when you want multiple shades of a single hue).
+
+3. CSS POSITION
+
+    - The position property can help you manipulate the location of an element
+    - There are six values for the position property
+
+        - static: every element has a static position by default, so the element will stick to the normal page flow. So if there is a left/right/top/bottom/z-index set then there will be no effect on that element.
+        - relative: an element’s original position remains in the flow of the document, just like the static value. But now left/right/top/bottom/z-index will work. The positional properties “nudge” the element from the original position in that direction.
+        - absolute: the element is removed from the flow of the document and other elements will behave as if it’s not even there whilst all the other positional properties will work on it.
+        - fixed: the element is removed from the flow of the document like absolutely positioned elements. In fact they behave almost the same, only fixed positioned elements are always relative to the document, not any particular parent, and are unaffected by scrolling.
+        - sticky (experimental): the element is treated like a relative value until the scroll location of the viewport reaches a specified threshold, at which point the element takes a fixed position where it is told to stick.
+        - inherit: the position value doesn’t cascade, so this can be used to specifically force it to, and inherit the positioning value from its parent.
+
+4. CSS FONT
+
+    - Font-Family
+        - The font-family property should hold several font names as a "fallback" system, to ensure maximum compatibility between browsers/operating systems.
+        - Start with the font you want, and end with a generic family
+        - The font names should be separated with comma.
+    
+    - Font-size, Font-style etc. can be used for styling your text element.
+
+5. CSS ALIGNMENT
+
+    - text-align
+        
+        - The text-align property is used to set the horizontal alignment of a text.
+        - A text can be left or right aligned, centered, or justified.
+
+    - vertical-align
+
+        - The vertical-align property sets the vertical alignment of an element.
