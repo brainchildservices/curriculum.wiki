@@ -20,3 +20,7 @@ https://jsfiddle.net/e0v41z28/2/
 
 https://jsfiddle.net/e0v41z28/3/
 
+
+*  **Is JavaScript a case-sensitive language?**
+
+Yes, JavaScript is a case sensitive language. The language keywords, variables, function names, and any other identifiers must always be typed with a consistent capitalization of letters.
