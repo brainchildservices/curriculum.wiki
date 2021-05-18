@@ -1,5 +1,4 @@
 DEV TOOLS
-
     - Introduction
 
         DevTools let you solve problems on a website via its error console and other debugging and monitoring tools.
