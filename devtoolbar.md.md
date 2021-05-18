@@ -32,3 +32,5 @@ DEV TOOLS
     
         - Chrome DevTools has a feature that lets you check the overall performance of your website based on specific parameters.
         - To access that feature, select the Lighthouse option at the top of the DevTools window.
+
+- get more details(https://docs.google.com/document/d/1zZNQ4kfKk6UUOy5GGy87YjGXmFo12ySRWJPo3CvIMZY/edit#)
