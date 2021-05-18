@@ -67,6 +67,20 @@ Q7. Write a program to print following pattern.
 4 5 6  
 7 8 9 10   
 
+Q8. Write a C# Sharp program to calculate the factorial of a given number.  
+Test Data :  
+Input the number : 5  
+Expected Output :  
+The Factorial of 5 is: 120  
+Hint: 5! means 1*2*3*4*5  
+
+Q9. Write a C# program to take an input number from the user. Print odd numbers from 1 to the number entered by the user.
+Test Data :  
+Input the number : 9  
+Expected Output :  
+The odd numbers upto 9 are: 1 3 5 7 9
+
+
 
 
 
