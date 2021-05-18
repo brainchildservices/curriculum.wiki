@@ -6,3 +6,29 @@ The while statement executes a statement or a block of statements while a specif
 
 When using the while loop, initialization should be done before the loop starts, and increment or decrement steps should be inside the loop. The condition should be made such that it never goes into an infinite loop.
 
+https://dotnetfiddle.net/zQzzyd  
+https://dotnetfiddle.net/ITB0As
+
+
+### C# - do while Loop  
+The do while loop is the same as while loop except that it executes the code block at least once.  
+![image](https://user-images.githubusercontent.com/46965212/118590120-738a1d80-b7bf-11eb-8f22-d2b53ea9d93d.png)  
+
+![image](https://user-images.githubusercontent.com/46965212/118590255-b21fd800-b7bf-11eb-83f2-665b36b203e0.png)
+
+https://dotnetfiddle.net/6SiXfu
+
+**Exercise:**  
+Q1. Write a program in C# Sharp to display the first 10 natural numbers.  
+Expected Output :
+1 2 3 4 5 6 7 8 9 10
+
+Q2. Write a C# Sharp program to find the product of 10 natural numbers starting from 20. Go to the editor
+Expected Output :
+The product is : 1168737792
+
+
+
+
+
+
