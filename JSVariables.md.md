@@ -9,8 +9,10 @@
 
 *  **HOW TO DECLARE and ASSIGN VALUE TO VARIABLES?**
 
-   *  `var name;` //Declared a variable called Name.
-   *  `var name = "Brainchild";` //assigning value to a variable called Name. OR
+   *  `var name;` //Declared a variable.
+   *  `var name = "Brainchild";` //Declaring and assigning value to a variable.
+
+   OR
    *  `var name;`
 
       `name="Brainchild";`
