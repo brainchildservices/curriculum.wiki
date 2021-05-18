@@ -16,11 +16,11 @@ We have Following different streams
    * HT006ALC - [HTML Live Coding](HTML_live_coding.md#html) 
 
 2. [CSS](introduction.md) ()
-    * HC007BSL - [CSS Practicals](freecodecamp.md#css) 
+    * HC007BSL - [CSS Practicals](CSS_freecodecamp.md#css)
     * TL008AID - [Browser Developer Toolbar introduction](devtoolbar.md#css)
-    * HC009AID - [Revision of CSS Basics](cssrevision.md) 
-    * HC010APT - [adding CSS HT003APT -Image and description  ](addingCSSHT003APT.md)  Onecompiler.com
-    * HC011APT - [adding css to HT004APT skills and summary](addingCSSHT004APT.md) Onecompiler.com
+    * HC009AID - [Revision of CSS Basics](CSS_revision.md#css)
+    * HC010APT - [adding CSS HT003APT -Image and description  ](addingCSS_HT003APT.md)  Onecompiler.com
+    * HC011APT - [adding CSS to HT004APT skills and summary](addingCSS_HT004APT.md) Onecompiler.com
     * HC012BSL - [Float properties](floatproperties.md) video link
     * HC013AID - [Box model](boxmodel.md) 2
         * [Margin](margin.md#html)
