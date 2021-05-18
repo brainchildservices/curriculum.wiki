@@ -28,6 +28,6 @@
 
 * **Exercise**
 
-Exercise 1:- https://jsfiddle.net/e0v41z28/4/
+     * Exercise 1:- https://jsfiddle.net/e0v41z28/4/
 
-Exercise 2:- https://jsfiddle.net/e0v41z28/6/
+     * Exercise 2:- https://jsfiddle.net/e0v41z28/6/
