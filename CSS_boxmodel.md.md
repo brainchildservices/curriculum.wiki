@@ -38,5 +38,5 @@ CSS BOX MODEL
             - padding-bottom
             - padding-left
 
-![image](https://user-images.githubusercontent.com/29180114/118644938-f03aed00-b7fb-11eb-9453-5254d60dae08.png)
+                  ![image](https://user-images.githubusercontent.com/29180114/118644938-f03aed00-b7fb-11eb-9453-5254d60dae08.png)
 
