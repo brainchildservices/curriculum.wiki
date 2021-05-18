@@ -23,9 +23,7 @@ We have Following different streams
     * HC011APT - [adding CSS to HT004APT skills and summary](addingCSS_HT004APT.md) Onecompiler.com
     * HC012BSL - [Float properties](floatproperties.md) video link
     * HC013AID - [Box model](boxmodel.md) 2
-        * [Margin](margin.md#html)
-        * [Border](border.md#html)
-        * [Padding](padding.md#html)
+        
 * [TOOLS](tools.md) 
    * TL013AID - [VS code introduction](vscodeintroduction.md) 1.5
            * [Visual Studio Code](visualstudiocode.md) (1 week)
