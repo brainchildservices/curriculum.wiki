@@ -226,7 +226,9 @@ JAVASCRIPT
 
 * [C# Switch](CSwitch.md)
 
-* [C# While Loop](CWhile.md) 
+* [C# While Loop](CWhile.md)  
+
+* [C# For Loop](ForLoop.md)
 
 * [Statements](statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
