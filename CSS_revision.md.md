@@ -44,9 +44,10 @@
         - The universal selector (*) selects all HTML elements on the page.
 
 2. CSS COLOR 
-    The <color> CSS data type represents a color in the sRGB color space. A <color> may also include an alpha-channel transparency value, indicating how the color should composite with its background.
 
-    - A <color> can be defined in any of the following ways:
+    The color CSS data type represents a color in the sRGB color space. A <color> may also include an alpha-channel transparency value, indicating how the color should composite with its background.
+
+    - A color can be defined in any of the following ways:
 
         - Using a keyword (such as blue or transparent)
 
