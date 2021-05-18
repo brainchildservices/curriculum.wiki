@@ -18,6 +18,7 @@ https://jsfiddle.net/e0v41z28/2/
 
 **Note**: type="text/javascript" is not necessary in HTML5. Following code will work.
 
+HELLO WORLD EXAMPLE:
 https://jsfiddle.net/e0v41z28/3/
 
 
