@@ -49,6 +49,11 @@ Expected Output :
 ...  
 12 X 10 = 120  
 
+Q4: Write a program to print a right angled triangle like one below using asterisk *  
+![image](https://user-images.githubusercontent.com/46965212/118595515-d7651400-b7c8-11eb-9489-4ed1219231d6.png)
+
+Q5: Write a program to print a right angled triangle like one below using asterisk *  
+![image](https://user-images.githubusercontent.com/46965212/118596242-0aa7a300-b7c9-11eb-8774-66be227e658f.png)  
 
 
 
