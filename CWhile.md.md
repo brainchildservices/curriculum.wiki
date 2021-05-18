@@ -55,6 +55,18 @@ Q4: Write a program to print a right angled triangle like one below using asteri
 Q5: Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118596242-0aa7a300-b7c9-11eb-8774-66be227e658f.png)  
 
+Q6. Write a program to print following pattern.  
+1  
+22  
+333  
+4444  
+
+Q7. Write a program to print following pattern.  
+1  
+2 3  
+4 5 6  
+7 8 9 10   
+
 
 
 
