@@ -49,32 +49,32 @@ Expected Output :
 ...  
 12 X 10 = 120  
 
-Q4: Write a program to print a right angled triangle like one below using asterisk *  
+Q5: Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118595515-d7651400-b7c8-11eb-9489-4ed1219231d6.png)
 
-Q5: Write a program to print a right angled triangle like one below using asterisk *  
+Q6: Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118596242-0aa7a300-b7c9-11eb-8774-66be227e658f.png)  
 
-Q6. Write a program to print following pattern.  
+Q7. Write a program to print following pattern.  
 1  
 22  
 333  
 4444  
 
-Q7. Write a program to print following pattern.  
+Q8. Write a program to print following pattern.  
 1  
 2 3  
 4 5 6  
 7 8 9 10   
 
-Q8. Write a C# Sharp program to calculate the factorial of a given number.  
+Q9. Write a C# Sharp program to calculate the factorial of a given number.  
 Test Data :  
 Input the number : 5  
 Expected Output :  
 The Factorial of 5 is: 120  
 Hint: 5! means 1*2*3*4*5  
 
-Q9. Write a C# program to take an input number from the user. Print odd numbers from 1 to the number entered by the user.
+Q10. Write a C# program to take an input number from the user. Print odd numbers from 1 to the number entered by the user.
 Test Data :  
 Input the number : 9  
 Expected Output :  
