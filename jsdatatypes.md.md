@@ -113,6 +113,8 @@ Wrong Syntax Example
 
      const value2 = 900719925124740998n;
 
+     Wrong Syntax Example
+
      // Error! BitInt and number cannot be added
      const result2 = value2 + 1; 
      console.log(result2); 
@@ -134,6 +136,17 @@ Wrong Syntax Example
     const dataChecked = true;
     const valueCounted  = false;
 
+Wrong Syntax Example
+
+     var x = 5;
+     var y = 5;
+     var z = 6;var x = 5;
+     var y = 5;
+     var z = 6;
+     (x == y)       // Returns true
+     (x == z)       // Returns false
+ 
+
 ***
 
   5. JavaScript undefined
@@ -149,6 +162,14 @@ Wrong Syntax Example
      let name = undefined;
      console.log(name); // undefined
 
+Wrong Syntax Example
+
+     var age = 30; //we assigned a value
+     document.write("age is " + age);
+     //Output
+     //age is 30 ,not a undefined value as it is assigned
+
+
   _Note: It is recommended not to explicitly assign undefined to a variable. Usually, null is used to assign 'unknown' or 'empty' value to a variable._
 
 ***
@@ -157,7 +178,15 @@ Wrong Syntax Example
 
   In JavaScript, null is a special value that represents empty or unknown value. For example,
   
-     const number = null;
+     const age= null; 
+     document.write("age is " + age); //age is null 
+
+Wrong Syntax Example
+
+    var age = 30; //we assigned a value
+    document.write("age is " + age);
+    //Output
+    //age is 30 ,not a null value as it is assigned
 
   The code above suggests that the `number` variable is empty.
 
@@ -182,13 +211,28 @@ Wrong Syntax Example
 
   8. JavaScript Object
 
-  An `object` is a complex data type that allows us to store collections of data. For example,
+  An `object` is a complex data type that allows us to store collections of data. An object contains properties, defined as a key-value pair. Property 
+  key (name) is always a string, but the value can be any data type, like strings, numbers, booleans, or complex data types like arrays, 
+  function and other objects. JavaScript objects are written with curly braces {} For example,
 
      const student = {
         firstName: 'ram',
         lastName: null,
         class: 10
      };
+
+Wrong Syntax Example
+
+     var person = (
+	firstName : "John",
+	lastName  : "Doe",
+	age       : 50,
+	eyeColor  : "blue"
+     );
+       document.write(person.firstName + " is " + person.age + " years old.");
+       //Output
+       //undefined
+
 
 ***
 
