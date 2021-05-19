@@ -275,10 +275,28 @@ Wrong Syntax Example
 
 Exercise
 
-  *Task 1:
+  * Task 1:
 
-     *Declare two variable
+    * Declare two variable
 
-     *Assign two string variable
+    * Assign two string variable
 
-     *Print it using concatenation
+    * Print it using concatenation
+
+  * Task 2:
+
+    * write two program showing undefined and null value
+
+  * Task 3:
+
+    * write a program of object datatype using four properties below
+
+      firstName,
+
+      lastName,
+
+      age,
+
+      and eyeColor
+
+
