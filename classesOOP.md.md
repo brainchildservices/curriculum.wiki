@@ -21,7 +21,10 @@ In the case of our Mobile Phone class,  The mobile phone body encapsulates the i
 3. Polymorphism: Polymorphism means one name, many forms. That is the ability of a function to operate in different ways under different situations.
 In the case of our Mobile Phone,  the same power button does two functions: Power ON and Power OFF. When the phone is off the Power button helps to turn it  ON. When the phone is ON, the same button helps to turn it off.
 
-4. 
+4. Inheritance: Inheritance is the process by which one class acquires the properties of another class. We have two classes: Child class (derived class) and parent class(base class). Inheritance gives the concept of reusability. In the case of our Mobile Phone example, the Mobile phone is the parent, and Samsung and Apple can be the child classes. Samsung phone and Apple phone have inherited the Calling and Messaging functions from their parent Mobile Phone. In addition to that Samsung phone child class has its own Samsung pay feature which is not there in the Apple phone. And Apple Phone child class has Siri which is not there in the Samsung phone child class.
+
+
+Task: Find two real-world examples of classes and objects around you and what are their OOP properties.
 
 
  
