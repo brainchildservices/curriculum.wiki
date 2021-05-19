@@ -10,7 +10,7 @@
     - With version control software such as Git, version control is much smoother and easier to implement.
     - Using an online platform like Github to store your files means that you have an online back up of your work, which is beneficial for both you and your collaborators.
 
-   - BENEFITS
+   - **BENEFITS**
 
     - Having a GitHub repo makes it easy for you to keep track of collaborative and personal projects - all files necessary for certain analyses can be held together and people can add in their code, graphs, etc.
     - You can review other people’s code, add comments to certain lines or the overall document, and suggest changes.
