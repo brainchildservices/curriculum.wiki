@@ -3,10 +3,10 @@
 
 [OOP Concept](https://github.com/brainchildservices/curriculum/wiki/classesOOP.md)  
 
-    * [Fields](classes.md#fields)
-    * [Class members](classes.md#class-members)
-    * [Methods](classes.md#methods)  
-    * [C# Method Parameters](classes.md#methodParameters)  
+[Class members](https://github.com/brainchildservices/curriculum/wiki/ClassMembers.md)
+
+[Methods](https://github.com/brainchildservices/curriculum/wiki/methods.md)
+
     * [Properties](classes.md#properties)
     * [C# C# Method Overloading](classes.md#methodOverLoading)  
     * [Class declarations](classes.md#class-declarations)
