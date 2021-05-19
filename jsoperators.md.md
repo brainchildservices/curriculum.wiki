@@ -1,4 +1,4 @@
-* What is Operators?
+* **What is Operators?**
 
    In JavaScript, an operator is a special symbol used to perform operations on operands (values and variables).
 
@@ -9,7 +9,7 @@ For example,
 
 ***
 
-* JavaScript Operator Types
+*  **Different Types of JavaScript Operator**
 
    1. Assignment Operators
    1. Arithmetic Operators
@@ -20,7 +20,7 @@ For example,
    1. Other Operators
 ***
 
-1. **JavaScript Assignment Operators**
+1. JavaScript Assignment Operators
 
   Assignment operators are used to assign values to variables. For example,
 
@@ -37,7 +37,7 @@ Here's a list of commonly used assignment operators:
 
 ***
 
-2. **JavaScript Arithmetic Operators**
+2. JavaScript Arithmetic Operators
 
   Arithmetic operators are used to perform arithmetic calculations. For example,
 
@@ -80,7 +80,7 @@ Here's a list of commonly used assignment operators:
    
 ***
 
-3. **JavaScript Comparison Operators**
+3. JavaScript Comparison Operators
 
       Comparison operators **compare** two values and return a boolean value, either `true` or `false`. For example,
 
@@ -113,7 +113,7 @@ Example 2: Comparison operators in JavaScript
 
 ***
 
-4. **JavaScript Logical Operators**
+4. JavaScript Logical Operators
 
   Logical operators perform logical operations and return a boolean value, either true or false. For example,
 
@@ -142,7 +142,7 @@ Example 2: Comparison operators in JavaScript
 
 ***
 
-5. **JavaScript Bitwise Operators**
+5. JavaScript Bitwise Operators
 
   Bitwise operators perform operations on binary representations of numbers.
 
@@ -173,7 +173,7 @@ Example 2: Comparison operators in JavaScript
 
 ***
 
-7. **Other JavaScript Operators**
+7. Other JavaScript Operators
 
   Here's a list of other operators available in JavaScript. You will learn about these operators in later tutorials.
   
