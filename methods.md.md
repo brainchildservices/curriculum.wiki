@@ -26,6 +26,20 @@ Parameter list − Enclosed between parentheses, the parameters are used to pass
 
 Method body − This contains the set of instructions needed to complete the required activity.
 
+_Calling Methods_  
+If the method is not static, we can call the method using the format.  
+`objectname.Methodname(arguments);`
+
+Exercise: 
+
+Q1. Write a Class Calculator. Inside class calculator create a method Greater which returns an integer. Greater has two int parameters. It checks which of the two number is greater and returns the greater value. Call the method Greater in Main method, Print the value returned by Method Greater.
+
+Q2. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false. Call the method PrimeChecker in Main method, Print the value returned by Method PrimeChecker .
+
+Q3. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false.
+In main method, declare an int array. Allow user to input the size of array, and the numbers into the array.
+Use the method PrimeChecker to check if the numbers stored in the array are prime or not and count the number of prime numbers and display the count.
+
 
 
 
