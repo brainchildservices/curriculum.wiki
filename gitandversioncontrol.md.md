@@ -90,12 +90,12 @@ GETTING STARTED WITH GIT
 - THE COMMIT,PULL,PUSH MANTRA
    - Will help you in git workflow.
    
-    - Commit
-        Once you’ve saved your files, you need to commit them - this means the changes you have made to files in your repo will be saved as a version of the repo, and your changes are now ready to go up on GitHub (the online copy of the repository).
-    - Pull(git pull)
-        Now, before you send your changes to Github, you need to pull, i.e. make sure you are completely up to date with the latest version of the online version of the files - other people could have been working on them even if you haven’t. You should always pull before you start editing and before you push.
-    - Push(git push)
-        Once you are up to date, you can push your changes - at this point in time your local copy and the online copy of the files will be the same.
+    - **Commit**
+        - Once you’ve saved your files, you need to commit them - this means the changes you have made to files in your repo will be saved as a version of the repo, and your changes are now ready to go up on GitHub (the online copy of the repository).
+    - **Pull**(git pull)
+        - Now, before you send your changes to Github, you need to pull, i.e. make sure you are completely up to date with the latest version of the online version of the files - other people could have been working on them even if you haven’t. You should always pull before you start editing and before you push.
+    - **Push**(git push)
+        - Once you are up to date, you can push your changes - at this point in time your local copy and the online copy of the files will be the same.
 
 
 
