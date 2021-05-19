@@ -44,3 +44,9 @@ GET STARTED WITH VS CODE
       - An extension is a small package you can load into VS Code that makes working with various resources easier.
       - You can manage extensions via the extension icon in the Activity Bar. Once you click on the icon, you should immediately see a list of the most popular extensions in the Extension Marketplace.
       - The Extension Marketplace is where developers store extensions that you can download and install at will.
+
+- The Integrated Terminal
+    - The integrated terminal is integrated directly into VS Code. It isn’t an external console or window. 
+    - It sits below your editor tabs at all times (unless you close it). 
+    - By default, the terminal is a legacy command prompt (cmd.exe) on Windows or Bash on Linux and macOS.
+    - You can use the integrated terminal just like you would a typical console by typing commands, getting output, etc. 
