@@ -1,18 +1,18 @@
-GIT
-    - Git is an open-source, version control tool created in 2005 by developers working on the Linux operating system;
-    - Git is a version control system that developers use all over the world. 
-    - It helps you track different versions of your code and collaborate with other developers.
-    - it is a version control system that you download onto your computer.
-    - In order to check if you already have Git installed on your computer you can type the command git --version in the terminal.
-GITHUB
-    - GitHub is a company founded in 2008 that makes tools which integrate with git.
-    - GitHub is a code hosting platform for version control and collaboration. 
-    - It lets you and others work together on projects from anywhere.
-    - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
+- GIT
+   - Git is an open-source, version control tool created in 2005 by developers working on the Linux operating system;
+   - Git is a version control system that developers use all over the world. 
+   - It helps you track different versions of your code and collaborate with other developers.
+   - it is a version control system that you download onto your computer.
+   - In order to check if you already have Git installed on your computer you can type the command git --version in the terminal.
+- GITHUB
+   - GitHub is a company founded in 2008 that makes tools which integrate with git.
+   - GitHub is a code hosting platform for version control and collaboration. 
+   - It lets you and others work together on projects from anywhere.
+   - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
 
-GIT INSTALLATION
-    - Get 'git' intalled using -> (https://git-scm.com/) 
-    - Below are some recommended installation instructions, to keep things simple. However, if you know what these options do, and want to change them to suit you, go ahead:
+- GIT INSTALLATION
+   - Get 'git' intalled using -> (https://git-scm.com/) 
+   - Below are some recommended installation instructions, to keep things simple. However, if you know what these options do, and want to change them to suit you, go ahead:
     
     1. For “Select Components”, check:
         - “Git Bash Here”
