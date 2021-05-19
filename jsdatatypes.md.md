@@ -45,6 +45,13 @@ For example,
 
   Single quotes and double quotes are practically the same and you can use either of them.
 
+Wrong Syntax Example
+
+    var str = Hello;
+    var str2 = 'Single quotes are ok too';
+    var phrase = str + " " + str2; //concatenation of strings 
+    document.write(phrase)
+
   Backticks are generally used when you need to include variables or expressions into a string. This is done by wrapping variables or expressions with 
   `${variable or expression}` as shown above.
 
