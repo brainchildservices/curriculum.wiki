@@ -30,7 +30,9 @@ _Note: The Object data type (non-primitive type) can store collections of data, 
 
   1. JavaScript String
 
-  `String` is used to store text. In JavaScript, strings are surrounded by quotes:
+  Strings are used to store data that involves characters, like names or addresses. You can perform operations like string concatenation, in JavaScript. 
+  Strings are written with quotes. We can use single or double quotes. `String` is used to store text. In JavaScript, strings are surrounded 
+  by quotes:
 
   * Single quotes: 'Hello'
   * Double quotes: "Hello"
@@ -61,7 +63,8 @@ Wrong Syntax Example
 
   2.  JavaScript Number
 
-  `Number` represents integer and floating numbers (decimals and exponentials). For example,
+  `Number` type stands for both `integers` and floating `points`. Many mathematical operations are carried out using these numbers. `Number` represents 
+  `integer` and `floating` numbers (decimals and exponentials). For example,
 
      const number1 = 3;
      const number2 = 3.433;
@@ -131,11 +134,21 @@ Wrong Syntax Example
 
   4. JavaScript Boolean
 
-  This data type represents logical entities. `Boolean` represents one of two values: `true` or `false`. It is easier to think of it as a yes/no switch. 
+  This data type represents logical entities. `Boolean` represents one of two values: `true` or `false`. This type is usually used to check if something 
+  is correct or incorrect.
   For example,
 
     const dataChecked = true;
     const valueCounted  = false;
+
+Example 
+
+    var x = 5;
+    var y = 5;
+    var z = 6;
+    (x == y)       // Returns true
+    (x == z)       // Returns false
+
 
 Wrong Syntax Example
 
@@ -153,15 +166,16 @@ Wrong Syntax Example
   5. JavaScript undefined
 
   The `undefined` data type represents value that is not assigned. If a variable is declared but the value is not assigned, then the value of that 
-  variable will be `undefined`. For example,
+  variable will be `undefined`. An undefined value is very similar to null value as it also makes a type of its own. The meaning of undefined is “value 
+  is not assigned”. For example,
 
      let name;
-     console.log(name); // undefined
+     document.write("Name is " + name); //age is a undefined
 
   It is also possible to explicitly assign a variable value undefined. For example,
 
      let name = undefined;
-     console.log(name); // undefined
+     document.write("Name is " + name); //age is a undefined
 
  _Note: It is recommended not to explicitly assign undefined to a variable. Usually, null is used to assign 'unknown' or 'empty' value to a variable._
 
@@ -177,9 +191,9 @@ Wrong Syntax Example
 
   6. JavaScript null
 
-  In JavaScript, null is a special value that represents empty or unknown value. For example,
+  In JavaScript, A null value is used to declare a variable as empty, or as a variable with an unknown value. For example,
   
-     const age= null; 
+     var age= null; 
      document.write("age is " + age); //age is null 
 
 Wrong Syntax Example
@@ -299,4 +313,31 @@ Exercise
 
       and eyeColor
 
+  * Task 4:
+
+    * Use comments to describe the correct data type of the following variables:
+
+      var length = 16; //----------
+
+      var lastName = "Johnson"; //-------
+
+      x = {
+
+      firstName: "John",
+
+      lastName: "Doe"
+
+      }; //----------
+
+  * Task 5:
+
+    * please identify which type of data holding in each variable
+
+      var myNum = 20; //----------
+
+      var Name = "Johnson"; //-------
+
+      var result="true"//------------
+
+      var number;//-------------------
 
