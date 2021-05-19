@@ -1,24 +1,219 @@
-Data types are a particular type of data item that determines what operations can be applied to them. Once a variable is assigned a data type it can be used for computations in the program.
+  **JavaScript Data Types**
+  
+  Data types are a particular type of data item that determines what operations can be applied to them. Once a variable is assigned a data type it can be 
+  used for computations in the program. There are different types of data that we can use in a JavaScript program. For example,
 
-*  **DATA TYPES**
-   * Data types are basically type of data that can be used and manipulated in a program.
-     For e.g. Numbers(1, 2,3), string(“hello World”),Boolean(true, false) etc.
-   * To be able to operate on variables, it is important to know something about the type.
-   * Without data types, a computer cannot safely solve.
-   * When adding a number and a string, JavaScript will treat the number as a string.
-   * JavaScript evaluates expressions from left to right.
+     const x = 5;
+     const y = "Hello";
 
-![image](https://user-images.githubusercontent.com/67912894/118772015-dacbce80-b8a0-11eb-8627-d228a9376789.png)
+  Here,
+  
+  * `5` is an integer data.
+  * `"Hello"` is a string data.
 
-     1.  **Number**
+***
 
-         * Number type stands for both integers and floating points.
-         * Many mathematical operations are carried out using these numbers.
-           
-           RIGHT SYNTAX EXAMPLE	
-           var x1 = 34.00;     // Written with decimals
-           var x2 = 34;        // Written without decimals
+  **Different ways/types to Use Datatypes**
 
-           WRONG SYNTAX EXAMPLE 	
-           var x1 = "34.00";// In quotes, represents as strings, not a number
-           var x2 = "34";//In quotes, represents as strings, not a number
+  There are eight basic data types in JavaScript. They are:
+
+  ![image](https://user-images.githubusercontent.com/67912894/118800551-a9adc700-b8bd-11eb-8b9b-5c940fc5e830.png)
+
+  Here, all data types except `Object` are primitive data types, whereas `Object` is non-primitive.
+
+
+![image](https://user-images.githubusercontent.com/67912894/118803994-bb916900-b8c1-11eb-9812-ca1dd98ba35e.png)
+
+     Note: The Object data type (non-primitive type) can store collections of data, whereas primitive data type can only store a single data.
+
+***
+
+  1. JavaScript String
+
+  `String` is used to store text. In JavaScript, strings are surrounded by quotes:
+
+  * Single quotes: 'Hello'
+  * Double quotes: "Hello"
+  * Backticks: `Hello`
+
+For example,
+
+     //strings example
+     const name = 'ram';
+     const name1 = "hari";
+     const result = `The names are ${name} and ${name1}`;
+
+  Single quotes and double quotes are practically the same and you can use either of them.
+
+  Backticks are generally used when you need to include variables or expressions into a string. This is done by wrapping variables or expressions with 
+  `${variable or expression}` as shown above.
+
+  You will learn about the use of backticks in the JavaScript String tutorial.
+
+***
+
+  2.  JavaScript Number
+
+  `Number` represents integer and floating numbers (decimals and exponentials). For example,
+
+     const number1 = 3;
+     const number2 = 3.433;
+     const number3 = 3e5 // 3 * 10^5
+
+  A number type can also be `+Infinity`, `-Infinity`, and `NaN` (not a number). For example,
+
+     const number1 = 3/0;
+     console.log(number1); // Infinity
+
+     const number2 = -3/0;
+     console.log(number2); // -Infinity
+
+     // strings can't be divided by numbers
+     const number3 = "abc"/3; 
+     console.log(number3);  // NaN
+
+
+     WRONG SYNTAX EXAMPLE 	
+     const x1 = "34.00";// In quotes, represents as strings, not a number
+     const x2 = "34";//In quotes, represents as strings, not a number
+
+***
+
+  3. JavaScript BigInt
+
+  In JavaScript, `Number` type can only represent numbers less than **(253 - 1)** and more than **-(253 - 1)**. However, if you need to use a larger 
+  number than that, you can use the `BigInt `data type.
+
+  A `BigInt` number is created by appending n to the end of an integer. For example,
+
+     // BigInt value
+     const value1 = 900719925124740998n;
+
+     // Adding two big integers
+     const result1 = value1 + 1n;
+     console.log(result1); // "900719925124740999n"
+
+     const value2 = 900719925124740998n;
+
+     // Error! BitInt and number cannot be added
+     const result2 = value2 + 1; 
+     console.log(result2); // BigInt value
+     const value1 = 900719925124740998n;
+
+     // Adding two big integers
+     const result1 = value1 + 1n;
+     console.log(result1); // "900719925124740999n"
+
+     const value2 = 900719925124740998n;
+
+     // Error! BitInt and number cannot be added
+     const result2 = value2 + 1; 
+     console.log(result2); 
+
+  _**Output**_
+
+     900719925124740999n
+     Uncaught TypeError: Cannot mix BigInt and other types
+
+   _Note: BigInt was introduced in the newer version of JavaScript and is not supported by many browsers including Safari_
+
+***
+
+  4. JavaScript Boolean
+
+  This data type represents logical entities. `Boolean` represents one of two values: `true` or `false`. It is easier to think of it as a yes/no switch. 
+  For example,
+
+    const dataChecked = true;
+    const valueCounted  = false;
+
+***
+
+  5. JavaScript undefined
+
+  The `undefined` data type represents value that is not assigned. If a variable is declared but the value is not assigned, then the value of that 
+  variable will be `undefined`. For example,
+
+     let name;
+     console.log(name); // undefined
+
+  It is also possible to explicitly assign a variable value undefined. For example,
+
+     let name = undefined;
+     console.log(name); // undefined
+
+  _Note: It is recommended not to explicitly assign undefined to a variable. Usually, null is used to assign 'unknown' or 'empty' value to a variable._
+
+***
+
+  6. JavaScript null
+
+  In JavaScript, null is a special value that represents empty or unknown value. For example,
+  
+     const number = null;
+
+  The code above suggests that the `number` variable is empty.
+
+  _Note: null is not the same as NULL or Null._
+
+***
+
+  7. JavaScript Symbol
+
+  This data type was introduced in a newer version of JavaScript (from ES2015).
+
+  A value having the data type `Symbol` can be referred to as a **symbol value**. `Symbol` is an immutable primitive value that is unique. For example,
+
+     // two symbols with the same description
+
+     const value1 = Symbol('hello');
+     const value2 = Symbol('hello');
+
+  Though `value1` and `value2` both contain 'hello', they are different as they are of the Symbol type.
+
+***
+
+  8. JavaScript Object
+
+  An `object` is a complex data type that allows us to store collections of data. For example,
+
+     const student = {
+        firstName: 'ram',
+        lastName: null,
+        class: 10
+     };
+
+***
+
+  * JavaScript Type
+
+  JavaScript is a dynamically typed (loosely typed) language. JavaScript automatically determines the variables' data type for you.
+
+  It also means that a variable can be of one data type and later it can be changed to another data type. For example,
+
+     // data is of undefined type
+     let data;
+
+     // data is of integer type
+     data = 5;
+
+     // data is of string type
+     data = "JavaScript Programming";
+  
+  * JavaScript typeof
+
+  To find the type of a variable, you can use the `typeof` operator. For example,
+
+     const name = 'ram';
+     typeof(name); // returns "string"
+
+     const number = 4;
+     typeof(number); //returns "number"
+
+     const valueChecked = true;
+     typeof(valueChecked); //returns "boolean"
+
+     const a = null;
+     typeof(a); // returns "object"
+
+  _Notice that typeof returned "object" for the null type. This is a known issue in JavaScript since its first release._
