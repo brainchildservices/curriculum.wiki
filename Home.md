@@ -256,7 +256,7 @@ We have Following different streams
     * [C# OOP](classesOOP.md)  
     * [Class members](ClassMembers.md)
     * [Methods](methods.md)  
-    * [Properties](classes.md#properties)
+    * [Properties](properties.md)
     * [C# Method Overloading](classes.md#methodOverLoading)  
     * [Class declarations](classes.md#class-declarations)
     * [Partial types](classes.md#partial-types)
