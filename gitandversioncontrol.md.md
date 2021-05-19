@@ -21,6 +21,7 @@
 
 - GITHUB
    - GitHub is a company founded in 2008 that makes tools which integrate with git.
+   - GitHub is a product that allows you to host your Git projects on a remote server somewhere (or in other words, in the cloud).
    - GitHub is a code hosting platform for version control and collaboration. 
    - It lets you and others work together on projects from anywhere.
    - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
@@ -56,5 +57,14 @@ GETTING STARTED WITH GIT
 
             git config --global user.name "yourGitHubUserName"
             git config --global user.email "yourGitHubEmail"
+
+- WHAT IS A GIT REPOSITORY
+   - The repository is the .git folder inside our project folder. It will track all the changes made to the files in our project and record that history over time.
+   - The repository that we have on our computer is referred to as the local repository.
+   - When we push (in other words upload) our local repository to one of code hosting services(here GitHub), then the repository that resides in these service in the cloud is referred to as the remote repository.
+   - It is important to use a remote repository in order to be able to collaborate with other people as well as to backup our projects in case something happens to our laptop or computer.
+
+   - ![repo](https://user-images.githubusercontent.com/29180114/118806491-c7325f00-b8c4-11eb-9987-ea2530dc0b6a.png)
+
 
 
