@@ -26,6 +26,27 @@
    - It lets you and others work together on projects from anywhere.
    - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
 
+   - Github Branches
+       - Branching is the way to work on different versions of a repository at one time.
+       - By default your repository has one branch named main which is considered to be the definitive branch. 
+         We use branches to experiment and make edits before committing them to main.
+       - Here at GitHub, our developers, writers, and designers use branches for keeping bug fixes and feature work separate from our main (production) branch. 
+         When a change is ready, they merge their branch into main.
+    - Commit changes
+       - On GitHub, saved changes are called commits. 
+       - Each commit has an associated commit message, which is a description explaining why a particular change was made. 
+       - Commit messages capture the history of your changes, so other contributors can understand what you’ve done and why.
+    - Pull Request
+       - Pull Requests are the heart of collaboration on GitHub. 
+       - When you open a pull request, you’re proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch.
+       - Pull requests show diffs, or differences, of the content from both branches.
+       - The changes, additions, and subtractions are shown in green and red.
+       - As soon as you make a commit, you can open a pull request and start a discussion, even before the code is finished.
+       - You can even open pull requests in your own repository and merge them yourself. It’s a great way to learn the GitHub flow before working on larger projects.
+    - Merge your Pull Request
+       - In this final step, it’s time to bring your changes together – merging your created branch into the main branch.
+
+
 - GIT INSTALLATION
    - Get 'git' intalled using -> (https://git-scm.com/) 
    - Below are some recommended installation instructions, to keep things simple. However, if you know what these options do, and want to change them to suit you, go ahead:
