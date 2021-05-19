@@ -11,13 +11,13 @@ Eg: An animal is a class. The different types of animals like cat, dog, etc are 
 A class declaration consists of a class header and body. The class header includes attributes, modifiers, and the class keyword. The class body encapsulates the members of the class, which are the data members and member functions. 
 
 _The syntax of a class declaration is as follows:_  
-**Attributes Accessibility_modifiers class NameofClass**  
+**Accessibility Modifiers class NameofClass**  
 **{**  
 **body of class containing data members and member functions**  
 **}**  
 
-_Attributes can be public, private, etc_  
-_Accessibility_modifiers can be static, abstract, sealed, etc_  
+_Accessibility can be public, private, etc_  
+_Modifiers can be static, abstract, sealed, etc_  
 
 
 ***
@@ -28,9 +28,7 @@ public static class Animal
 body of the class  
 }  
 
-***
-
-***
+***  
 
 Eg2:  
 public class Car  
@@ -42,7 +40,21 @@ body of the class
 
 A class will not occupy any memory space. Hence to work with the data represented by the class you must create a variable for the class, that is called an object.  
 
-When an object is created without the new operator, memory will not be allocated in the heap, in other words, an instance will not be created and the object in the stack contains the value null.
+An object can be created using the _**new**_ keyword.
+
+_Syntax_  
+
+_**ClassName objectName = new ClassName();**_
+
+***
+Eg:
+Car Audi=new Car();
+
+***
+
+An object cannot be created when the class is static. Members of the static classes are accessed using the classname.
+
+
 
 
 
