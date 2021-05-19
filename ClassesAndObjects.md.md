@@ -4,4 +4,8 @@
 
 A class is a template for objects, and an object is an instance of a class.
 
-Eg: A mobile phone is a class. The different types of Mobile Phone are the objects of the class Mobile Phone
+Eg: An animal is a class. The different types of animals like cat, dog, etc are the objects of the class animal.
+
+![image](https://user-images.githubusercontent.com/46965212/118788652-a01e6200-b8b1-11eb-80ba-01b4621068ec.png)
+
+
