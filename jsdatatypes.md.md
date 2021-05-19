@@ -162,6 +162,8 @@ Wrong Syntax Example
      let name = undefined;
      console.log(name); // undefined
 
+ _Note: It is recommended not to explicitly assign undefined to a variable. Usually, null is used to assign 'unknown' or 'empty' value to a variable._
+
 Wrong Syntax Example
 
      var age = 30; //we assigned a value
@@ -169,8 +171,6 @@ Wrong Syntax Example
      //Output
      //age is 30 ,not a undefined value as it is assigned
 
-
-  _Note: It is recommended not to explicitly assign undefined to a variable. Usually, null is used to assign 'unknown' or 'empty' value to a variable._
 
 ***
 
