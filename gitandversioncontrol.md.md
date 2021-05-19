@@ -4,6 +4,21 @@
    - It helps you track different versions of your code and collaborate with other developers.
    - it is a version control system that you download onto your computer.
    - In order to check if you already have Git installed on your computer you can type the command git --version in the terminal.
+- VERSION CONTROL
+ 
+    - Version control allows you to keep track of your work and helps you to easily explore the changes you have made, be it data, coding scripts, notes, etc.
+    - With version control software such as Git, version control is much smoother and easier to implement.
+    - Using an online platform like Github to store your files means that you have an online back up of your work, which is beneficial for both you and your collaborators.
+
+   - BENEFITS
+
+    - Having a GitHub repo makes it easy for you to keep track of collaborative and personal projects - all files necessary for certain analyses can be held together and people can add in their code, graphs, etc.
+    - You can review other people’s code, add comments to certain lines or the overall document, and suggest changes.
+    - For collaborative projects, GitHub allows you to assign tasks to different users, making it clear who is responsible for which part of the analysis. 
+    - You can also ask certain users to review your code. 
+    - For personal projects, version control allows you to keep track of your work and easily navigate among the many versions of the files you create, whilst also maintaining an online backup.
+
+
 - GITHUB
    - GitHub is a company founded in 2008 that makes tools which integrate with git.
    - GitHub is a code hosting platform for version control and collaboration. 
