@@ -41,3 +41,6 @@ GET STARTED WITH VS CODE
     - Source Control
     - The Debugger
     - The Extensions
+      - An extension is a small package you can load into VS Code that makes working with various resources easier.
+      - You can manage extensions via the extension icon in the Activity Bar. Once you click on the icon, you should immediately see a list of the most popular extensions in the Extension Marketplace.
+      - The Extension Marketplace is where developers store extensions that you can download and install at will.
