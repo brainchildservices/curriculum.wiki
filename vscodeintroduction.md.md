@@ -1,48 +1,43 @@
 GET STARTED WITH VS CODE
 
-    - Download and install VS Code.(https://code.visualstudio.com/)
-    - Create a new file in a folder. open the folder in vs code./
-        Choose one folder where you have source code, or even just text files, and open it.
+- Download and install VS Code.(https://code.visualstudio.com/)
+- Create a new file in a folder. open the folder in vs code./
+    Choose one folder where you have source code, or even just text files, and open it.
 
-    - Introduction
-        - VS Code is the open SOurce Editor from microsoft
-        - This editor builds on top of decades of editor experience from Microsoft
-        - The code of the editor is completely Open Source, and there’s no payment required to use it.
+- Introduction
+    - VS Code is the open SOurce Editor from microsoft
+    - This editor builds on top of decades of editor experience from Microsoft
+    - The code of the editor is completely Open Source, and there’s no payment required to use it.
 
-    - Keyboard shortcuts
-        - Being able to keep your hands on the keyboard when writing code is crucial for high productivity. 
-          VS Code has a rich set of default keyboard shortcuts as well as allowing you to customize them.
+- Keyboard shortcuts
+    - Being able to keep your hands on the keyboard when writing code is crucial for high productivity. 
+      VS Code has a rich set of default keyboard shortcuts as well as allowing you to customize them.
 
-        - Shrink/expand selection
+    - Shrink/expand selection
+        - Quickly shrink or expand the current selection. Trigger it with Shift+Alt+Left and Shift+Alt+Right.
+    
+    - Save / Auto Save
+        - By default, VS Code requires an explicit action to save your changes to disk, Ctrl+S.
+        - However, it's easy to turn on Auto Save, which will save your changes after a configured delay or 
+            when focus leaves the editor.
 
-            - Quickly shrink or expand the current selection. Trigger it with Shift+Alt+Left and Shift+Alt+Right.
+    - Find and Replace
+        - VS Code allows you to quickly find text and replace in the currently opened file. Press Ctrl+F to open the Find Widget in the editor, 
+            search results will be highlighted in the editor, overview ruler and minimap.
+
+    - Quick file picker
+        - Pressing Ctrl+P will show you a quick file picker to easily move to files on large projects:
+
+- IntelliSense
+    - vs code always offer word completion, but for the rich languages, 
+            such as JavaScript, JSON, HTML, CSS, SCSS, Less, C# and TypeScript, VS Code offer a true IntelliSense experience. 
+            If a language service knows possible completions, the IntelliSense suggestions will pop up as you type.    
+    - You can always manually trigger it with Ctrl+Space. 
+        By default, Tab or Enter are the accept keyboard triggers.but you can also customize these key bindings.
         
-        - Save / Auto Save
-
-            - By default, VS Code requires an explicit action to save your changes to disk, Ctrl+S.
-            - However, it's easy to turn on Auto Save, which will save your changes after a configured delay or 
-                when focus leaves the editor. 
-
-        - Find and Replace
-
-            - VS Code allows you to quickly find text and replace in the currently opened file. Press Ctrl+F to open the Find Widget in the editor, 
-                search results will be highlighted in the editor, overview ruler and minimap.
-
-        - Quick file picker
-            - Pressing Ctrl+P will show you a quick file picker to easily move to files on large projects:
-
-    - IntelliSense
-
-        - vs code always offer word completion, but for the rich languages, 
-                such as JavaScript, JSON, HTML, CSS, SCSS, Less, C# and TypeScript, VS Code offer a true IntelliSense experience. 
-                If a language service knows possible completions, the IntelliSense suggestions will pop up as you type.    
-        - You can always manually trigger it with Ctrl+Space. 
-            By default, Tab or Enter are the accept keyboard triggers.but you can also customize these key bindings.
-
-    - Left Tool Bar
-
-        - The File Explorer
-        - Search
-        - Source Control
-        - The Debugger
-        - The Extensions
+- Left Tool Bar
+    - The File Explorer
+    - Search
+    - Source Control
+    - The Debugger
+    - The Extensions
