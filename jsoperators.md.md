@@ -1,102 +1,182 @@
 * What is Operators?
 
-   Operator in Java is a symbol which is used to perform operations. There are many types of operators in Java which are given below:
+   In JavaScript, an operator is a special symbol used to perform operations on operands (values and variables).
 
-   ![image](https://user-images.githubusercontent.com/67912894/118758820-620f4700-b88d-11eb-9ad5-9c07493050e9.png)
+For example,
 
-     1. **Java Unary Operator.**
+       2 + 3; // 5
+   Here `+` is an operator that performs addition, and `2` and `3` are operands.
 
-        The Java unary operators require only one operand. Unary operators are used to perform various operations i.e.:
-         * incrementing/decrementing a value by one.
-         * negating an expression.
-         * inverting the value of a boolean.
+***
 
-      * Java Unary Operator Example: ++ and --
+* JavaScript Operator Types
 
-        <script>
-        var x=10;  
-        document.write(x++);//10 (11)  
-        document.write(++x);//12  
-        document.write(x--);//12 (11) 
-        document.write(--x);//10  
-        </script>
+   1. Assignment Operators
+   1. Arithmetic Operators
+   1. Comparison Operators
+   1. Logical Operators
+   1. Bitwise Operators
+   1. String Operators
+   1. Other Operators
+***
 
-      * Java Unary Operator Example 2 : ~ and !
+1. **JavaScript Assignment Operators**
 
-        <script>
-        var x=10;   
-        var b=ture;
-        document.write(~x); //-11 (minus of total positive value which starts from 0) 
-        document.write(!b); //false (opposite of boolean value)   
-        </script>
+  Assignment operators are used to assign values to variables. For example,
 
-     2. **Java Arithmetic Operator.**
+    const x = 5;
 
-        Java arithmetic operators are used to perform addition, subtraction, multiplication, and division. They act as basic mathematical operations.
+  Here, the `=` operator is used to assign value `5` to variable `x`.
 
-      * Java Arithmetic Operator Example: ++ and --
+Here's a list of commonly used assignment operators:
 
-        <script>
-        var num1=10;  
-        var num2=5; 
-        document.write(a + b); //15 (5 + 5 = 10)  
-        document.write(a - b); //5 (10 - 5 = 0) 
-        document.write(a * b); //50 (10 * 5 = 25) 
-        document.write(a / b); //2 (10 / 5 = 0) 
-        document.write(a % b); //0 (10 % 5 = 0) 
-        </script>
-        
+![image](https://user-images.githubusercontent.com/67912894/118791811-b37efc80-b8b4-11eb-921b-0d8ddaa1285d.png)
 
-     3. **Java Left Shift Operator**
+    Note: The commonly used assignment operator is `=`. You will understand other assignment operators such as `+=`, `-=`, `*=` etc.
+           once we learn arithmetic operators.
 
-        The Java left shift operator << is used to shift all of the bits in a value to the left side of a specified number of times.
+***
 
-      * Java Left Shift Operator Example: <<
+2. **JavaScript Arithmetic Operators**
 
-        document.write(10<<2); //output - 40 (10*2^2 = 10*4)  
-        document.write(10<<3); //output - 80 (10*2^3 = 10*8)  
-        document.write(20<<2); //output - 80 (20*2^2 = 20*4) 
+  Arithmetic operators are used to perform arithmetic calculations. For example,
 
-        
-     3. **Java Right Shift Operator**
+    const number = 3 + 5; // output :- 8
 
-        The Java right shift operator >> is used to move left operands value to right by the number of bits specified by the right operand.
+  Here, the `+` operator is used to add two operands.
 
-      * Java Right Shift Operator Example: >>
+  Here's a list of Comparison Operators:
 
-        document.write(10>>2); //output - 10/2^2=10/4= 2 
-        document.write(10>>3); //output - 10/2^2=10/4= 2 
-        document.write(20>>2); //output - 20/2^3=20/8= 2  
+![image](https://user-images.githubusercontent.com/67912894/118792341-33a56200-b8b5-11eb-8219-206155cb3b09.png)
 
+  Example 1: Arithmetic operators in JavaScript
 
-      * Java Shift Operator Example: >> and >>>
+    let x = 5;
+    let y = 3;
+    //Addition
+    console.log('x + y = ', x + y);  // 8
 
-        //For positive number, >> and >>> works same  
+    //subtraction
+    console.log('x - y = ', x - y);  // 2
 
-        document.write(20>>2); //output - 20/2^2=20/4= 5 
-        document.write(20>>>2); //output - 20/2^2=20/4= 5
+    //multiplication
+    console.log('x * y = ', x * y);  // 15
 
-        //For negative number, >>> changes parity bit (MSB) to 0  
-        document.write(-20>>2); //output - -20/2^2=-20/4= -5 
-        document.write(-20>>>2); //output - 1073741819
+    //division
+    console.log('x / y = ', x / y);  // 1.6666666666666667
 
+    //remainder
+    console.log('x % y = ', x % y);   // 2
 
-     4. **Java Assignment Operator**
+    //increment
+    console.log('++x = ', ++x); // x is now 6
+    console.log('x++ = ', x++); // prints 6 and then increased to 7
+    console.log('x = ', x);     // 7
 
-        * Java assignment operator is one of the most common operator. It is used to assign the value on its right to the operand on its left.
+    //decrement
+    console.log('--x = ', --x); // x is now 6
+    console.log('x-- = ', x--); // prints 6 and then decreased to 5
+    console.log('x = ', x);     // 5
+   
+***
 
-      * Java Assignment Operator Example
+3. **JavaScript Comparison Operators**
 
-        var num1=10;  
-        var num2=20; 
-        var num3=30;  
-        var num4=40; 
-        num1+ = 4; // num1 = num1 + 4 (10 + 4)= 14
-        num2- = 4; // num2 = num2 - 4 (20 - 4)= 16
-        num3* = 4; // num3 = num3 * 4 (30 * 4)= 120
-        num4/ = 4; // num4 = num2 / 4 (40 / 4)= 10
-        document.write(num1); //Output - 14
-        document.write(num2); //Output - 16
-        document.write(num3); //Output - 120
-        document.write(num4); //Output - 10
+      Comparison operators **compare** two values and return a boolean value, either `true` or `false`. For example,
 
+       const a = 5, b = 2;
+       console.log(a>b); //True
+
+  Here, the comparison operator `>` is used to compare whether `a` is greater than `b`.
+
+  Here's a list of Comparison Operators:
+
+![image](https://user-images.githubusercontent.com/67912894/118794971-bc250200-b8b7-11eb-8853-b70a1c264f76.png)
+
+Example 2: Comparison operators in JavaScript
+
+    //equal operator
+    console.log(3 != 2); // true
+    console.log(2 == '2'); // true
+
+    // not equal operator
+    console.log(2 == 2); // true
+    console.log('hello' != 'Hello'); // true
+
+    // strict equal operator
+    console.log(2 === 2); // true
+    console.log(2 === '2'); // false
+
+    // strict not equal operator
+    console.log(2 !== '2'); // true
+    console.log(2 !== 2); // false
+
+***
+
+4. **JavaScript Logical Operators**
+
+  Logical operators perform logical operations and return a boolean value, either true or false. For example,
+
+       const x = 5, y = 3;
+       (x < 6) && (y < 5); // true
+
+  Here, `&&` is the logical operator AND. Since both `x < 6` and `y < 5` are `true`, the result is `true`.
+
+  Here's a list of Logical Operators:
+
+  ![image](https://user-images.githubusercontent.com/67912894/118797192-f2638100-b8b9-11eb-810e-180894b9cb94.png)
+
+  Example 3: Logical Operators in JavaScript
+
+       // logical AND
+       console.log(true && true); // true
+       console.log(true && false); // false
+
+       // logical OR
+       console.log(true || false); // true
+
+       // logical NOT
+       console.log(!true); // false
+
+   Logical operators are used in decision making and loops. You will learn about the use of logical operators in detail in later tutorials.
+
+***
+
+5. **JavaScript Bitwise Operators**
+
+  Bitwise operators perform operations on binary representations of numbers.
+
+  ![image](https://user-images.githubusercontent.com/67912894/118798219-0491ef00-b8bb-11eb-98d8-fac098288ef2.png)
+
+  Bitwise operators are rarely used in everyday programming.
+
+***
+
+6. **JavaScript String Operators**
+
+  In JavaScript, you can also use the `+` operator to concatenate (join) two or more strings.
+
+  Example 4: String operators in JavaScript
+
+       // concatenation operator
+       console.log('hello' + 'world');
+
+       let a = 'JavaScript';
+       
+       a += ' tutorial';  // a = a + ' tutorial';
+       console.log(a);
+
+  **Output**
+
+       helloworld
+       JavaScript tutorial
+
+***
+
+7. **Other JavaScript Operators**
+
+  Here's a list of other operators available in JavaScript. You will learn about these operators in later tutorials.
+  
+  ![image](https://user-images.githubusercontent.com/67912894/118798935-d19c2b00-b8bb-11eb-8aff-3d4e28dae9da.png)
+
+***
