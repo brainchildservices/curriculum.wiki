@@ -26,9 +26,12 @@ We have Following different streams
         
 * [TOOLS](tools.md) 
    * TL013AID - [VS code introduction](vscodeintroduction.md) 1.5
-           * [Visual Studio Code](visualstudiocode.md) (1 week)
-              * [Installation](visualstudiocode.md#html)
-              * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
+
+     * [Visual Studio Code](visualstudiocode.md) ()
+
+       * [Installation](visualstudiocode.md#html)
+       * [Introduction(editing HTML and CSS, Intellicence, Live Server Extension, Extensions)](visualstudiocode.md#html)
+
    * TL014AID - [Git and version control](gitandversioncontrol.md)  1.5
    * TL015APT - [create a repository locally and push to GitHub repo](vscodeintroduction.md) 
 
