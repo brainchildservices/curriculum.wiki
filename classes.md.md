@@ -1,7 +1,8 @@
-[OOP Concept](https://github.com/brainchildservices/curriculum/wiki/classesOOP.md)
 
+[C# Classes And Objects](https://github.com/brainchildservices/curriculum/wiki/ClassesAndObjects.md)  
 
-    * [C# Classes and Objects](ClassesAndObjects.md)  
+[OOP Concept](https://github.com/brainchildservices/curriculum/wiki/classesOOP.md)  
+
     * [Fields](classes.md#fields)
     * [Class members](classes.md#class-members)
     * [Methods](classes.md#methods)  
