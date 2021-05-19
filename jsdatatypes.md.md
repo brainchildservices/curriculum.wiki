@@ -80,7 +80,7 @@ Wrong Syntax Example
      console.log(number3);  // NaN
 
 
-WRONG SYNTAX EXAMPLE 	
+Wrong Syntax Example
 
      const x1 = "34.00";// In quotes, represents as strings, not a number
      const x2 = "34";//In quotes, represents as strings, not a number
