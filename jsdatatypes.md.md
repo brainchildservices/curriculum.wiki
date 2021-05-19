@@ -269,3 +269,16 @@ Wrong Syntax Example
      typeof(a); // returns "object"
 
   _Notice that typeof returned "object" for the null type. This is a known issue in JavaScript since its first release._
+
+
+***
+
+Exercise
+
+  *Task 1:
+
+     *Declare two variable
+
+     *Assign two string variable
+
+     *Print it using concatenation
