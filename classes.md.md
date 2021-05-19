@@ -7,7 +7,8 @@
 
 [Methods](https://github.com/brainchildservices/curriculum/wiki/methods.md)
 
-[Properties](https://github.com/brainchildservices/curriculum/wiki/properties.md)
+[Properties](https://github.com/brainchildservices/curriculum/wiki/properties.md)  
+
     * [C# C# Method Overloading](classes.md#methodOverLoading)  
     * [Class declarations](classes.md#class-declarations)
     * [Partial types](classes.md#partial-types)
