@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/67912894/118803994-bb916900-b8c1-11eb-9812-ca1dd98ba35e.png)
 
-     Note: The Object data type (non-primitive type) can store collections of data, whereas primitive data type can only store a single data.
+_Note: The Object data type (non-primitive type) can store collections of data, whereas primitive data type can only store a single data._
 
 ***
 
