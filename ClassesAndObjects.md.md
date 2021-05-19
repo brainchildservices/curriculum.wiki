@@ -8,7 +8,7 @@ Eg: An animal is a class. The different types of animals like cat, dog, etc are 
 
 ![image](https://user-images.githubusercontent.com/46965212/118788652-a01e6200-b8b1-11eb-80ba-01b4621068ec.png)
 
-A class declaration consists of a class header and body. The class header includes attributes, modifiers, and the class keyword. The class body encapsulates the members of the class, which are the data members and member functions. 
+A class declaration consists of a class header and body. The class header includes attributes, modifiers, and the class keyword. The class body encapsulates the members of the class, which are the data members and member functions. These class members can be fields, properties, or methods.
 
 _The syntax of a class declaration is as follows:_  
 **Accessibility Modifiers class NameofClass**  
