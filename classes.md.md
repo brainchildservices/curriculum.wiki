@@ -1,4 +1,4 @@
-    * [https://github.com/brainchildservices/curriculum/wiki/classesOOP.md](classesOOP.md)  
+[https://github.com/brainchildservices/curriculum/wiki/classesOOP.md](classesOOP.md)  
     * [C# Classes and Objects](ClassesAndObjects.md)  
     * [Fields](classes.md#fields)
     * [Class members](classes.md#class-members)
