@@ -12,8 +12,9 @@
 
 - Add a new file to the repo
     - Go ahead and add a new file to the project, using any text editor you like or running a touch command.
-    - `touch newfile.txt` just creates and saves a blank file named newfile.txt.
+    - **New file should have the contents you have created in HT003APT and HT004Apt**
+    - `touch newfile.txt` just creates and saves a blank file named newfile.
 
-            mnelson:myproject mnelson$ touch mnelson.txt
+            mnelson:myproject mnelson$ touch newfile
             mnelson:myproject mnelson$ ls
-            mnelson.txt
+            newfile
