@@ -39,7 +39,7 @@ GETTING STARTED WITH GIT
 
             Your name and email:
 
-            git config --global user.name "yourName"
-            git config --global user.email "yourEmail"
+            git config --global user.name "yourGitHubUserName"
+            git config --global user.email "yourGitHubEmail"
 
 
