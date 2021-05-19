@@ -1,6 +1,7 @@
 - Create a local git repository
  
-- When creating a new project on your local machine using git, you'll first create a new repository (or often, 'repo', for short). 
+- When creating a new project on your local machine using git, you'll first create a new repository (or often, 'repo', for short).
+ 
             - mnelson:Desktop mnelson$ cd ~/Desktop
             - mnelson:Desktop mnelson$ mkdir myproject
             - mnelson:Desktop mnelson$ cd myproject/
