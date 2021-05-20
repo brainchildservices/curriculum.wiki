@@ -16,7 +16,7 @@
 
          * You use Files, URL, or Text Input as shown below,
 
-           ![image](https://user-images.githubusercontent.com/67912894/118983674-4d6ca500-b99a-11eb-9a2f-f41802ceb6ed.png)
+           ![image](https://user-images.githubusercontent.com/67912894/118983810-742adb80-b99a-11eb-85b4-885d429d3d41.png)
 
      * Fix all the issue by yourself if you have any.
 
