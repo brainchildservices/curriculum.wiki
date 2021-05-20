@@ -51,7 +51,20 @@ Add a internal property to the example class called 'Order' of type 'int'".
 https://dotnetfiddle.net/yCSrvC
 
 **Static Modifier**
+--> static class: If a class is defined as static, then the class cannot be instantiated. Meaning an object of the class cannot be created using the new keyword or an instance of the class cannot be created. All the members of a static class have to be static.
+Progam: 1> The wrong way to do it: https://dotnetfiddle.net/Sc0pdg  
+Progam: 2> The right way to do it: https://dotnetfiddle.net/xUQJOO  
 
+
+Q. When do you get the following error?  
+"Compilation error (line 5, col 16): 'Person.address': cannot declare instance members in a static class"  
+
+Ans: If we try to define a non-static member inside a static class.  
+
+Q2. When do you get the following error?  
+"Cannot create an instance of the static class 'Person'"  
+
+Ans: If we try to create an instance(object) of a static class.
 
 References:   
 https://www.w3schools.com/cs/cs_access_modifiers.asp  
