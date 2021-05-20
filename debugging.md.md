@@ -137,3 +137,5 @@
 
     Figure 6. DevTools pauses on the line-of-code breakpoint on line 32
 
+
+For more Visit :- https://developer.chrome.com/docs/devtools/workspaces/
