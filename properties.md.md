@@ -112,8 +112,7 @@ Write string property Batsman
 Write a method Batting  
 	return type int  
 	parameters string batsmanName, int runs  
-In Main Method  
-----------------  
+In Main Method,  
 Assign value to property Batsman  
 Print property Batsman  
 Call method Batting  
