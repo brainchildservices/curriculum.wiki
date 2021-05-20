@@ -47,17 +47,23 @@ Add a protected property to the class 'Student' named 'GraduationYear' of type i
 https://dotnetfiddle.net/D2eAGf  
 
 Q4. Modify the example class  
-Add a internal property to the example class called 'Order' of type 'int'".  
+Add an internal property to the example class called 'Order' of type 'int'".  
 https://dotnetfiddle.net/yCSrvC
 
-**Static Modifier**
---> static class: If a class is defined as static, then the class cannot be instantiated. Meaning an object of the class cannot be created using the new keyword or an instance of the class cannot be created. All the members of a static class have to be static.
+**Static Modifier**  
+--> static class: If a class is defined as static, then the class cannot be instantiated. Meaning an object of the class cannot be created using the new keyword or an instance of the class cannot be created.   
+* All the members of a static class have to be static.   
+* Members of the static class are accessed using the class name  
 Progam: 1> The wrong way to do it: https://dotnetfiddle.net/Sc0pdg  
 Progam: 2> The right way to do it: https://dotnetfiddle.net/xUQJOO  
 
+--> static members: Non-static class can have static members. Static members are also accessed using class name instead of object name since there is only one instance of static members. Only one copy of a static member exists, regardless of how many instances of the class are created.  
+Eg: The Main method in Console Application. It is defined as static because it is the starting point of the application. If there are more instances of the Main method, the program won't be able to know to where to start the execution.  
+Progam: 1> The wrong way to do it: https://dotnetfiddle.net/MIWGFn  
+Progam: 2> The right way to do it: https://dotnetfiddle.net/2Cecax  
 
-Q. When do you get the following error?  
-"Compilation error (line 5, col 16): 'Person.address': cannot declare instance members in a static class"  
+Q1. When do you get the following error?  
+"'Person.address': cannot declare instance members in a static class"  
 
 Ans: If we try to define a non-static member inside a static class.  
 
@@ -65,6 +71,13 @@ Q2. When do you get the following error?
 "Cannot create an instance of the static class 'Person'"  
 
 Ans: If we try to create an instance(object) of a static class.
+
+Exercise:
+1. Modify the example class  
+Modify the 'NewLine' property to make it static.  
+Add a new static method to the class called Version, of type 'int' which returns the number 4.  
+https://dotnetfiddle.net/Yszv7K
+
 
 References:   
 https://www.w3schools.com/cs/cs_access_modifiers.asp  
