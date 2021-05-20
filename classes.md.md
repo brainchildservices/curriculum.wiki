@@ -7,6 +7,8 @@
 
 [Methods](https://github.com/brainchildservices/curriculum/wiki/methods.md)
 
+[C# Access Modifiers](https://github.com/brainchildservices/curriculum/wiki/AccessModifiers.md)
+
 [Properties](https://github.com/brainchildservices/curriculum/wiki/properties.md)  
 
     * [C# C# Method Overloading](classes.md#methodOverLoading)  
