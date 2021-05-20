@@ -21,9 +21,9 @@
             mnelson:myproject mnelson$ ls
             newfile
 
-     - OR.
-             $ git add .
-             # Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
+            OR
+            $ git add .
+            # Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
 
    4. Commit the files that you've staged in your local repository.
 
