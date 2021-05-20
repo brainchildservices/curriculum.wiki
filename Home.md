@@ -45,7 +45,7 @@ We have Following different streams
 
     * [Bootstrap Contents](bootstrap_contents.md#html) 
     * [Bootstrap practicals](bootstrap.md#html)
-    * [Bootstrap Grid](bootstrap.md#css)
+    * [Bootstrap Grid](bootstrap_grid.md#css)
     * [Bootstrap layouts](bootstrap_layout.md)
    
 
