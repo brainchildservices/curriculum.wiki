@@ -1,0 +1,25 @@
+- USE BOOTSTRAP FEATURES AND COMBINE HC010APT AND HC011APT
+    - Combine the HC010APT and HC011APT tasks with Botstrap features and create a beautiful webpage of yours.
+
+
+- GITHUB PAGES SITE CREATION
+    - GitHub Pages are public webpages hosted for free through GitHub.
+    - GitHub users can create and host both personal websites (one allowed per user) and websites related to specific GitHub projects.
+    - Pages lets you do the same things as GitHub, but if the repository is named a certain way and files inside it are HTML or Markdown, you can view the file like any other website.
+
+    - Login to github account ->(https://github.com)
+        - go to https://github.com/new or click the New repository icon from your account homepage.
+            
+        - Name your repository username.github.io, replacing username with your GitHub username. 
+          Be sure it is public and go ahead and tell GitHub to create a README file upon generating the repo.
+
+        - Copy your Repository Code
+
+        - Clone your Repository in your local system using git 
+
+        - Add the files you have created combining HC010APT and HC011APT using Bootstrap features to the repository foldr in your system.
+
+        - Commit and Merge your changes to the repository.
+
+Congrats! You just built your first GitHub Pages site. View it at http://username.github.io.
+    -  Usually the first time your GitHub Pages site is created it takes 5-10 minutes to go live.
