@@ -250,6 +250,7 @@ We have Following different streams
     * [C# OOP](classesOOP.md)  
     * [Class members](ClassMembers.md)
     * [Methods](methods.md)  
+    * [C# Access Modifiers](AccessModifiers.md)  
     * [Properties](properties.md)
     * [C# Method Overloading](classes.md#methodOverLoading)  
     * [Class declarations](classes.md#class-declarations)
