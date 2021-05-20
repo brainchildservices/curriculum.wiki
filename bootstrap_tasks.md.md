@@ -21,5 +21,4 @@
 
         - Commit and Merge your changes to the repository.
 
-Congrats! You just built your first GitHub Pages site. View it at http://username.github.io.
-    -  Usually the first time your GitHub Pages site is created it takes 5-10 minutes to go live.
+Congrats! You just built your first GitHub Pages site. View it at http://username.github.io. Usually the first time your GitHub Pages site is created it takes 5-10 minutes to go live.
