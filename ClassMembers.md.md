@@ -19,3 +19,8 @@ Here Month is an integer constant which is assigned value 12. Since its declared
 
 3. Methods providing services like calculation or other actions on its members: [Methods](https://github.com/brainchildservices/curriculum/wiki/methods.md)     
 4. Properties that define the class features and include actions to fetch and modify them. [Properties](https://github.com/brainchildservices/curriculum/wiki/properties.md)
+
+Exercise:  
+Q1. Create a class Human. Inside class Human declare a string field name & ethnicity, declare a constant legs of type integer.
+Q2. Create a class Mountains. Inside class Mountains, declare fields string location, integer height.
+Q3. Create a class Fruits. Inside class Fruits declare fields name, price, color.
