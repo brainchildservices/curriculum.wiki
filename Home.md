@@ -39,14 +39,15 @@ We have Following different streams
         * [How to Audit Your Website with DevTools Console](devtools.md#html)
 
 * [Bootstrap](introduction.md) (5 days)
-    * [Introduction](BSintroduction.md) 
+    * ID - [Introduction](BSintroduction.md)
+    * ID - [Bootstrap Components](bootstrap_components.md)
+    * PT - [Bootstrap Exercises](bootstrap_tasks.md) 
 
     * [Bootstrap Contents](bootstrap_contents.md#html) 
     * [Bootstrap practicals](bootstrap.md#html)
     * [Bootstrap Grid](bootstrap.md#css)
     * [Bootstrap layouts](bootstrap_layout.md)
-    * [bootstrap Components](bootstrap_components.md)
-    * [Bootstrap Excercises](bootstrap_tasks.md)
+   
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
     * [Validate your HTML code](troubleshooting.md#html)
