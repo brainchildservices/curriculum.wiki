@@ -50,15 +50,6 @@ We have Following different streams
         - [syntax(right and wrong syntax with explanation)](bootstraptypography.md#html)
         - [complicated excercises(let trainess solve it)](bootstraptypography.md#html)
 
-    * [Bootstrap Colors](bootstrap.md#html) 
-        - [what is Colors in BS](bootstrapcolors.md#html)
-        - [why using Colors] (bootstrapcolors.md#html)
-        - [how using Colors] (bootstrapcolors.md#html)
-        - [different Colors] (with example)(bootstrapcolors.md#html)
-        - [different ways Colors can be used](changes can be done)(bootstrapcolors.md#html)
-        - [syntax(right and wrong syntax with explanation)](bootstrapcolors.md#html)
-        - [complicated excercises(let trainess solve it)](bootstrapcolors.md#html)
-
     * [Bootstrap practicals](bootstrap.md#html)
     * [Bootstrap Grid](bootstrap.md#css)
     * [Bootstrap layouts](bootstrap_layout.md)
