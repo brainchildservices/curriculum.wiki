@@ -1,11 +1,4 @@
-    * [Bootstrap Tables](bootstrap.md#html) 
-        - [what is Tables in BS](bootstraptables.md#html)
-        - [why using Tables] (bootstraptables.md#html)
-        - [how using Tables] (bootstraptables.md#html)
-        - [different Tables] (with example)(bootstraptables.md#html)
-        - [different ways Tables can be used(changes can be done to styling)](bootstraptables.md#html)
-        - [syntax(right and wrong syntax with explanation)](bootstraptables.md#html)
-        - [complicated excercises(let trainess solve it)](bootstraptables.md#html)
+
 
     * [Bootstrap List Groups](bootstrap.md#html) 
         - [what is List Groups in BS](bootstraplistgroups.md#html)
@@ -15,15 +8,6 @@
         - [different ways List Groups can be used(what changes can be done)](bootstraplistgroups.md#html)
         - [syntax(right and wrong syntax with explanation)](bootstraplistgroups.md#html)
         - [complicated excercises(let trainess solve it)](bootstraplistgroups.md#html)
-
-    * [Bootstrap Images](bootstrap.md#html) 
-        - [what is Images in BS](bootstrapimages.md#html)
-        - [why using Images](bootstrapimages.md#html)
-        - [how using Images](bootstrapimages.md#html) 
-        - [different Images] (with example)(bootstrapimages.md#html)
-        - [different ways Images can be used(changes can be done to styling)](bootstrapimages.md#html)
-        - [syntax(right and wrong syntax with explanation)](bootstrapimages.md#html)
-        - [complicated excercises(let trainess solve it)](bootstrapimages.md#html)
 
     * [Bootstrap Colors](bootstrap.md#html) 
         - [what is Colors in BS](bootstrapcolors.md#html)
