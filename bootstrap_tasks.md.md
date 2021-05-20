@@ -13,10 +13,13 @@
             
         - Name your repository username.github.io, replacing username with your GitHub username. 
           Be sure it is public and go ahead and tell GitHub to create a README file upon generating the repo.
+            - ![02-name-repo](https://user-images.githubusercontent.com/29180114/118946249-d02e3980-b973-11eb-85aa-5b42415a55dd.png)
 
         - Copy your Repository Code
+            - ![image](https://user-images.githubusercontent.com/29180114/118946723-4df24500-b974-11eb-850c-1d2aad2cb553.png)
 
         - Clone your Repository in your local system using git 
+            - ![image](https://user-images.githubusercontent.com/29180114/118946963-8134d400-b974-11eb-8db1-90d38e1aa324.png)
 
         - Add the files you have created combining HC010APT and HC011APT using Bootstrap features to the repository foldr in your system.
 
