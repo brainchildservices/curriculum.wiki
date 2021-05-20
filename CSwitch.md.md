@@ -20,25 +20,26 @@ Example 3: Switch statement with grouped cases
 https://dotnetfiddle.net/8yLXIw
 
 Exercise:
-Q7: Write a program to take a weekday number from the user and accordingly print the day of the week.
-Test Data :
-Enter a weekday number: 5
-Expected Output :
-Its Thursday.
+Q> Redo Q8 to Q12 from section [C# Conditions and If Statements](https://github.com/brainchildservices/curriculum/wiki/Cif.md) using switch statement
+Q1: Write a program to take a weekday number from the user and accordingly print the day of the week.  
+Test Data :  
+Enter a weekday number: 5  
+Expected Output :  
+Its Thursday.  
 
-Q2: Write a program to take a month number from the user and accordingly print the month of the year.
-Test Data :
-Enter a month number: 3
-Expected Output :
-Its March.
+Q2: Write a program to take a month number from the user and accordingly print the month of the year.  
+Test Data :  
+Enter a month number: 3  
+Expected Output :  
+Its March.  
 
-Q3: Write a program that takes 2 numbers from the user. Next the user is asked to enter any of the arithmetic operator(+,-,*,/). Based on the arithmetic operator entered the user should be displayed the result of number1 operator number 2
-Test Data:
-Enter number 1: 10
-Enter number 2: 5
-Enter arithmetic operator: /
-Expected Output :
-The quotient of 10 divided by 5 is 2
+Q3: Write a program that takes 2 numbers from the user. Next the user is asked to enter any of the arithmetic operator(+,-,*,/). Based on the arithmetic operator entered the user should be displayed the result of number1 operator number 2  
+Test Data:  
+Enter number 1: 10  
+Enter number 2: 5  
+Enter arithmetic operator: /  
+Expected Output :  
+The quotient of 10 divided by 5 is 2  
 
 Q4: Write a program to enter month number and print number of days in month. (Use Switch statement with grouped cases)  
 Test Data:  
@@ -46,10 +47,10 @@ Enter a number: 1
 Expected Output :  
 31 days  
 
-Q5: Write a program to create calculator using switch Statement
+Q5: Write a program to create calculator using switch Statement  
 Test Data:  
 Enter first integer: 10  
 Enter the operand (+, -, *, /): *  
 Enter first integer: 20  
 Expected Output :  
-10 * 20=200
+10 * 20=200  
