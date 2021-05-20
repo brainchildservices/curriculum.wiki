@@ -116,6 +116,7 @@
     DevTools executes inputsAreEmpty() without stepping into it. Notice how DevTools skips a few lines of code. This is because inputsAreEmpty() 
     evaluated to false, so the if statement's block of code didn't execute.
 
+***
 
   **Step 5: Set a line-of-code breakpoint**
 
