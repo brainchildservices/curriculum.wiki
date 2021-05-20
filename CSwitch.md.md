@@ -20,7 +20,7 @@ Example 3: Switch statement with grouped cases
 https://dotnetfiddle.net/8yLXIw
 
 Exercise:
-Q> Redo Q8 to Q12 from section [C# Conditions and If Statements](https://github.com/brainchildservices/curriculum/wiki/Cif.md) using switch statement
+Q> Redo Q8 to Q12 from section [C# Conditions and If Statements](https://github.com/brainchildservices/curriculum/wiki/Cif.md) using switch statement  
 Q1: Write a program to take a weekday number from the user and accordingly print the day of the week.  
 Test Data :  
 Enter a weekday number: 5  
