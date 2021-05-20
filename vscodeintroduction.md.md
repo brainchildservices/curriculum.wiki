@@ -37,8 +37,10 @@ GET STARTED WITH VS CODE
         
 - Left Tool Bar
     - The File Explorer
+      - The Explorer is used to browse, open, and manage all of the files and folders in your project.
     - Search
     - Source Control
+      - VS Code ships with a Git source control manager (SCM) extension.
     - The Debugger
     - The Extensions
       - An extension is a small package you can load into VS Code that makes working with various resources easier.
