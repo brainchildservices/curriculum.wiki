@@ -14,7 +14,9 @@
      * Add a Box model below the first row and display a personal info of yourself with Photo.
      * Go to [HTML Valicator](https://validator.w3.org/nu/) and upload your Edited file and check to find your code is in proper way.
 
-         * You use Files, URL, or Text Input Also. 
+         * You use Files, URL, or Text Input as shown below,
+
+           ![image](https://user-images.githubusercontent.com/67912894/118983674-4d6ca500-b99a-11eb-9a2f-f41802ceb6ed.png)
 
      * Fix all the issue by yourself if you have any.
 
