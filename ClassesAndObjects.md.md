@@ -60,9 +60,9 @@ Ans: We need to create an object of the class using the new keyword if we are as
 Classname objectName=new ClassName();
 
 Exercise:  
-Q1. Create a public class Furniture. In Main method create an object chair of class Furniture.
-Q2. Create a public class Vehicle. In Main method create an object bike of class Vehicle.
-Q3. Create a public class Grocery. In Main method create an object vegetable of class Grocery.
+Q1. Create a public class Furniture. In Main method create an object chair of class Furniture.  
+Q2. Create a public class Vehicle. In Main method create an object bike of class Vehicle.  
+Q3. Create a public class Grocery. In Main method create an object vegetable of class Grocery.  
 
 
 
