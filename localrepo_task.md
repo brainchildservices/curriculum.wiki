@@ -32,3 +32,16 @@
 
    5. At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL. 
      - ![copy-remote-repository-url-quick-setup](https://user-images.githubusercontent.com/29180114/118916291-47e86e00-b94c-11eb-85ae-78fd528fb1ab.png)
+
+   6. In the Command prompt, add the URL for the remote repository where your local repository will be pushed.
+
+            $ git remote add origin  <REMOTE_URL> 
+            # Sets the new remote
+            $ git remote -v
+            # Verifies the new remote URL
+
+   7. Push the changes in your local repository to GitHub.
+
+            $ git push origin main
+            # Pushes the changes in your local repository up to the remote repository you specified as the origin
+
