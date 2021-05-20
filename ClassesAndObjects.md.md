@@ -55,6 +55,10 @@ Car Audi=new Car();
 An object cannot be created when the class is static. Members of the static classes are accessed using the classname.
 
 
+Exercise:  
+Q1. Create a public class Furniture. In Main method create an object chair of class Furniture.
+Q2. Create a public class Vehicle. In Main method create an object bike of class Vehicle.
+Q3. Create a public class Grocery. In Main method create an object vegetable of class Grocery.
 
 
 
