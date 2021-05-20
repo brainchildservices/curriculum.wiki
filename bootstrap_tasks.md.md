@@ -9,6 +9,7 @@
 
     - Login to github account ->(https://github.com)
         - go to https://github.com/new or click the New repository icon from your account homepage.
+            - ![01-create-repo](https://user-images.githubusercontent.com/29180114/118946230-cd334900-b973-11eb-8b20-c443284060a9.png)
             
         - Name your repository username.github.io, replacing username with your GitHub username. 
           Be sure it is public and go ahead and tell GitHub to create a README file upon generating the repo.
