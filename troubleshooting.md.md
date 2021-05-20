@@ -1,0 +1,14 @@
+  * **Validate your HTML code**
+
+      please Clone the [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting) to your Local Storage, to Continue
+
+      After you Clone Troubleshooting Repository, you get 2 files `index.html` & `starter-template.css`.
+
+      once you open the index page, you can see a window like this.
+
+      ![image](https://user-images.githubusercontent.com/67912894/118978760-53ac5280-b995-11eb-8451-9623624dcc80.png)
+
+      _**Tasks:**_
+
+        * Add 2 more Box Model in the same row using Row & Column.
+        * Add a Box model below the first row and display a personal info of yourself with Photo.
