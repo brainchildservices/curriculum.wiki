@@ -8,10 +8,54 @@ To control the visibility of class members (the security level of each individua
 To achieve "Encapsulation" - which is the process of making sure that "sensitive" data is hidden from users. This is done by declaring fields as private.
 
 
+**public:** The code is accessible for all classes  
+https://dotnetfiddle.net/lPpysl  
+
+**private:** The code is only accessible within the same class  
+https://dotnetfiddle.net/Qgi6om  
+
+**protected:** The code is accessible within the same class, or in a class that is inherited from that class.  
+https://dotnetfiddle.net/caGRTP
+
+**internal:** The code is only accessible within its own assembly, but not from another assembly.  
+https://dotnetfiddle.net/HexZgm
+
+**protected internal:** The type or member can be accessed by any code in the assembly in which it's declared, or from within a derived class in another assembly.  
+https://dotnetfiddle.net/z5R5gm
+
+**private protected:** The type or member can be accessed only within its declaring assembly, by code in the same class or in a type that is derived from that class.  
+https://dotnetfiddle.net/9tsrXy
+
+When do you get the following error?
+Person.address' is inaccessible due to its protection level  
+
+Ans: If we try to access a private field outside the class where it is declared, we would get this error.  
+
+Exercise:  
+Q1. Modify the example class  
+Make the class public  
+Add a public method named 'GetAge' that returns an int.  
+https://dotnetfiddle.net/CaV4mw
+
+Q2. Modify the example class Person  
+Make the class private  
+Add a private method to the example class that contains the method body "return Age.ToString()".  
+https://dotnetfiddle.net/ByvI6P  
+
+Q3. Modify the example classes  
+Add a protected property to the class 'Student' named 'GraduationYear' of type int.  
+https://dotnetfiddle.net/D2eAGf  
+
+Q4. Modify the example class  
+Add a internal property to the example class called 'Order' of type 'int'".  
+https://dotnetfiddle.net/yCSrvC
 
 
 
 References:   
 https://www.w3schools.com/cs/cs_access_modifiers.asp  
+https://dotnetcademy.net/Learn/2040/Pages/1  
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers  
+ 
 
 
