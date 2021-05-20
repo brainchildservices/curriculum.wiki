@@ -54,7 +54,8 @@ Car Audi=new Car();
 
 An object cannot be created when the class is static. Members of the static classes are accessed using the classname.
 
-Q. What do you have to do if you are asked to create an instance of a class or object of a class or instantiate the class?
+Q. What do you have to do if you are asked to create an instance of a class or object of a class or instantiate the class?  
+
 Ans: We need to create an object of the class using the new keyword if we are asked to create instance of a class or object of a class or instantiate the class  
 Classname objectName=new ClassName();
 
