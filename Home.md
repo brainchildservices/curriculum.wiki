@@ -40,9 +40,6 @@ We have Following different streams
 
 * [Bootstrap](introduction.md) (5 days)
     * [Introduction](BSintroduction.md) 
-        * [what is bootstrap](whatBS.md#html)
-        * [why using bootstrap](whyBS.md#html)
-        * [Explain a basic bootstrap template](basicexampleBS.md#html)
     
     * [Bootstrap Typography](bootstrap.md#html) 
         - [what is Typography in BS](bootstraptypography.md#html)
