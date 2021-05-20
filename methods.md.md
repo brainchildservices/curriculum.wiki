@@ -32,11 +32,17 @@ If the method is not static, we can call the method using the format.
 
 Exercise: 
 
-Q1. Write a Class Calculator. Inside class calculator create a method Greater which returns an integer. Greater has two int parameters. It checks which of the two number is greater and returns the greater value. Call the method Greater in Main method, Print the value returned by Method Greater.
+Q1. Create a class Printer. Inside class Printer create a method Welcome that prints "Welcome to BrainChild". Create another Method GoodDay that prints "Have a nice day". Call both the methods in Main method. 
 
-Q2. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false. Call the method PrimeChecker in Main method, Print the value returned by Method PrimeChecker .
+Q2. Create a class Printer. Inside class Printer create a method that takes one string input name that prints "Welcome George" where George is name entered by user. Call both the methods in Main method. 
 
-Q3. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false.
+Q3. Create a class calculator. Inside class calculator, create a method Sum. The Sum method takes two integer parameters and returns an integer. Call both the methods in Main method to print the result.
+
+Q4. Write a Class Calculator. Inside class calculator create a method Greater which returns an integer. Greater has two int parameters. It checks which of the two number is greater and returns the greater value. Call the method Greater in Main method, Print the value returned by Method Greater.
+
+Q5. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false. Call the method PrimeChecker in Main method, Print the value returned by Method PrimeChecker .
+
+Q6. Write a Class Calculator. Inside class calculator create a method PrimeChecker which returns a bool value. PrimeChecker has one int parameter. It checks if the input parameter is prime or not and returns true if its prime otherwise returns false.
 In main method, declare an int array. Allow user to input the size of array, and the numbers into the array.
 Use the method PrimeChecker to check if the numbers stored in the array are prime or not and count the number of prime numbers and display the count.
 
