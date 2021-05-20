@@ -8,11 +8,11 @@
             mnelson:Desktop mnelson$ mkdir myproject
             mnelson:Desktop mnelson$ cd myproject/
 
-   - To initialize a git repository in the root of the folder, run the git init command:
+   2. To initialize a git repository in the root of the folder, run the git init command:
  
             $ git init -b main
 
-   - Add a new file to the repo
+   3. Add a new file to the repo
     - Go ahead and add a new file to the project, using any text editor you like or running a touch command.
     - **New file should have the contents you have created in HT003APT and HT004Apt**
     - `touch newfile.txt` just creates and saves a blank file named newfile.
@@ -21,14 +21,14 @@
             mnelson:myproject mnelson$ ls
             newfile
 
-    - OR
-            $ git add .
-            # Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
+    - OR.
+             $ git add .
+             # Adds the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
 
-   - Commit the files that you've staged in your local repository.
+   4. Commit the files that you've staged in your local repository.
 
             $ git commit -m "First commit"
             # Commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
 
-   - At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL. 
+   5. At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL. 
      - ![copy-remote-repository-url-quick-setup](https://user-images.githubusercontent.com/29180114/118916291-47e86e00-b94c-11eb-85ae-78fd528fb1ab.png)
