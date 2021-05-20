@@ -83,7 +83,7 @@ We have Following different streams
     * [Bootstrap practicals](bootstrap.md#html)
     * [Bootstrap Grid](bootstrap.md#css)
     * [Bootstrap layouts](bootstrap.md)
-    * [bootstrap Components](bootstrap.md)
+    * [bootstrap Components](bootstrap_components.md)
     * [Bootstrap Excercises](bootstrap.md)
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
