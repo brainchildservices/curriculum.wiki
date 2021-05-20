@@ -40,15 +40,6 @@ We have Following different streams
 
 * [Bootstrap](introduction.md) (5 days)
     * [Introduction](BSintroduction.md) 
-    
-    * [Bootstrap Typography](bootstrap.md#html) 
-        - [what is Typography in BS](bootstraptypography.md#html)
-        - [why using Typography](bootstraptypography.md#html)
-        - [how using Typography](bootstraptypography.md#html)
-        - [different Typography (with example)](bootstraptypography.md#html)
-        - [different styles Typography can be shown.](bootstraptypography.md#html)
-        - [syntax(right and wrong syntax with explanation)](bootstraptypography.md#html)
-        - [complicated excercises(let trainess solve it)](bootstraptypography.md#html)
 
     * [Bootstrap Contents](bootstrap_contents.md#html) 
     * [Bootstrap practicals](bootstrap.md#html)
