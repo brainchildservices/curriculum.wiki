@@ -14,8 +14,6 @@
 
        ![image](https://user-images.githubusercontent.com/67912894/119120187-9fb8cf00-ba49-11eb-99c3-ce508c4a3162.png)
 
-       _ie:_ Topic 3 Should be on Top And Topic 1 Should be at Bottom
-
        Hints:
          * You can change the alignment by adjusting BOX MODEL Properties. 
          * Try to use Developer Tools to change the alignment.
