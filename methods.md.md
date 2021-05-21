@@ -24,7 +24,10 @@ Method name − Method name is a unique identifier and it is case sensitive.
 Parameter list − Enclosed between parentheses, the parameters are used to pass and receive data from a method. Parameters are listed as   
 `DataType variablaname` 
 
-Method body − This contains the set of instructions needed to complete the required activity.
+Method body − This contains the set of instructions needed to complete the required activity.  
+
+![image](https://user-images.githubusercontent.com/46965212/119094671-f6fd7600-ba2e-11eb-95de-e65ef5629a9c.png)
+
 
 _Calling Methods_  
 If the method is not static, we can call the method using the format.  
