@@ -34,5 +34,5 @@
             document.write(text) 	                Write into the HTML output stream
 
 - REF LINK:
-           - https://www.w3schools.com/js/js_htmldom_document.asp
-           - https://www.w3schools.com/js/js_object_methods.asp
+    - https://www.w3schools.com/js/js_htmldom_document.asp
+    - https://www.w3schools.com/js/js_object_methods.asp
