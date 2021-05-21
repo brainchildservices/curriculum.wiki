@@ -28,6 +28,7 @@ Eg: We use the same seive to coarser particles from wheat flour and rice flour. 
 **Can we overload method by changing the return type?**  
 Ans: No. return type of a method is not part of the signature of the method. So we can't do method overloading if the method names and parameter list are same but with different return type.  
 So we basically cannot have 2 methods that have the same name unless their parameter list varies.
+Eg: Wrong syntax:  
 https://dotnetfiddle.net/J0U4e0
 
 Exercise using method overloading.  
