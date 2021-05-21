@@ -1,12 +1,12 @@
   * Check why your content is not aligned correctly
 
-    Since You have Cloned Our [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting), you have a basic web template.
+    Since You have Cloned Our [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting), you have a basic HTML Webpage template.
 
-     Task 1. Create a Short bio as Shown in Below image
+    * Task 1. Replace the Existing Content in the Page & Create a Short bio as Shown in Below image
 
        ![image](https://user-images.githubusercontent.com/67912894/119118191-9af31b80-ba47-11eb-88b9-3ebed101416b.png)
 
-     Task 2. integrate below Section to our existing Page from [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting).
+     Task 2. Create and Implement below Section to our existing Page from [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting).
 
        ![image](https://user-images.githubusercontent.com/67912894/119120187-9fb8cf00-ba49-11eb-99c3-ce508c4a3162.png)
 
