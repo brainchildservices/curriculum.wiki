@@ -1,6 +1,28 @@
 - JAVASCRIPT METHODS
+    - Functions and methods are the same in JavaScript, but a method is a function, which is a property of an object.
     - JavaScript methods are actions that can be performed on objects.
     - Methods are functions stored as object properties.
+    - The method is a function associated with an object. 
+    - The following is an example of a method in JavaScript −
+
+                    <html>
+                    <head>
+                       <script>
+                          var employee = {
+                             empname: "Alan",
+                             department : "Economics",
+                             id : 002,
+                             details : function() {
+                                return this.empname + " with Department " + this.department;
+                             }
+                          };
+
+                          document.write(employee.details());
+                       </script>
+                    </head>
+                    </html>
+
+        - output --> Alan with Department Economics
 
 - JAVASCRIPT DOM DOCUMENT 
     - The HTML DOM document object is the owner of all other objects in your web page.
