@@ -33,12 +33,28 @@
     - Functions are objects.
     - Define a Function.
         - There are a few different ways to define a function in JavaScript:
-            - A Function Declaration defines a named function. To create a function declaration you use the function keyword followed by the name of the function.
+
+            - A **Function Declaration** defines a named function. To create a function declaration you use the function keyword followed by the name of the function.
 
                     When using function declarations, the function definition is hoisted, thus allowing the function to be used before it is defined.
                         
                         function name(parameters){
                             statements
+                            }
+
+            - A **Function Expressions** defines a named or anonymous function. An anonymous function is a function that has no name. 
+
+                    Function Expressions are not hoisted, and therefore cannot be used before they are defined.
+
+                        let name = function(parameters){
+                              statements
+                            }
+
+            - An **Arrow Function Expression** is a shorter syntax for writing function expressions. 
+                    An Arrow Function Expression is a shorter syntax for writing function expressions. 
+
+                        let name = (parameters) => {
+                              statements
                             }
 
 - JAVASCRIPT DOM DOCUMENT 
