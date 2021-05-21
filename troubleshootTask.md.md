@@ -6,7 +6,7 @@
 
        ![image](https://user-images.githubusercontent.com/67912894/119118191-9af31b80-ba47-11eb-88b9-3ebed101416b.png)
 
-    * Task 2. Create a card format as shown below.
+    * Task 2. Create a card format as shown below. ([Basic Card Snippet](https://jsfiddle.net/L4fmc8x7/3/))
 
        ![image](https://user-images.githubusercontent.com/67912894/119133654-c5e66b00-ba59-11eb-9dac-87078c931dd7.png)
 
@@ -15,6 +15,12 @@
        ![image](https://user-images.githubusercontent.com/67912894/119120187-9fb8cf00-ba49-11eb-99c3-ce508c4a3162.png)
 
        _ie:_ Topic 3 Should be on Top And Topic 1 Should be at Bottom
+
+       Hints:
+         * You can change the alignment by adjusting BOX MODEL Properties. 
+         * Try to use Developer Tools to change the alignment.
+         * Once you are in developer tool inspect on the card and then you can see the Properties of the card.
+         * You can change properties and see the changes immediately in the browser.
 
 ***
 
