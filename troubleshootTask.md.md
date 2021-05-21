@@ -6,9 +6,11 @@
 
        ![image](https://user-images.githubusercontent.com/67912894/119118191-9af31b80-ba47-11eb-88b9-3ebed101416b.png)
 
-    * Task 2. Create and Implement below Section to our existing Page from [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting).
+    * Task 2. Create and Implement an inverted/Flip to Left format of the below Section to our existing Page.
 
        ![image](https://user-images.githubusercontent.com/67912894/119120187-9fb8cf00-ba49-11eb-99c3-ce508c4a3162.png)
+
+       _ie:_ Topic 3 Should be on Top And Topic 1 Should be at Bottom
 
 ***
 
