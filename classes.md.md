@@ -13,6 +13,8 @@
 
 [C# Method Overloading](https://github.com/brainchildservices/curriculum/wiki/methodOverLoading.md)
 
+[C# Inheritance](https://github.com/brainchildservices/curriculum/wiki/Inheritance.md)
+
     * [Class declarations](classes.md#class-declarations)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
