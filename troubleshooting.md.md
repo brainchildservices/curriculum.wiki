@@ -31,9 +31,11 @@
 
        ![image](https://user-images.githubusercontent.com/67912894/119094557-d7fee400-ba2e-11eb-88b9-7f810f41c804.png)
 
-
 ***
 
+Tasks:
 
+    * Validate Your HTML file and verify its in Proper Format.
+    * Correct if there any issues with the code, if you don't know how to fix the issue, check online and attach the Reference link as comment
 
 Ref:- https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS
