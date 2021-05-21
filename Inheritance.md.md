@@ -24,4 +24,5 @@ https://www.c-sharpcorner.com/UploadFile/0c1bb2/types-of-inheritance-in-C-Sharp/
 https://www.c-sharpcorner.com/UploadFile/9582c9/inheritance-with-example-in-C-Sharp/  
 https://www.c-sharpcorner.com/UploadFile/e06010/playing-with-inheritance-in-C-Sharp-net/  
 https://www.c-sharpcorner.com/article/overview-of-inheritance-in-c-sharp/  
+https://docs.google.com/document/d/1GORN4Vz00hJH5esOHpAPrl9tALIfn4tIdH8qPB7yEnI/edit?usp=sharing
  
