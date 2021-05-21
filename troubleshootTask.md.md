@@ -16,7 +16,8 @@
 
        Hints:
          * You can change the alignment by adjusting BOX MODEL Properties (Such as `Margin, Padding, Height & Width`). 
-         * Try to use Developer Tools to change the alignment.
+         * Try to use Developer Tools to change the alignment. (You can Access by Pressing **F12**)
+         * A window should pop up like this [Image](https://user-images.githubusercontent.com/67912894/119143623-6ee69300-ba65-11eb-8bdc-2a0d9242f911.png)
          * Once you are in developer tool inspect on the card and then you can see the Properties of the card.
          * You can change properties and see the changes immediately in the browser.
 
