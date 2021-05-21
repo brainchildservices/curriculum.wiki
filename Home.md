@@ -51,7 +51,7 @@ We have Following different streams
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
     * [Validate your HTML code](troubleshooting.md#html)
-    * [Do your CSS validation](troubleshooting.md#html)
+    * [Do your CSS validation](troubleshootingcss.md)
     * [Examine and edit your webpage 
       through box mode](troubleshooting.md#html)
     * [Check why your content is not 
