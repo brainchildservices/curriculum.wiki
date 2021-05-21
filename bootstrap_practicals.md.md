@@ -1,6 +1,9 @@
 - WORKOUT WITH YOUR BOOTSTRAP SKILLS AND CREATE A RESUME TEMPLATE
     - Should follow the layout of below given resume example.
-        - ![image](https://user-images.githubusercontent.com/29180114/119090744-9f104080-ba29-11eb-86ce-4f360372c509.png)
+        - ![image](https://user-images.githubusercontent.com/29180114/119098305-5067a400-ba33-11eb-8bd0-1a688cb2eb3f.png)
+        - ![image](https://user-images.githubusercontent.com/29180114/119098389-67a69180-ba33-11eb-98b7-c8a278732873.png)
+        - ![image](https://user-images.githubusercontent.com/29180114/119098444-7a20cb00-ba33-11eb-8e68-e1d5813d4291.png)
+
 
     - You can give 'Lorem Ipsum' as the text content.
     - Lorem Ipsum : In publishing and graphic design, Lorem ipsum is a placeholder text 
