@@ -17,4 +17,11 @@ Method Over-riding
 
 
 References:  
+https://www.c-sharpcorner.com/article/overview-of-inheritance-in-c-sharp/ 
+https://www.w3schools.com/cs/cs_inheritance.asp  
+https://www.geeksforgeeks.org/c-sharp-inheritance/  
+https://www.c-sharpcorner.com/UploadFile/0c1bb2/types-of-inheritance-in-C-Sharp/  
+https://www.c-sharpcorner.com/UploadFile/9582c9/inheritance-with-example-in-C-Sharp/  
+https://www.c-sharpcorner.com/UploadFile/e06010/playing-with-inheritance-in-C-Sharp-net/  
 https://www.c-sharpcorner.com/article/overview-of-inheritance-in-c-sharp/  
+ 
