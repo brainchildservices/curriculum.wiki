@@ -53,7 +53,7 @@ We have Following different streams
     * [Validate your HTML code](troubleshooting.md#html)
     * [Do your CSS validation](troubleshootingcss.md)
     * [Examine and edit your webpage 
-      through box mode](troubleshooting.md#html)
+      through box model](troubleshootingBox.md#html)
     * [Check why your content is not 
       aligned correctly](troubleshooting.md#html)
     * [Linter - Analyze and format given code 
