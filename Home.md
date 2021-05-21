@@ -55,7 +55,7 @@ We have Following different streams
     * [Examine and edit your webpage 
       through box model](troubleshootingBox.md#html)
     * [Check why your content is not 
-      aligned correctly](troubleshooting.md#html)
+      aligned correctly](troubleshootTask.md#html)
     * [Linter - Analyze and format given code 
       for syntax errors](troubleshootingLinter.md#html)
 
