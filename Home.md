@@ -44,7 +44,7 @@ We have Following different streams
     * PT - [Bootstrap Exercises](bootstrap_tasks.md) 
 
     * [Bootstrap Contents](bootstrap_contents.md#html) 
-    * [Bootstrap practicals](bootstrap.md#html)
+    * [Bootstrap practicals](bootstrap_practicals.md#html)
     * [Bootstrap Grid](bootstrap_grid.md#css)
     * [Bootstrap layouts](bootstrap_layout.md)
    
