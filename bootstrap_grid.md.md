@@ -1,0 +1,6 @@
+- BOOTSTRAP GRID SYSTEM
+   - Bootstrap’s grid system uses a series of containers, rows, and columns to layout and align content. It’s built with flexbox and is fully responsive.
+   - Take some time to look into the magical grid system bootstrap providing
+      - https://getbootstrap.com/docs/4.3/layout/grid/
+      - http://www-db.deis.unibo.it/courses/TW/DOCS/w3schools/bootstrap/bootstrap_grid_basic.asp.html
+      - https://www.youtube.com/watch?v=YfmKSegokuA
