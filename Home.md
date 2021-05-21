@@ -118,6 +118,8 @@ We have Following different streams
     * [Default Value?](jsobjects.md#html)
     * [Complicated Exercise.](jsobjects.md#html)
 
+* [JSMethods](jsmethod.md) ()
+
 * [DEBUGGING](debugging.md) ()
     * [Debug given CSS](debugging.md#html)
     * [Edit the source code directly 
