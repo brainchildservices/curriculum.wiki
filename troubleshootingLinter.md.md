@@ -13,12 +13,17 @@
   However, it is not very convenient to have to copy and paste your code over to a web page to check its validity several times. What you really want is 
   a linter that will fit into your standard workflow with the minimum of hassle. Click to [Learn More](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS#linters)
 
+
+
 ***
 
   Tasks:- 
 
    1. Learn About how to Use Linters in Code Editors.
-   2. learn how to use linters in VS code for Html & CSS validation. (You can Use this Repo. [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting))
+   2. [Learn how to use linters in VS code](https://www.youtube.com/watch?v=cMrDePs86Uo). (You can Use this Repo. [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting)).   
+
+
+
    3. Fix the issues if you have any.
     
 
