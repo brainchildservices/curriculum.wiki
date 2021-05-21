@@ -35,7 +35,7 @@ Exercise using method overloading.
 
 Q1> Create a class Shapes. Create overload for method Area that returns the area of the shapes(square, rectangle & Trapezium.). Call the method and print the results.
 
-Q2> Create class Calculator. Create overload for method Product that returns the product value.
+Q2> Create class Calculator. Create overload for method Product that returns the product(multiplication) value.
 * With 2 integer parameter.  
 * With 2 double parameter  
 * With 2 integer and 1 double parameter  
