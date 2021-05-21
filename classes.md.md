@@ -11,7 +11,8 @@
 
 [Properties](https://github.com/brainchildservices/curriculum/wiki/properties.md)  
 
-    * [C# C# Method Overloading](classes.md#methodOverLoading)  
+[C# Method Overloading](https://github.com/brainchildservices/curriculum/wiki/methodOverLoading.md)
+
     * [Class declarations](classes.md#class-declarations)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
