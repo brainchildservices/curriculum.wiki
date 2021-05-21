@@ -218,7 +218,7 @@ We have Following different streams
     * [C# Access Modifiers](AccessModifiers.md)  
     * [Properties](properties.md)
     * [C# Method Overloading](methodOverLoading.md)  
-    * [Class declarations](classes.md#class-declarations)
+    * [Inheritance](Inheritance.md)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
     * [Events](classes.md#events)
