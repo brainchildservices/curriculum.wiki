@@ -27,10 +27,7 @@
 
       - Create a simple webpage using container.
       - Create a simple webpage using container-fluid.
-      - Create a 3*3 grid webpage
-         - Use all grid classes
-         - Use a background image 
-         - Use container or container-fluid
+      
      
 * [Bootstrap GridSystem](bootstrap.md#html)
  
@@ -60,3 +57,7 @@
    - [different ways Grid System can be used.](bootstrapgrid.md#html)
    - [syntax(right and wrong syntax with explanation)](bootstrapgrid.md#html)
    - [complicated excercises(let trainess solve it)](bootstrapgrid.md#html)
+       - Create a 3*3 grid webpage
+         - Use all grid classes
+         - Use a background image 
+         - Use container or container-fluid
