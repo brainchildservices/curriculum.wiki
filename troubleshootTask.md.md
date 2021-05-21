@@ -2,7 +2,7 @@
 
     Since You have Cloned Our [Troubleshooting Repository](https://github.com/brainchildservices/Troubleshooting), you have a basic HTML Webpage template.
 
-    * Task 1. Replace the Existing Content in the Page & Create a Short bio as Shown in Below image
+    * Task 1. Replace the Existing Content in the Page & Create a Short bio as Shown in Below image ([About HTML Snippet Demo](https://www.bootdey.com/snippets/view/about-me#html))
 
        ![image](https://user-images.githubusercontent.com/67912894/119118191-9af31b80-ba47-11eb-88b9-3ebed101416b.png)
 
