@@ -10,7 +10,7 @@
 
        ![image](https://user-images.githubusercontent.com/67912894/119133654-c5e66b00-ba59-11eb-9dac-87078c931dd7.png)
 
-    * Task 2. Change the Styling and make the card contents as shown below
+    * Task 3. Change the Styling and make the card contents as shown below
 
        ![image](https://user-images.githubusercontent.com/67912894/119120187-9fb8cf00-ba49-11eb-99c3-ce508c4a3162.png)
 
