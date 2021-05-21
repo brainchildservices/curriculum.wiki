@@ -56,8 +56,8 @@ We have Following different streams
       through box mode](troubleshooting.md#html)
     * [Check why your content is not 
       aligned correctly](troubleshooting.md#html)
-    * [Analyze and format given code 
-      for syntax errors](troubleshooting.md#html)
+    * [Linter - Analyze and format given code 
+      for syntax errors](troubleshootingLinter.md#html)
 
 
 [JAVASCRIPT]()
