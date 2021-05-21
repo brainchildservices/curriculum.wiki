@@ -56,7 +56,7 @@ We have Following different streams
       through box model](troubleshootingBox.md#html)
     * [Check why your content is not 
       aligned correctly](troubleshootTask.md#html)
-    * [Linter - Analyze and format given code 
+    * [Linting - Analyze and format given code 
       for syntax errors](troubleshootingLinter.md#html)
 
 
