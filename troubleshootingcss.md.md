@@ -21,5 +21,4 @@
          * Validate by File Upload:- In this Option you can upload your CSS file
          * Validate by Direct Input:- In this Option you can add text/code content of the CSS
     * Fix the Issues if you Found any.
-    * Fix the Issues if you Found any.
 
