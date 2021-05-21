@@ -120,6 +120,10 @@ We have Following different streams
 
 * [JSMethods](js_method.md) ()
 
+* [JSEvents](js_events.md) ()
+
+* [JSProperty](js_property.md) ()
+
 * [DEBUGGING](debugging.md) ()
     * [Debug given CSS](debugging.md#html)
     * [Edit the source code directly 
