@@ -7,9 +7,13 @@ Polymorphism means the ability to take different forms. Method Overloading is a 
 What is Method Signature?  
 Method Signature includes parameters list i.e. the number of the parameters, order of the parameters, and data types of the parameters.
 So whatever comes inside the method parenthesis would define the signature of the method.
+![image](https://user-images.githubusercontent.com/46965212/119122647-5ae26780-ba4c-11eb-85a1-11fbbb56e636.png)
+
 
 What is method overloading?
 Two or more than two methods having the same name but different parameters is what we call method overloading in C#. The program would decide which method it would call based on the arguments it has.  
+Example program: 
+https://dotnetfiddle.net/K6hbks
 
 How to achieve method overloading?  
 Method overloading can be achieved by the following:  
@@ -28,3 +32,6 @@ https://www.w3schools.com/cs/cs_method_overloading.asp
 https://www.geeksforgeeks.org/c-sharp-method-overloading/  
 https://www.c-sharpcorner.com/UploadFile/0c1bb2/method-oveloading-and-overriding-C-Sharp/  
 https://www.tutorialspoint.com/What-is-method-overloading-in-Chash  
+
+Exercise:  
+1. 
