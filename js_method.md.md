@@ -91,3 +91,4 @@
 - REF LINK:
     - https://www.w3schools.com/js/js_htmldom_document.asp
     - https://www.w3schools.com/js/js_object_methods.asp
+    - https://codeburst.io/javascript-functions-understanding-the-basics-207dbf42ed99
