@@ -30,23 +30,22 @@ We have Following different streams
    * TL015APT - [create a repository locally and push to GitHub repo](localrepo_task#tools.md) 
 
  
-    * [Dev Tools](devtools.md) (1 week)
-        * [Introduction(Test for different resolution, Network Tab, CSS property instruction)](devtools.md#html)
-        * [How to Access?](devtools.md#html)
-        * [How using for Website Diagnosis](devtools.md#html)
-        * [How Perform Live Edits to a Webpage](devtools.md#html)
-        * [How Debug JavaScript Code with the DevTools Console](devtools.md#html)
-        * [How to Audit Your Website with DevTools Console](devtools.md#html)
+    * TL016APT [Dev Tools](devtoolbar.md) (1 week)
+        * [Introduction(Test for different resolution, Network Tab, CSS property instruction)](devtoolbar.md)
+        * [How to Access?](devtoolbar.md)
+        * [How using for Website Diagnosis](devtoolbar.md)
+        * [How Perform Live Edits to a Webpage](devtoolbar.md)
+        * [How Debug JavaScript Code with the DevTools Console](devtoolbar.md)
+        * [How to Audit Your Website with DevTools Console](devtoolbar.md)
 
 * [Bootstrap](introduction.md) (5 days)
-    * ID - [Introduction](BSintroduction.md)
-    * ID - [Bootstrap Components](bootstrap_components.md)
-    * PT - [Bootstrap Exercises](bootstrap_tasks.md) 
-
-    * [Bootstrap Contents](bootstrap_contents.md#html) 
-    * PT - [Bootstrap practicals](bootstrap_practicals.md#html)
-    * SL - [Bootstrap Grid](bootstrap_grid.md#css)
-    * [Bootstrap layouts](bootstrap_layout.md)
+    * TL017AID - [Introduction](BSintroduction.md)
+    * TL018AID- [Bootstrap Components](bootstrap_components.md)
+            * [Bootstrap Contents](bootstrap_contents.md#html) 
+    * TL019APT - [Bootstrap Exercises](bootstrap_tasks.md) 
+    * TL020BSL - [Bootstrap Grid](bootstrap_grid.md#css)
+    * TL021BID [Bootstrap layouts](bootstrap_layout.md)
+    * TL022BPT  - [Bootstrap practicals](bootstrap_practicals.md#html)
    
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
