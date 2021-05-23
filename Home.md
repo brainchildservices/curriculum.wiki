@@ -39,32 +39,32 @@ We have Following different streams
         * [How to Audit Your Website with DevTools Console](devtoolbar.md)
 
 * [Bootstrap](introduction.md) (5 days)
-    * TL017AID - [Introduction](BSintroduction.md)
-    * TL018AID- [Bootstrap Components](bootstrap_components.md)
+    * BS017AID - [Introduction](BSintroduction.md)
+    * BS018AID- [Bootstrap Components](bootstrap_components.md)
             * [Bootstrap Contents](bootstrap_contents.md#html) 
-    * TL019APT - [Bootstrap Exercises](bootstrap_tasks.md) 
-    * TL020BSL - [Bootstrap Grid](bootstrap_grid.md#css)
-    * TL021BID [Bootstrap layouts](bootstrap_layout.md)
-    * TL022BPT  - [Bootstrap practicals](bootstrap_practicals.md#html)
+    * BS019APT - [Bootstrap Exercises](bootstrap_tasks.md) 
+    * BS020BSL - [Bootstrap Grid](bootstrap_grid.md#css)
+    * BS021BID [Bootstrap layouts](bootstrap_layout.md)
+    * BS022BPT  - [Bootstrap practicals](bootstrap_practicals.md#html)
    
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
-    * [Validate your HTML code](troubleshooting.md#html)
-    * [Do your CSS validation](troubleshootingcss.md)
-    * [Examine and edit your webpage 
+    * TS023ASL [Validate your HTML code](troubleshooting.md#html)
+    * TS024ASL [Do your CSS validation](troubleshootingcss.md)
+    * TS025AID [Examine and edit your webpage 
       through box model](troubleshootingBox.md#html)
-    * [Check why your content is not 
+    * TS026ASL [Check why your content is not 
       aligned correctly](troubleshootTask.md#html)
-    * [Linting - Analyze and format given code 
+    * TS027ASL [Linting - Analyze and format given code 
       for syntax errors](troubleshootingLinter.md#html)
 
 
 [JAVASCRIPT]()
 
-* [JavaScript](introduction.md) (1 week)
+* JS028AID [JavaScript](jsbasic.md) 
     * [Basic Introduction to the language](jsbasic.md#html)
     * [How to use JavaScript](jshowto.md#html)
-* [JSVariables](variables.md) (Half Day)
+* JS029AID [JSVariables](variables.md)
     * [What is Values & Variables?](jsvariables.md#html)
     * [How to Use Variables?](jsvariables.md#html)
     * [Different ways to Use Variables?](jsvariables.md#html)
@@ -72,9 +72,9 @@ We have Following different streams
     * [Naming Variables.](jsvariables.md#html)
     * [Declaring and initializing variables.](jsvariables.md#html)
     * [Default Value?](jsvariables.md#html)
-    * [Complicated Exercise.](jsvariables.md#html)
+    * JS030AIT [Complicated Exercise.](jsvariables.md#html)
         
-* [JSConstant](constant.md) (2 hours)
+* JS031AID [JSConstant](constant.md)
     * [What is Constant?](jsconstant.md#html)
     * [How to Use Constant?](jsconstant.md#html)
     * [Different ways to Use Constant?](jsconstant.md#html)
@@ -82,9 +82,9 @@ We have Following different streams
     * [Naming Constant.](jsconstant.md#html)
     * [Declaring and initializing Constant.](jsconstant.md#html)
     * [Default Value?](jsconstant.md#html)
-    * [Complicated Exercise.](jsconstant.md#html)
+    * JS032AIT [Complicated Exercise.](jsconstant.md#html)
 
-* [JSOperators](operators.md) (HALF DAY)
+* JS033AID [JSOperators](operators.md) (HALF DAY)
     * [What is Operators?](jsoperators.md#html)
     * [How to Use Operators?](jsoperators.md#html)
     * [Operations on Numbers & Strings.](jsoperators.md#html)
@@ -94,9 +94,9 @@ We have Following different streams
 		    * [Logical AND & OR Operators.](jsoperators.md#html)
     * [Comparison Operators.](jsoperators.md#html)
     * [Default Value?](jsoperators.md#html)
-    * [Complicated Exercise.](jsoperators.md#html)
+    * JS034AIT [Complicated Exercise.](jsoperators.md#html)
 
-* [JSDatatypes](datatypes.md) (ONE DAY)
+* JS035AID [JSDatatypes](datatypes.md)
     * [What is Datatypes?](jsdatatypes.md#html)
     * [How to Use Datatypes?](jsdatatypes.md#html)
     * [Different ways/types to Use Datatypes?](jsdatatypes.md#html)
@@ -104,9 +104,9 @@ We have Following different streams
     * [Naming Datatypes.](jsdatatypes.md#html)
     * [Declaring and initializing Datatypes.](jsdatatypes.md#html)
     * [Default Value?](jsdatatypes.md#html)
-    * [Complicated Exercise.](jsdatatypes.md#html)
+    * JS036AIT [Complicated Exercise.](jsdatatypes.md#html)
 
-* [JSObjects](datatypes.md) (ONE DAY)
+* JS037AID [JSObjects](datatypes.md)
     * [What is Objects?](jsobjects.md#html)
     * [Properties of Objects?](jsobjects.md#html)
     * [Accessing an Object?](jsobjects.md#html)
@@ -115,15 +115,15 @@ We have Following different streams
     * [Accessing Object Methods.](jsobjects.md#html)
     * [Do Not Declare Strings, Numbers and Booleans as Objects, Why?](jsobjects.md#html)
     * [Default Value?](jsobjects.md#html)
-    * [Complicated Exercise.](jsobjects.md#html)
+    * JS038AIT [Complicated Exercise.](jsobjects.md#html)
 
-* [JSMethods](js_method.md) ()
+* JS039AID [JSMethods](js_method.md) ()
 
-* [JSEvents](js_events.md) ()
+* JS040AID [JSEvents](js_events.md) ()
 
-* [JSProperty](js_property.md) ()
+* JS041AID [JSProperty](js_property.md) ()
 
-* [DEBUGGING](debugging.md) ()
+* JS042AID  [DEBUGGING](debugging.md) ()
     * [Debug given CSS](debugging.md#html)
     * [Edit the source code directly 
       from chrome](debugging.md#html)
@@ -135,7 +135,7 @@ We have Following different streams
       using these debugging tips](debugging.md#html)
 
 
-* [ACTIVITIES](activities.md)
+* JS043AGT [ACTIVITIES](activities.md)
     * [Image puzzle team game](puzzle.md#html)
 
 
