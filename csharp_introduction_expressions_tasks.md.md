@@ -2,3 +2,6 @@
                          
                                   var a = 2 + 2 * 2;
 
+- Write a C# expression to add 3 different texts?
+- Create C# expression to get a line of string statement where adding two texts and one already defined integer getting added? 
+
