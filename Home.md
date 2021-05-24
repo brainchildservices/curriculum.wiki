@@ -149,7 +149,7 @@ We have Following different streams
     * CS049AID [Statements](cs_introduction_statements.md)
     * CS050AIT [Statements Tasks](cs_introduction_statements_tasks.md)
     * CS051ASL [Dotnet Commands and Basic compilation and errors](cs_basic_dotnetcommands_compilation_errors.md)
-    * TS052AIT [Solve Compiler error](cs_basic_compiler_error task)
+    * TS052AIT [Solve Compiler error](cs_basic_compiler_error_task)
 * [Lexical structure](lexical-structure.md)
     * [Programs](lexical-structure.md#programs)
     * [Grammars](lexical-structure.md#grammars)
