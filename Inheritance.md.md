@@ -1,5 +1,7 @@
 ### C# Inheritance  
 
+![image](https://user-images.githubusercontent.com/46965212/119343181-b8c4b880-bcb3-11eb-9666-19ad11782fe3.png)
+
 _What is Inheritance?_  
 
 Inheritance is one of the major pillars of object-oriented programming  
@@ -64,15 +66,12 @@ https://dotnetfiddle.net/8qRziQ
 **Multilevel Inheritance**  
 In Multilevel Inheritance, a derived class will be inheriting a base class and as well as the derived class also act as the base class to other class.   
 It's like a child inherits the traits of his/her parents, and parents inherit the traits of their grandparents.  
-![image](https://user-images.githubusercontent.com/46965212/119341332-4357e880-bcb1-11eb-9c26-0e86732abbaa.png)
+![image](https://user-images.githubusercontent.com/46965212/119341332-4357e880-bcb1-11eb-9c26-0e86732abbaa.png)  
 https://dotnetfiddle.net/copd15
 
-
-
- 
-
-
 What is the use of Inheritance?  
+It helps in using the same code again means code reusability.
+
 The use of sealed keyword.  
 The use of new keyword  
 Creating object of child class with parent type Vs Creating object of child class with child type  
@@ -89,4 +88,5 @@ https://www.c-sharpcorner.com/UploadFile/9582c9/inheritance-with-example-in-C-Sh
 https://www.c-sharpcorner.com/UploadFile/e06010/playing-with-inheritance-in-C-Sharp-net/  
 https://www.c-sharpcorner.com/article/overview-of-inheritance-in-c-sharp/  
 https://docs.google.com/document/d/1GORN4Vz00hJH5esOHpAPrl9tALIfn4tIdH8qPB7yEnI/edit?usp=sharing
+https://www.studytonight.com/post/csharp-inheritance
  
