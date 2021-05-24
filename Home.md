@@ -139,7 +139,7 @@ We have Following different streams
     * [Image puzzle team game](puzzle.md#html)
 
 
-* [C# Introduction](introduction.md)
+* [CS044AID Introduction](csharp_introduction.md)
     * [Hello world](introduction.md#hello-world)
     * [Program structure](introduction.md#program-structure)
     * [Types and variables](introduction.md#types-and-variables)
@@ -151,23 +151,20 @@ We have Following different streams
 * [Basic concepts](basic-concepts.md)
     * [Application Startup](basic-concepts.md#application-startup)
     * [Application termination](basic-concepts.md#application-termination)
-    * [Declarations](basic-concepts.md#declarations)    
-* [Types](types.md)
+    * [Declarations](basic-concepts.md#declarations)
+    
+* [CS045AID Types and Variables](types.md)
     * [Value types](types.md#value-types)
     * [Reference types](types.md#reference-types)
     * [Boxing and unboxing](types.md#boxing-and-unboxing)  
-* [Variables](variables.md)
+
     * [Variable categories](variables.md#variable-categories)
     * [Default values](variables.md#default-values)
     * [Definite assignment](variables.md#definite-assignment)
     * [Variable references](variables.md#variable-references)
     * [Atomicity of variable references](variables.md#atomicity-of-variable-references)
-* [Conversions](conversions.md)
-    * [Implicit conversions](conversions.md#implicit-conversions)
-    * [Explicit conversions](conversions.md#explicit-conversions)
-    * [Standard conversions](conversions.md#standard-conversions)
-    * [User-defined conversions](conversions.md#user-defined-conversions)    
-* [Expressions](expressions.md)
+
+* [CS047AID Expressions](csharp_expressions.md)
     * [Expression classifications](expressions.md#expression-classification)    
     * [Operators](expressions.md#operators)    
     * [Primary expressions](expressions.md#primary-expressions)
@@ -179,6 +176,23 @@ We have Following different streams
     * [Assignment operators](expressions.md#assignment-operators)
     * [Constant expressions](expressions.md#constant-expressions)
     * [Boolean expressions](expressions.md#boolean-expressions)
+
+* [CS048AID Statements](csharp_statements.md)
+    * [End points and reachability](statements.md#end-points-and-reachability)
+    * [Blocks](statements.md#blocks)
+    * [The empty statement](statements.md#the-empty-statement)
+    * [Labeled statements](statements.md#labeled-statements)
+    * [Declaration statements](statements.md#declaration-statements)
+    * [Expression statements](statements.md#expression-statements) 
+
+* [Conversions](conversions.md)
+    * [Implicit conversions](conversions.md#implicit-conversions)
+    * [Explicit conversions](conversions.md#explicit-conversions)
+    * [Standard conversions](conversions.md#standard-conversions)
+    * [User-defined conversions](conversions.md#user-defined-conversions)
+
+   
+
 * [C# Math class](mathclass.md)
 
 * [C# Basic Input and Output](inputoutput.md)
@@ -197,13 +211,7 @@ We have Following different streams
 
 * [C# Arrays](CSharpArray.md)
 
-* [Statements](statements.md)
-    * [End points and reachability](statements.md#end-points-and-reachability)
-    * [Blocks](statements.md#blocks)
-    * [The empty statement](statements.md#the-empty-statement)
-    * [Labeled statements](statements.md#labeled-statements)
-    * [Declaration statements](statements.md#declaration-statements)
-    * [Expression statements](statements.md#expression-statements)
+
     
 * [Namespaces](namespaces.md)
     * [Compilation units](namespaces.md#compilation-units)
