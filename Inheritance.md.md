@@ -4,7 +4,8 @@ What is Inheritance?
 
 Inheritance is one of the major pillars of object-oriented programming  
 Inheritance is a mechanism by which a new class is derived from an existing one. The new class, which is being created is called as a derived class(child class) and the class from which it is derived is called a base class (Parent class).  
-To inherit from a class, use the: symbol.  
+
+_To inherit from a class, use the **:** symbol._  
 
 The inheritance means to receive the properties of an already existing class. 
 
@@ -19,6 +20,28 @@ In this case, for the same person, we will have to assign his values both in Per
 
 
 What are derived-class : base-class?  
+**Derived Class (child)** - the class that inherits from another class  
+**Base Class (parent)** - the class being inherited from  
+
+**Exercise:**  
+> Q1. Design and implement class Vehicle and inherit class Car from it.  
+> The class Vehicle should have 2 fields that are unique to all vehicles. Create a method that is unique to all vehicles and use the fields declared earlier.  
+> The class Car should inherit the class Vehicle. Car should have members that are unique to cars. Create method inside Class Car, and call the method defined in Vehicle. Also print something that is unique to Car in the method using the members declared earlier. 
+* In Main method, create object of class Car. Assign value to fields of class Vehicle. Call the method in Car. 
+Use the same object to call the method in class Vehicle.
+* In Main method, create another object of class Car. Assign value to fields of class Vehicle and class. Call the method in Car.
+Use the same object to call the method in class Vehicle
+
+
+> Q2. Design and implement class Tree and inherit class AppleTree from it  
+> The class Tree should have 2 fields that are unique to all trees. Create a method that is unique to all trees and use the fields declared earlier.  
+> The class AppleTree should inherit class Tree. Apple should have members that are unique to Apple Trees. Create a method inside Class AppleTree, and call the method defined in Tree. Also print something that is unique to Apple tree in the method sing the members declared earlier.   
+>> In Main method, create an object of class AppleTree. Assign a value to fields of class Tree and class AppleTree. Call the method in AppleTree  
+>> Use the same object to call the method in class Tree.  
+
+>> In Main method, create another object of class AppleTree. Assign a value to fields of class Tree and class AppleTree. Call the method in AppleTree  
+>> Use the same object to call the method in class Tree.
+
 types of inheritance -  single, Hierarchical etc  
 What is the use of Inheritance?  
 The use of sealed keyword.  
