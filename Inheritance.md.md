@@ -54,6 +54,19 @@ The C# and .NET support only single inheritance. However based on how different 
 **Single Inheritance**  
 In single inheritance, subclasses inherit the features of one superclass.  
 ![image](https://user-images.githubusercontent.com/46965212/119331815-6da3a900-bca5-11eb-8474-646161757d2b.png)  
+https://dotnetfiddle.net/LUH8Rg
+
+**Hierarchical Inheritance**  
+In this type of inheritance, the multiple classes derives from one base class. It's like having multiple kids, all inheriting traits from parent, but in their own different ways.  
+![image](https://user-images.githubusercontent.com/46965212/119335949-a003d500-bcaa-11eb-8068-2dbf7598789f.png)  
+https://dotnetfiddle.net/8qRziQ
+
+**Multilevel Inheritance**  
+In Multilevel Inheritance, a derived class will be inheriting a base class and as well as the derived class also act as the base class to other class.   
+It's like a child inherits the traits of his/her parents, and parents inherit the traits of their grandparents.  
+![image](https://user-images.githubusercontent.com/46965212/119341332-4357e880-bcb1-11eb-9c26-0e86732abbaa.png)
+https://dotnetfiddle.net/copd15
+
 
 
  
