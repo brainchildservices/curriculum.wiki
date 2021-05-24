@@ -6,5 +6,22 @@ Know a compiler...
 - **When you run the C# compiler, it takes your code as an input, does some processing, and then outputs your program in intermediate language (IL) code which is saved in .exe or .dll files.**
 
 
+- Task-1
+   - Figure out the error and solve problem to get the number as a text output. 
+                                 
+                              using System;
+                              
+                              public class Program
+                              {
+                              	public static void Main()
+                              	{
+                              		string numtext = 30
+                              		Console.WriteLine(numtext);
+                              	}
+                              }
+
+                          output: 30
+
+
 - REF link : 
    - https://codeasy.net/lesson/c_sharp_compilation_process.
