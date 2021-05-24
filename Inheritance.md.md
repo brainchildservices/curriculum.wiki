@@ -1,9 +1,9 @@
 ### C# Inheritance  
 
-What is Inheritance?  
+_What is Inheritance?_  
 
 Inheritance is one of the major pillars of object-oriented programming  
-Inheritance is a mechanism by which a new class is derived from an existing one. The new class, which is being created is called as a derived class(child class) and the class from which it is derived is called a base class (Parent class).  
+Inheritance is a mechanism by which a new class is derived from an existing one. The new class, which is being created, is called a derived class(child class) and the class from which it is derived is called a base class (Parent class).  
 
 _To inherit from a class, use the **:** symbol._  
 
@@ -19,14 +19,14 @@ We are doing the same program without using inheritance:
 In this case, for the same person, we will have to assign his values both in Person object as well as Employee object. So we would need to create two separate objects for both Employee as well as Person
 
 
-What are derived-class : base-class?  
+_What are derived-class : base-class?_  
 **Derived Class (child)** - the class that inherits from another class  
 **Base Class (parent)** - the class being inherited from  
 
 **Exercise:**  
 > Q1. Design and implement class Vehicle and inherit class Car from it.  
 > The class Vehicle should have 2 fields that are unique to all vehicles. Create a method that is unique to all vehicles and use the fields declared earlier.  
-> The class Car should inherit the class Vehicle. Car should have members that are unique to cars. Create method inside Class Car, and call the method defined in Vehicle. Also print something that is unique to Car in the method using the members declared earlier. 
+> The class Car should inherit the class Vehicle. Car should have members that are unique to cars. Create method inside Class Car, and call the method defined in Vehicle. Also print something unique to Car in the method using the members declared earlier. 
 >> In Main method, create object of class Car. Assign value to fields of class Vehicle. Call the method in Car. 
 Use the same object to call the method in class Vehicle.  
 
@@ -36,14 +36,29 @@ Use the same object to call the method in class Vehicle
 
 > Q2. Design and implement class Tree and inherit class AppleTree from it  
 > The class Tree should have 2 fields that are unique to all trees. Create a method that is unique to all trees and use the fields declared earlier.  
-> The class AppleTree should inherit class Tree. Apple should have members that are unique to Apple Trees. Create a method inside Class AppleTree, and call the method defined in Tree. Also print something that is unique to Apple tree in the method sing the members declared earlier.   
+> The class AppleTree should inherit class Tree. Apple should have members that are unique to Apple Trees. Create a method inside Class AppleTree, and call the method defined in Tree. Also print something unique to Apple tree in the method sing the members declared earlier.   
 >> In Main method, create an object of class AppleTree. Assign a value to fields of class Tree and class AppleTree. Call the method in AppleTree  
 >> Use the same object to call the method in class Tree.  
 
 >> In Main method, create another object of class AppleTree. Assign a value to fields of class Tree and class AppleTree. Call the method in AppleTree  
 >> Use the same object to call the method in class Tree.
 
-types of inheritance -  single, Hierarchical etc  
+_What are the types of inheritance?_  
+
+The C# and .NET support only single inheritance. However based on how different classes derive from their base class, we can categories them as:
+* Single Inheritance
+* Hierarchical Inheritance
+* Multilevel Inheritance
+* Multiple Inheritance (achievable using the Interface)
+
+**Single Inheritance**  
+In single inheritance, subclasses inherit the features of one superclass.  
+![image](https://user-images.githubusercontent.com/46965212/119331815-6da3a900-bca5-11eb-8474-646161757d2b.png)  
+
+
+ 
+
+
 What is the use of Inheritance?  
 The use of sealed keyword.  
 The use of new keyword  
