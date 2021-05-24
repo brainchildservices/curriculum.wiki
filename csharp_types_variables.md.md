@@ -12,13 +12,13 @@
 
     - Declaring (Creating) Variables
         - To create a variable, you must specify the type and assign it a value:
-                    type variableName = value;
+                         type variableName = value;
          
         - Where type is a C# type (such as int or string), and variableName is the name of the variable (such as x or name). The equal sign is used to assign values to the variable.
      
     - To create a variable that should store text, look at the following example:
-                    string name = "John";
-                    Console.WriteLine(name);
+                        string name = "John";
+                        Console.WriteLine(name);
      
     - To create a variable that should store a number, look at the following example:
                     int myNum = 15;
