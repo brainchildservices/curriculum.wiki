@@ -70,7 +70,14 @@ It's like a child inherits the traits of his/her parents, and parents inherit th
 https://dotnetfiddle.net/copd15
 
 What is the use of Inheritance?  
-It helps in using the same code again means code reusability.
+* It helps in using the same code again means code reusability.
+* It reduces code redundancy.
+* It helps in reading the code more comfortably.
+* It also reduces the size of the source code and file.
+* It helps in providing the extensibility to code.
+* The code is easy to manage as it divided into classes of the base class and child class.
+* It helps in dividing the large code into small pieces.
+
 
 The use of sealed keyword.  
 The use of new keyword  
