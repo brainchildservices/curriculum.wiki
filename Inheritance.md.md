@@ -78,12 +78,16 @@ What is the use of Inheritance?
 * The code is easy to manage as it divided into classes of the base class and child class.
 * It helps in dividing the large code into small pieces.
 
+_What is a sealed class?_  
+Sealed class is used to stop a class to be inherited. You cannot derive or extend any class from it.  
+https://dotnetfiddle.net/BikdcR
 
-The use of sealed keyword.  
 The use of new keyword  
 Creating object of child class with parent type Vs Creating object of child class with child type  
 Use of virtual  
 Method Over-riding  
+_What is a sealed method?_  
+
 
 
 References:  
