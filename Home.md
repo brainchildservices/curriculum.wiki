@@ -153,7 +153,7 @@ We have Following different streams
     * [Application termination](basic-concepts.md#application-termination)
     * [Declarations](basic-concepts.md#declarations)
     
-* CS045AID [Types and Variables](types.md)
+* CS045AID [Types and Variables](csharp_types_variables.md)
     * [Value types](types.md#value-types)
     * [Reference types](types.md#reference-types)
     * [Boxing and unboxing](types.md#boxing-and-unboxing)  
