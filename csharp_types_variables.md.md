@@ -1,4 +1,4 @@
-- Csharp Variables
+- **Csharp Variables**
 
     - Variables are containers for storing data values.
     - A variable is a name given to a storage area that is used to store values of various data types.
@@ -34,7 +34,7 @@
                         Console.WriteLine(myNum);
 
 
-Csharp Datatypes
+- Csharp Datatypes
 
 - A data type specifies the size and type of variable values. It is important to use the correct data type for the corresponding variable to avoid errors, 
   to save time and memory, but it will also make your code more maintainable and readable.
