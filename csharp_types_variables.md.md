@@ -18,17 +18,20 @@
         - Where type is a C# type (such as int or string), and variableName is the name of the variable (such as x or name). The equal sign is used to assign values to the variable.
      
     - To create a variable that should store text, look at the following example:
+
                         string name = "John";
                         Console.WriteLine(name);
      
     - To create a variable that should store a number, look at the following example:
-                    int myNum = 15;
-                    Console.WriteLine(myNum);
+
+                        int myNum = 15;
+                        Console.WriteLine(myNum);
      
     - You can also declare a variable without assigning the value, and assign the value later:
-                     int myNum;
-                     myNum = 15;
-                     Console.WriteLine(myNum);
+
+                        int myNum;
+                        myNum = 15;
+                        Console.WriteLine(myNum);
 
 
 Csharp Datatypes
