@@ -39,6 +39,21 @@ Know a compiler...
 
                             output=12.34
 
+- Task-3
+
+                              using System;
+					
+                              public class Program
+                              {
+                              	public static void Main()
+                              	{
+                              		int num = 53;
+                              		console.writeLine(num);
+                              	}
+                              }
+                           
+                             output:53
+
 
 - REF link : 
    - https://codeasy.net/lesson/c_sharp_compilation_process.
