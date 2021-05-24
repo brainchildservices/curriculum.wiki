@@ -1,11 +1,15 @@
 ### C# Inheritance  
-Inheritance is one of the major pillars of object-oriented programming  
-Inheritance is a mechanism by which a new class is derived from an existing one. The new class, which is being created is called as a derived class(child class) and the class from which it is derived is called a base class (Parent class).  
-To inherit from a class, use the : symbol.
-
-
 
 What is Inheritance?  
+
+Inheritance is one of the major pillars of object-oriented programming  
+Inheritance is a mechanism by which a new class is derived from an existing one. The new class, which is being created is called as a derived class(child class) and the class from which it is derived is called a base class (Parent class).  
+To inherit from a class, use the: symbol.  
+
+The inheritance means to receive the properties of an already existing class. 
+
+
+
 What are derived-class : base-class?  
 types of inheritance -  single, Hierarchical etc  
 What is the use of Inheritance?  
