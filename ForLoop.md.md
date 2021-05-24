@@ -32,54 +32,49 @@ Test Data :
 Enter a number : 7  
 Expected Output : 7 is prime
 
-Q14.  Write a C# program to print the cube of a number entered by the user  
+Q14.  Write a C# program to print the cube of a number entered by the user(Without using Math methods)  
 Test Data :   
 Enter a number : 2  
 Expected Output : cube of 2 is 8  
 
-Q15.  Write a C# program to print the cube of a number entered by the user(Without using Math methods)  
-Test Data :   
-Enter a number : 2  
-Expected Output : cube of 2 is 8  
-
-Q16. Two numbers are entered by the user. Write a program to find the value of one number raised to the power of another.  
+Q15. Two numbers are entered by the user. Write a program to find the value of one number raised to the power of another.  
 Test Data :   
 Enter first number : 4  
 Enter first number : 3  
 Expected Output : 4 raise to 3 is 64  
 
-Q17. Write a C# program to swap first and last digits of a number entered by the user.  
+Q16. Write a C# program to swap first and last digits of a number entered by the user.  
 Test Data :   
 Enter a number : 1432  
 Expected Output :  
 Number after swapping first and last digit is 2431  
 
-Q18. Write a C# program to calculate sum of digits of a number.  
+Q17. Write a C# program to calculate sum of digits of a number.  
 Test Data :   
 Enter a number : 1432   
 Expected Output : 
 Sum of digits of the number is 10  
 
-Q19. Write a C# program to check whether a number is palindrome or not.  
+Q18. Write a C# program to check whether a number is palindrome or not.  
 Test Data :   
 Enter a number : 13231   
 Expected Output :  
 13231 is palindrome 
 Hint:   A palindrome is a word, phrase, number or sequence of words that reads the same backward as forward. 
 
-Q20. Write a C# program to print all prime numbers between 1 to N. Where N is a number input by the user.  
+Q19. Write a C# program to print all prime numbers between 1 to N. Where N is a number input by the user.  
 Test Data :   
 Enter a number : 20  
 Expected Output :  
 The prime number from 1 to 20 are 2 3 5 7 11 13 17 19
 
-Q21. Write a C# program to find all prime factors of a number.  
+Q20. Write a C# program to find all prime factors of a number.  
 Test Data :   
 Enter a number : 10  
 Expected Output :  
 The prime factors of 10 are 2, 5
 
-Q22. Write a C# program to check if the number entered by the user is an Armstrong number.   
+Q21. Write a C# program to check if the number entered by the user is an Armstrong number.   
 Hint: If sum of cubes of each digit of the number is equal to the number itself, then the number is called an Armstrong number.  
 Test Data :   
 Enter a number : 370  
