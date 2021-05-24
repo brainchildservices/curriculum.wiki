@@ -23,5 +23,22 @@ Know a compiler...
                           output: 30
 
 
+- Task-2
+   - solve the error and get the number as number type output.
+                             
+                              using System;
+					
+                              public class Program
+                              {
+                              	public static void Main()
+                              	{
+                              		int num = 12.34;
+                              		Console.WriteLine(int num);
+                              	}
+                              }
+
+                            output=12.34
+
+
 - REF link : 
    - https://codeasy.net/lesson/c_sharp_compilation_process.
