@@ -8,6 +8,14 @@ To inherit from a class, use the: symbol.
 
 The inheritance means to receive the properties of an already existing class. 
 
+Eg1: https://dotnetfiddle.net/DmroUg
+Here we are creating a class of Person and then using inheritance to derive class Employee from Person. Employee gets all the members of class Person.
+Employee class has additional details like employee Id.  
+In the Main method, we have create an object of class Employee. Assigned values to it. Using the same object we can print both the Employee details. If we need only the Personal details, we can use the same object to print the Personal details alone of the Person.
+
+Eg2: https://dotnetfiddle.net/pFDdn5
+We are doing the same program without using inheritance:
+In this case, for the same person, we will have to assign his values both in Person object as well as Employee object. So we would need to create two separate objects for both Employee as well as Person
 
 
 What are derived-class : base-class?  
