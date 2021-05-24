@@ -153,7 +153,7 @@ We have Following different streams
     * [Application termination](basic-concepts.md#application-termination)
     * [Declarations](basic-concepts.md#declarations)
     
-* [CS045AID Types and Variables](types.md)
+* CS045AID [Types and Variables](types.md)
     * [Value types](types.md#value-types)
     * [Reference types](types.md#reference-types)
     * [Boxing and unboxing](types.md#boxing-and-unboxing)  
@@ -164,7 +164,7 @@ We have Following different streams
     * [Variable references](variables.md#variable-references)
     * [Atomicity of variable references](variables.md#atomicity-of-variable-references)
 
-* [CS047AID Expressions](csharp_expressions.md)
+* CS047AID [Expressions](csharp_expressions.md)
     * [Expression classifications](expressions.md#expression-classification)    
     * [Operators](expressions.md#operators)    
     * [Primary expressions](expressions.md#primary-expressions)
@@ -177,7 +177,7 @@ We have Following different streams
     * [Constant expressions](expressions.md#constant-expressions)
     * [Boolean expressions](expressions.md#boolean-expressions)
 
-* [CS048AID Statements](csharp_statements.md)
+* CS049AID [Statements](csharp_statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
     * [Blocks](statements.md#blocks)
     * [The empty statement](statements.md#the-empty-statement)
