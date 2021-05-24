@@ -27,9 +27,9 @@ What are derived-class : base-class?
 > Q1. Design and implement class Vehicle and inherit class Car from it.  
 > The class Vehicle should have 2 fields that are unique to all vehicles. Create a method that is unique to all vehicles and use the fields declared earlier.  
 > The class Car should inherit the class Vehicle. Car should have members that are unique to cars. Create method inside Class Car, and call the method defined in Vehicle. Also print something that is unique to Car in the method using the members declared earlier. 
-* In Main method, create object of class Car. Assign value to fields of class Vehicle. Call the method in Car. 
+>> In Main method, create object of class Car. Assign value to fields of class Vehicle. Call the method in Car. 
 Use the same object to call the method in class Vehicle.
-* In Main method, create another object of class Car. Assign value to fields of class Vehicle and class. Call the method in Car.
+>> In Main method, create another object of class Car. Assign value to fields of class Vehicle and class. Call the method in Car.
 Use the same object to call the method in class Vehicle
 
 
