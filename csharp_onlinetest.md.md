@@ -174,7 +174,7 @@ ONLINE TEST
    - Unsigned Int
 
 
-15. Choose the base class for string() method:
+15. What is the actual type of string in C#?
 
    - System.Array
    - System.char
