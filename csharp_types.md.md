@@ -50,8 +50,8 @@
 
    -  The followings are reference type data types:
 
-     - String
-     - Arrays (even if their elements are value types)
-     - Class
-     - Delegate
+      - String
+      - Arrays (even if their elements are value types)
+      - Class
+      - Delegate
 
