@@ -38,7 +38,8 @@ Following are the points we can notice.
 4. Derived class object of type derived class points to the Method1 of the base class.
 5. **Derived class object of type base class points to the Method1 of the derived class**
 
-
+Case 5:
+https://dotnetfiddle.net/E4j87u
 
 What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
 
