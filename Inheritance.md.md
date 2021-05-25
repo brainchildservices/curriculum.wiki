@@ -80,7 +80,20 @@ What is the use of Inheritance?
 
 _What is a sealed class?_  
 Sealed class is used to stop a class to be inherited. You cannot derive or extend any class from it.  
-https://dotnetfiddle.net/BikdcR
+https://dotnetfiddle.net/BikdcR  
+
+**Exercise:**  
+1. Develop a project with the following goals.
+ Write a program for creating Laptop.
+ Name, Price, Processor, Ram and Hard drive should be defined in base class-LaptopBase.
+ You need to inherit these functionalities in derived class(Laptop) and Print Details.
+ All the laptop should have different name, price, processor, ram and hard drive  
+![image](https://user-images.githubusercontent.com/46965212/119438572-2b7a7600-bd3e-11eb-8580-6a4f29266c4b.png)
+
+2. Develop a project based on the following design:  
+![image](https://user-images.githubusercontent.com/46965212/119447744-f7a74c80-bd4d-11eb-889a-4b98bbd44775.png)  
+Animal is the base class: Eagle, Tiger, Wolf are the classes derived from class Animal
+
 
 The use of new keyword  
 Creating object of child class with parent type Vs Creating object of child class with child type  
