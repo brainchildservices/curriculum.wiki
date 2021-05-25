@@ -17,5 +17,24 @@
 
 - ![image](https://user-images.githubusercontent.com/29180114/119494619-21c53280-bd7f-11eb-960c-16bc7aeb8a49.png)
 
+   - The following data types are all of value type:
+
+    - bool
+    - byte
+    - char
+    - decimal
+    - double
+    - enum
+    - float
+    - int
+    - long
+    - sbyte
+    - short
+    - struct
+    - uint
+    - ulong
+    - ushort
+
+
 - ![image](https://user-images.githubusercontent.com/29180114/119494253-b9765100-bd7e-11eb-8e8c-6fe465bbdfe0.png)
 
