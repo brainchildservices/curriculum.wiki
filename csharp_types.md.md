@@ -35,7 +35,23 @@
      - ulong
      - ushort
 
+- Reference Type
+   - Unlike value types, a reference type doesn't store its value directly. Instead, it stores the address where the value is being stored. 
+   - In other words, a reference type contains a pointer to another memory location that holds the data.
+   - For example, consider the following string variable: 
 
+                        string s = "Hello World!!"; 
+
+   - The following image shows how the system allocates the memory for the above string variable.
 
 - ![image](https://user-images.githubusercontent.com/29180114/119494253-b9765100-bd7e-11eb-8e8c-6fe465bbdfe0.png)
+
+   - As you can see in the above image, the system selects a random location in memory (0x803200) for the variable s. The value of a variable s is 0x600000, which is the memory address of the actual data value. Thus, reference type stores the address of the location where the actual value is stored instead of the value itself. 
+
+   -  The followings are reference type data types:
+
+     - String
+     - Arrays (even if their elements are value types)
+     - Class
+     - Delegate
 
