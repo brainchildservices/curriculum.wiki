@@ -126,26 +126,26 @@ ONLINE TEST
 
                     Console.WriteLine (s2);
 
-   10. AM BEST
-   10. I AM BES
-   10. BEST
-   10. I AM
+   - AM BEST
+   - I AM BES
+   - BEST
+   - I AM
 
 
 11. Correct statement about strings are?
 
-   1. a string is created on the stack
-   1. a string is primitive in nature
-   1. a string created on heap
-   1. created of string on a stack or on a heap depends on the length of the string
+   - a string is created on the stack
+   - a string is primitive in nature
+   - a string created on heap
+   - created of string on a stack or on a heap depends on the length of the string
 
 
 12. Storage location used by computer memory to store data for usage by an application is?
 
-   1. Pointers
-   1. Constants
-   1. Variable
-   1. none of above
+   - Pointers
+   - Constants
+   - Variable
+   - none of above
 
 
 13. What will be the output of the following C# code?
@@ -160,25 +160,23 @@ ONLINE TEST
 
                     }
 
-   1. Dr.Strange
-   1. Good Morning
-   1. Good Morning Dr.Strange
-   1. Good Morning name
+   - Dr.Strange
+   - Good Morning
+   - Good Morning Dr.Strange
+   - Good Morning name
 
 
 14. Default Type of number without decimal is?
 
-   1. Long Int
-   1. Unsigned Long
-   1. Int
-   1. Unsigned Int
+   - Long Int
+   - Unsigned Long
+   - Int
+   - Unsigned Int
 
 
 15. Choose the base class for string() method:
 
-   1. System.Array
-   1. System.char
-   1. System.String
-   1. None of the mentioned
-
-
+   - System.Array
+   - System.char
+   - System.String
+   - None of the mentioned
