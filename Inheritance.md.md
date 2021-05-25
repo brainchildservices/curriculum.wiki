@@ -94,6 +94,9 @@ https://dotnetfiddle.net/BikdcR
 ![image](https://user-images.githubusercontent.com/46965212/119447744-f7a74c80-bd4d-11eb-889a-4b98bbd44775.png)  
 Animal is the base class: Eagle, Tiger, Wolf are the classes derived from class Animal
 
+3. Define a class Human with properties "first name" and "last name". Define the class Student inheriting Human, which has the property "mark". Define
+the class Worker inheriting Human with the property "wage" and "hours worked". Implement a "calculate hourly wage" method, which calculates a worker’s hourly pay rate based on wage and hours worked.  
+
 
 The use of new keyword  
 Creating object of child class with parent type Vs Creating object of child class with child type  
