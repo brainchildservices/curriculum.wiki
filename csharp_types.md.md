@@ -7,7 +7,7 @@
 
 ![datatypes](https://user-images.githubusercontent.com/29180114/119493039-618b1a80-bd7d-11eb-86b6-697741af7229.png)
 
-- Value Type
+- **Value Type**
    - A data type is a value type if it holds a data value within its own memory space. It means the variables of these data types directly contain values.
    - For example, consider integer variable int i = 100;
    - The system stores 100 in the memory space allocated for the variable i. The following image illustrates how 100 is stored at some hypothetical location in the memory (0x239110) for 'i': 
@@ -35,7 +35,7 @@
      - ulong
      - ushort
 
-- Reference Type
+- **Reference Type**
    - Unlike value types, a reference type doesn't store its value directly. Instead, it stores the address where the value is being stored. 
    - In other words, a reference type contains a pointer to another memory location that holds the data.
    - For example, consider the following string variable: 
