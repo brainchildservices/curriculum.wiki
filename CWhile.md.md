@@ -17,6 +17,27 @@ The do while loop is the same as while loop except that it executes the code blo
 ![image](https://user-images.githubusercontent.com/46965212/118590255-b21fd800-b7bf-11eb-83f2-665b36b203e0.png)
 
 https://dotnetfiddle.net/6SiXfu
+Exercise Simple:
+
+Write a program in C# Sharp to display the first 100 natural numbers.  
+Expected Output : 1 2 3 4 5 6 7 8 9 10 . .. . . 99 100  
+2. Write a program in C# Sharp to display the even numbers in the first 100 natural numbers.  
+Expected Output : 2 4 6 8 10 ... ..... 98 100  
+3. Write a program in C# Sharp to display the even numbers in the first 100 natural numbers.  
+Expected Output : 1 3 4 6 7 ........97 99  
+4. Write a program in C# Sharp to display Hello World 25 times.  
+5. Write a program in C# Sharp to display numbers from 100 to 1  
+Expected Output : 100 99 98 .. .......2 1  
+6. Write a program in C# Sharp to display even numbers from 100 to 1  
+Expected Output : 100 98 .. .......4 2  
+6. Write a program in C# Sharp to display odd numbers from 100 to 1  
+Expected Output : 99 97 95 .. .......3 1  
+7. Write a program in C# Sharp to display numbers from 25 to 50  
+Expected Output : 25 26 27 .......  49 50  
+8. Write a program in C# Sharp to display numbers multiples of 3 between 25 and 50  
+Expected Output : 27 30 33 .... 45 48  
+9. Write a program in C# Sharp to display numbers multiples of 5 from 200 to 120  
+Expected Output : 200 195 190 ....... 125 120  
 
 **Exercise:**  
 Q1. Write a program in C# Sharp to display the first 10 natural numbers.  
