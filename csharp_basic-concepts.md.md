@@ -29,3 +29,7 @@
    - A declaration defines a name in the declaration space to which the declaration belongs. 
      - Within all source files of a program, namespace_member_declarations with no enclosing namespace_declaration are members of a single combined declaration space called the global declaration space.
      - Within all source files of a program, namespace_member_declarations within namespace_declarations that have the same fully qualified namespace name are members of a single combined declaration space.
+
+
+- REF Link:
+   - https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/basic-concepts
