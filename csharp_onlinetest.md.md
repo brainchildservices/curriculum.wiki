@@ -3,10 +3,10 @@ ONLINE TEST
 
 1. Which of the following keyword is used for including the namespaces in the program in C#?
 
-  a. imports
-  b. using
-  c. exports
-  d. None of the above.
+  1. imports
+  2. using
+  3. exports
+  4. None of the above.
 
 
 2. How many Bytes are stored by ‘Long’ Data type in C# .net?
