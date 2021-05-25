@@ -14,7 +14,7 @@
 
      - An assembly that has an entry point is called an application.
      - When an application is run, a new application domain is created. Several different instantiations of an application may exist on the same machine at the same time, and each has its own application domain.
-     - The entry point may optionally have one formal parameter. The parameter may have any name, but the type of the parameter must be string[].
+     - The entry point may optionally have one formal parameter. The parameter may have any name, but the type of the parameter must be string[ ].
 
 
 - Application termination
