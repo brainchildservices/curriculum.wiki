@@ -10,17 +10,19 @@ ONLINE TEST
 
 
 2. How many Bytes are stored by ‘Long’ Data type in C# .net?
-a) 8
-b) 4
-c) 2
-d) 1
+
+   1. 8
+   1. 4
+   1. 2
+   1. 1
 
 
 3. Correct Declaration of Values to variables ‘a’ and ‘b’?
-a) int a = 32, b = 40.6;
-b) int a = 42; b = 40;
-c) int a = 32; int b = 40;
-d) int a = b = 42;
+
+   1. int a = 32, b = 40.6;
+   1. int a = 42; b = 40;
+   1. int a = 32; int b = 40;
+   1. int a = b = 42;
 
 
 4. What will be the error in the following C# code?
@@ -41,32 +43,35 @@ d) int a = b = 42;
 
                     }
 
-a) ‘k’ should not be declared constant
-b) Expression assigned to ‘k’ should be constant in nature
-c) Expression (m * k) is invalid
-d) ‘m ‘ is declared in invalid format
+   1. ‘k’ should not be declared constant
+   1. Expression assigned to ‘k’ should be constant in nature
+   1. Expression (m * k) is invalid
+   1. ‘m ‘ is declared in invalid format
 
 
 5. Arrange the following data type in order of increasing magnitude sbyte, short, long, int.
-a) long < short < int < sbyte
-b) sbyte < short < int < long
-c) short < sbyte < int < long
-d) short < int < sbyte < long
+
+   1. long < short < int < sbyte
+   1. sbyte < short < int < long
+   1. short < sbyte < int < long
+   1. short < int < sbyte < long
 
 
 6. Which data type should be more preferred for storing a simple number like 35 to improve execution speed of a program?
-a) sbyte
-b) short
-c) int
-d) long
+
+   1. sbyte
+   1. short
+   1. int
+   1. long
 
 
 7. Correct way to define a value 6.28 in a variable ‘pi’ where value cannot be modified?
-a) #define pi 6.28F
-b) pi = 6.28F
-c) const float pi = 6.28F
-d) const float pi;
-   pi = 6.28F
+
+   1. #define pi 6.28F
+   1. pi = 6.28F
+   1. const float pi = 6.28F
+   1. const float pi;
+      pi = 6.28F
 
 
 8. What will be the output of the following C# code?
@@ -83,10 +88,10 @@ d) const float pi;
 
                     }
 
-a) 1
-b) exception argument is thrown
-c) NaN
-d) 0
+   1. 1
+   1. exception argument is thrown
+   1. NaN
+   1. 0
 
 
 9. What will be the output of the following C# code?
@@ -105,10 +110,10 @@ d) 0
 
                     }
 
-a) DelhJaipuri
-b) Delhi Jaipur
-c) Delhi
-d) DelhiJaipur
+   1. DelhJaipuri
+   1. Delhi Jaipur
+   1. Delhi
+   1. DelhiJaipur
 
 
 10. What will be the output of the following C# code?
@@ -121,24 +126,26 @@ d) DelhiJaipur
 
                     Console.WriteLine (s2);
 
-a) AM BEST
-b) I AM BES
-c) BEST
-d) I AM
+   1. AM BEST
+   1. I AM BES
+   1. BEST
+   1. I AM
 
 
 11. Correct statement about strings are?
-a) a string is created on the stack
-b) a string is primitive in nature
-c) a string created on heap
-d) created of string on a stack or on a heap depends on the length of the string
+
+   1. a string is created on the stack
+   1. a string is primitive in nature
+   1. a string created on heap
+   1. created of string on a stack or on a heap depends on the length of the string
 
 
 12. Storage location used by computer memory to store data for usage by an application is?
-a) Pointers
-b) Constants
-c) Variable
-d) none of above
+
+   1. Pointers
+   1. Constants
+   1. Variable
+   1. none of above
 
 
 13. What will be the output of the following C# code?
@@ -153,22 +160,25 @@ d) none of above
 
                     }
 
-a) Dr.Strange
-b) Good Morning
-c) Good Morning Dr.Strange
-d) Good Morning name
+   1. Dr.Strange
+   1. Good Morning
+   1. Good Morning Dr.Strange
+   1. Good Morning name
 
 
 14. Default Type of number without decimal is?
-a) Long Int
-b) Unsigned Long
-c) Int
-d) Unsigned Int
+
+   1. Long Int
+   1. Unsigned Long
+   1. Int
+   1. Unsigned Int
 
 
 15. Choose the base class for string() method:
-a) System.Array
-b) System.char
-c) System.String
-d) None of the mentioned
+
+   1. System.Array
+   1. System.char
+   1. System.String
+   1. None of the mentioned
+
 
