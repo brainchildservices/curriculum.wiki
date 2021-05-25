@@ -126,10 +126,10 @@ ONLINE TEST
 
                     Console.WriteLine (s2);
 
-   1. AM BEST
-   1. I AM BES
-   1. BEST
-   1. I AM
+   10. AM BEST
+   10. I AM BES
+   10. BEST
+   10. I AM
 
 
 11. Correct statement about strings are?
