@@ -1,6 +1,6 @@
 - Application Startup
    - Application startup occurs when the execution environment calls a designated method, which is referred to as the application's entry point. 
-   - This entry point method is always named Main, and can have one of the following signatures:
+   - This entry point method is always named **Main**, and can have one of the following signatures:
 
                     static void Main() {...}
 
