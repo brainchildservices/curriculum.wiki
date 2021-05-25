@@ -1,8 +1,6 @@
 ### C# Method Overriding
 
-What are the two ways to instantiate a class?
-Child C=new Child();
-Parent C=new Child();
+What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
 
 When do we use Parent C=new Child()?
 
