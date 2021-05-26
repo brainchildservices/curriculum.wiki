@@ -44,7 +44,7 @@ REF link-
    - https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/program-building-blocks
 
 
-- **C# Operator**
+**C# Operator**
 
 Operators are used to perform operations on variables and values.
 
