@@ -193,11 +193,12 @@ We have Following different streams
     * [Declaration statements](statements.md#declaration-statements)
     * [Expression statements](statements.md#expression-statements) 
 
-* [Conversions](csharp_conversions.md)
+* CS064AID [Conversions](csharp_conversions.md)
     * [Implicit conversions](conversions.md#implicit-conversions)
     * [Explicit conversions](conversions.md#explicit-conversions)
     * [Standard conversions](conversions.md#standard-conversions)
     * [User-defined conversions](conversions.md#user-defined-conversions)
+* CS065AIT [Conversions Tasks](csharp_conversions_tasks.md)
 
    
 
