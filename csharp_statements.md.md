@@ -3,6 +3,49 @@
     - The actions of a program are expressed using statements. C# supports several different kinds of statements,
       a number of which are defined in terms of embedded statements.
 
+- End points and reachability
+   - Every statement has an end point. 
+   - In intuitive terms, the end point of a statement is the location that immediately follows the statement.
+   - For example, when control reaches the end point of a statement in a block, control is transferred to the next statement in the block.
+
+   - If a statement can possibly be reached by execution, the statement is said to be reachable. 
+   - Conversely, if there is no possibility that a statement will be executed, the statement is said to be unreachable.
+   - To determine whether a particular statement or end point is reachable, the compiler performs flow analysis according to the reachability rules defined for each statement.
+   - The flow analysis takes into account the values of constant expressions (https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/expressions#constant-expressions) that control the behavior of statements, but the possible values of non-constant expressions are not considered.
+
+
+- C# Blocks
+   - A block is a combination of zero or more statements that is enclosed inside curly brackets { }.
+     - Blocks with statements
+
+                            using System;
+
+                            namespace Blocks
+                            {
+                            	class BlockExample
+                            	{
+                            		public static void Main(string[] args)
+                            		{
+                            			double temperature = 42.05;
+                            			if (temperature > 32)
+                            			{	// Start of block
+                            				Console.WriteLine("Current temperature = {0}", temperature);
+                            				Console.WriteLine("It's hot");
+                            			}	// End of block
+                            		}
+                            	}
+                            }
+
+    - Here, the two statements inside { }:
+
+                            Console.WriteLine("Current temperature = {0}", temperature);
+
+                                        and
+
+                            Console.WriteLine("It's hot");
+
+                                    forms a block.
+
         - A block permits multiple statements to be written in contexts where a single statement is allowed. 
           A block consists of a list of statements written between the delimiters { and }.
         - Declaration statements are used to declare local variables and constants.
