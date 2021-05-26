@@ -38,8 +38,20 @@ Following are the points we can notice.
 4. Derived class object of type derived class points to the Method1 of the base class.
 5. **Derived class object of type base class points to the Method1 of the derived class**
 
-Case 5:
-https://dotnetfiddle.net/E4j87u
+_**Using var to initialize a class:**_  
+var can be used to initialize an object that would let the compiler decide what type to be assigned for the object.
+Learn more about var on another section.
+When we are creating an object of type var for a derived class, the object would behave just like it is of type derived type.Like,  
+* It would be able to access the methods of both a derived class and base class,
+* It would be able to access the methods of the derived class
+* If there is a method that is overridden, the object would point to the method in the derived class.  
+https://dotnetfiddle.net/qwJjIQ
+
+What do you do if you have to access an overridden member in a derived class?
+We can access the overridden member using the base keyword.  
+When we call an overridden method in the derived class, it will call the method in the derived class. Here inside Method 3, we are calling Method1. The call goes to Method1 of the derived class.  
+https://dotnetfiddle.net/9F3sU3#  
+Putting base.Method1 will make the compiler call the Method1 in base class rather than the derived class.
 
 What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
 
@@ -47,13 +59,14 @@ When do we use Parent C=new Child()?
 
 What is Upcasting?
 
-What happens when derived class and base class has same member name?
+What happens when the derived class and base class has the same member name?
 
 What does the new keyword do?
 
 What is method hiding?
 
 What does the base keyword do?
+Base keyword is used to access the members of the base class in the derived class that have been overridden or hidden
 
 What is method overloading?
 
