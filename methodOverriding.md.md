@@ -53,6 +53,9 @@ When we call an overridden method in the derived class, it will call the method 
 https://dotnetfiddle.net/9F3sU3#  
 Putting base.Method1 will make the compiler call the Method1 in base class rather than the derived class.
 
+A practical example of method overloading
+https://dotnetfiddle.net/RF3c37
+
 What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
 
 When do we use Parent C=new Child()?
