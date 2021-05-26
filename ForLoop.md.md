@@ -91,6 +91,53 @@ Enter a number : 145
 Expected Output :  
 145 is an Strong Number.  
 
+Q24: You are given a cubic dice with 6 faces. All the individual faces have a number printed on them. The numbers are in the range of 1 to 6, like any ordinary dice. The user needs to enter number for one face and then guess the number on the opposite face of the cube. Check if the user makes the correct guess or not  
+Test Data :   
+Eg1:  
+Enter a number of a face(1=6): 6  
+Guess the opposite face : 1 
+Expected Output :  
+Your guess is correct.  
+Eg2:  
+Enter a number of a face(1=6): 5  
+Guess the opposite face : 3 
+Expected Output :  
+Your guess is not correct.  
+
+Q25: Given a number N, find if it is Disarium or not. A number is called Disarium if sum of its digits powered with their respective positions is equal to the number itself. Eg:"89 because 8^1+9^2=89  
+Test Data :   
+Enter a number: 89  
+Expected Output :  
+89 is Disarium  
+
+Q26: Given an integer N which has odd number of digits, find whether the given number is a balanced or not.   
+
+An odd digit number is called a balanced number if the sum of all digits to the left of the middle digit and the sum of all digits to the right of the middle digit is equal.  
+Test Data :   
+Enter a number: 1234006  
+Expected Output :  
+1234006 is balanced  
+
+Q27: Given a number N, write a program to find a maximum number that can be formed using all of the digits of this number.  
+Test Data :   
+Enter a number: 1234006  
+Expected Output :  
+Largest number that can be made is 6432100  
+
+Q28: Given two integers L, R, and digit X.Find the number of occurrences of X in all the numbers in the range (L, R) Excluding L and R.  
+Test Data:  
+Enter the value of L=18    
+Enter the value of R=81  
+Enter the value of X=9  
+Expected Output :  
+There are 7 occurrences of the digit 9
+in the numbers in the range (18,81).
+
+  
+
+
+
+
 
 
 
