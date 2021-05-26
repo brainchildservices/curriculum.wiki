@@ -105,3 +105,7 @@
       - Class
       - Delegate
 
+
+REF link:
+   - https://www.tutorialsteacher.com/csharp/csharp-data-types
+
