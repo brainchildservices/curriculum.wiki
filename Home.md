@@ -172,7 +172,7 @@ We have Following different streams
     * [Variable references](variables.md#variable-references)
     * [Atomicity of variable references](variables.md#atomicity-of-variable-references)
 
-* [Expressions](csharp_expressions.md)
+* CS060AID [Expressions](csharp_expressions.md)
     * [Expression classifications](expressions.md#expression-classification)    
     * [Operators](expressions.md#operators)    
     * [Primary expressions](expressions.md#primary-expressions)
@@ -184,6 +184,7 @@ We have Following different streams
     * [Assignment operators](expressions.md#assignment-operators)
     * [Constant expressions](expressions.md#constant-expressions)
     * [Boolean expressions](expressions.md#boolean-expressions)
+* CS061AIT [Expressions Task](csharp_expressions_task.md)
 
 * CS062AID [Statements](csharp_statements.md)
     * [End points and reachability](statements.md#end-points-and-reachability)
