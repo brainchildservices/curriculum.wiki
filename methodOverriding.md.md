@@ -40,7 +40,7 @@ Following are the points we can notice.
 
 _**Using var to initialize a class:**_  
 var can be used to initialize an object that would let the compiler decide what type to be assigned for the object.
-Learn more about var on another section.
+Learn more about var on another section.  
 When we are creating an object of type var for a derived class, the object would behave just like it is of type derived type.Like,  
 * It would be able to access the methods of both a derived class and base class,
 * It would be able to access the methods of the derived class
