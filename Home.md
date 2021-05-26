@@ -159,10 +159,11 @@ We have Following different streams
     * [Application termination](basic-concepts.md#application-termination)
     * [Declarations](basic-concepts.md#declarations)
     
-* [Types](csharp_types.md)
+* CS056AID [Types](csharp_types.md)
     * [Value types](types.md#value-types)
     * [Reference types](types.md#reference-types)
-    * [Boxing and unboxing](types.md#boxing-and-unboxing)  
+    * [Boxing and unboxing](types.md#boxing-and-unboxing)
+* CS057AIT [Types Task](csharp_types_tasks.md)  
 
 * [Variables](csharp_variables.md)
     * [Variable categories](variables.md#variable-categories)
