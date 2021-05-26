@@ -21,7 +21,7 @@
 The final result of an expression is never a namespace, type, method group, or event access. 
 Rather, as noted above, these categories of expressions are intermediate constructs that are only permitted in certain contexts.
 
-- PRIMARY CLASSIFICATION
+- PRIMARY EXPRESSION
    - Primary expressions are the simple expressions which include the expressions composed by using operators.
 
                         example:
