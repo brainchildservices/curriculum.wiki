@@ -21,6 +21,15 @@
 The final result of an expression is never a namespace, type, method group, or event access. 
 Rather, as noted above, these categories of expressions are intermediate constructs that are only permitted in certain contexts.
 
+- PRIMARY CLASSIFICATION
+   - Primary expressions are the simple expressions which include the expressions composed by using operators.
+
+                        example:
+
+                        Math.Equals(....)
+
+                        in the above example , we combined two primary expressions with '.' operator.
+
 
 REF link-
    - https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/program-building-blocks
