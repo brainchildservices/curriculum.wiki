@@ -12,6 +12,33 @@
    - For example, consider integer variable int i = 100;
    - The system stores 100 in the memory space allocated for the variable i. The following image illustrates how 100 is stored at some hypothetical location in the memory (0x239110) for 'i': 
 
+   - **Passing Value Type Variables**
+
+     - When you pass a value-type variable from one method to another, the system creates a separate copy of a variable in another method. 
+     - If value got changed in the one method, it wouldn't affect the variable in another method. 
+
+                          static void ChangeValue(int x)
+                          {
+                              x =  200;
+
+                              Console.WriteLine(x);
+                          }
+
+                          static void Main(string[] args)
+                          {
+                              int i = 100;
+
+                              Console.WriteLine(i);
+
+                              ChangeValue(i);
+
+                              Console.WriteLine(i);
+                          }
+
+
+                          Output: 100
+                                  200
+                                  100
 
 
 
@@ -47,6 +74,29 @@
 - ![image](https://user-images.githubusercontent.com/29180114/119494253-b9765100-bd7e-11eb-8e8c-6fe465bbdfe0.png)
 
    - As you can see in the above image, the system selects a random location in memory (0x803200) for the variable s. The value of a variable s is 0x600000, which is the memory address of the actual data value. Thus, reference type stores the address of the location where the actual value is stored instead of the value itself. 
+
+   - **Passing Reference Type Variables**
+     - When you pass a reference type variable from one method to another, it doesn't create a new copy; instead, it passes the variable's address. 
+     - So, If we change the value of a variable in a method, it will also be reflected in the calling method. 
+
+                          static void ChangeReferenceType(Student std2)
+                          {
+                              std2.StudentName = "Steve";
+                          }
+
+                          static void Main(string[] args)
+                          {
+                              Student std1 = new Student();
+                              std1.StudentName = "Bill";
+
+                              ChangeReferenceType(std1);
+
+                              Console.WriteLine(std1.StudentName);
+                          }
+
+
+                          Output: Steve
+
 
    -  The followings are reference type data types:
 
