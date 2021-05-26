@@ -105,7 +105,12 @@
       - Class
       - Delegate
 
+- Contents already in slide:
+   - table with details of simple datatypes: http://127.0.0.1:5500/003datatypes.html#/1
+   - different simple datatype syntax explaining. starting from : http://127.0.0.1:5500/003datatypes.html#/2
+   
 
-REF link:
+
+- REF link:
    - https://www.tutorialsteacher.com/csharp/csharp-data-types
 
