@@ -32,6 +32,13 @@ Rather, as noted above, these categories of expressions are intermediate constru
 
    -LINK for more- https://docs.microsoft.com/en-us/cpp/cpp/primary-expressions?view=msvc-160
 
+- CONSTANT EXPRESSION 
+   - Constant expressions are values determined solely at compile-time, including string concatenation of other constant expressions, arithmetic etc.
+   - So for example "" is a constant expression, but String.Empty isn't.
+   - String is the only reference type to support a non-null constant expression.
+
+   - lINK: https://stackoverflow.com/questions/10445663/c-what-is-a-constant-expression
+
 
 REF link-
    - https://docs.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/program-building-blocks
