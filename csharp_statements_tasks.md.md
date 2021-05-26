@@ -1,10 +1,10 @@
 Statement Qs
 
-- A statement with a blank body and is used when not needed to perform an operation where a statement is needed, is known as ?
+1. A statement with a blank body and is used when not needed to perform an operation where a statement is needed, is known as ?
 
-- Which statement is used to terminating the current flow of the program and transfer controls to the next execution ?
+2. Which statement is used to terminating the current flow of the program and transfer controls to the next execution ?
 
-- Try to access the variable outside of the code block in which it was defined.
+3. Try to access the variable outside of the code block in which it was defined.
 
                             bool flag = true;
                             if (flag)
