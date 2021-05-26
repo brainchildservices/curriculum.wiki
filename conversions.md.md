@@ -1,0 +1,2 @@
+- Implicit Conversion , explicit conversion and parse method is explained in slides already.
+   - https://github.com/brainchildservices/LearnCsharp/blob/main/004typecasting.html
