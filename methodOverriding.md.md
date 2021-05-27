@@ -56,9 +56,15 @@ Putting base.Method1 will make the compiler call the Method1 in base class rathe
 A practical example of method overloading
 https://dotnetfiddle.net/RF3c37
 
+
+
+
+
 What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
 
 When do we use Parent C=new Child()?
+When you compile your program the reference variable of the base class gets memory and the compiler checks all the methods in that class. So it checks all the base class methods but not the child class methods. Now at runtime when the object is created, only checked methods can run. In case a method is overridden in the child class that function runs. Child class other functions aren't run because the compiler hasn't recognized them at the compile time.
+runtime polymorphism
 
 What is Upcasting?
 
