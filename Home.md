@@ -203,6 +203,14 @@ We have Following different streams
     * [User-defined conversions](conversions.md#user-defined-conversions)
 * CS065AIT [Conversions Tasks](csharp_conversions_tasks.md)
 
+* CS066AID [Namespaces](csharp_namespaces.md)
+    * [Compilation units](namespaces.md#compilation-units)
+    * [Namespace declarations](namespaces.md#namespace-declarations)
+    * [Extern aliases](namespaces.md#extern-aliases)
+    * [Using directives](namespaces.md#using-directives)
+    * [Namespace members](namespaces.md#namespace-members)
+    * [Type declarations](namespaces.md#type-declarations)
+    * [Namespace alias qualifiers](namespaces.md#namespace-alias-qualifiers)
    
 
 * [C# Math class](mathclass.md)
@@ -225,14 +233,7 @@ We have Following different streams
 
 
     
-* [Namespaces](namespaces.md)
-    * [Compilation units](namespaces.md#compilation-units)
-    * [Namespace declarations](namespaces.md#namespace-declarations)
-    * [Extern aliases](namespaces.md#extern-aliases)
-    * [Using directives](namespaces.md#using-directives)
-    * [Namespace members](namespaces.md#namespace-members)
-    * [Type declarations](namespaces.md#type-declarations)
-    * [Namespace alias qualifiers](namespaces.md#namespace-alias-qualifiers)
+
 * [Classes](classes.md)  
     * [C# Classes and Objects](ClassesAndObjects.md)  
     * [C# OOP](classesOOP.md)  
