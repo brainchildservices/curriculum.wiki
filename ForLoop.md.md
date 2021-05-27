@@ -92,6 +92,7 @@ Expected Output :
 145 is an Strong Number.  
 
 Q24: You are given a cubic dice with 6 faces. All the individual faces have a number printed on them. The numbers are in the range of 1 to 6, like any ordinary dice. The user needs to enter number for one face and then guess the number on the opposite face of the cube. Check if the user makes the correct guess or not  
+Hint: Sum of opposite sides of a dice is 7
 Test Data :   
 Eg1:  
 Enter a number of a face(1=6): 6  
