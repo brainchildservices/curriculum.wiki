@@ -1,4 +1,4 @@
-C# NAMESPACE 
+**C# NAMESPACE **
 
    - A namespace is designed for providing a way to keep one set of names separate from another. 
    - The class names declared in one namespace does not conflict with the same class names declared in another.
@@ -41,7 +41,7 @@ C# NAMESPACE
                                         Inside second_space
 
 
-THE USING KEYWORD 
+**THE USING KEYWORD **
 
    - The using keyword states that the program is using the names in the given namespace. 
    - For example, we are using the System namespace in our programs. The class Console is defined there. 
@@ -89,7 +89,7 @@ THE USING KEYWORD
                             Inside second_space
 
 
-NESTED NAMESPACE
+**NESTED NAMESPACE**
 
    - You can define one namespace inside another namespace as follows:
 
