@@ -165,12 +165,13 @@ We have Following different streams
     * [Boxing and unboxing](types.md#boxing-and-unboxing)
 * CS057AIT [Types Task](csharp_types_tasks.md)  
 
-* [Variables](csharp_variables.md)
+* CS058AID [Variables](csharp_variables.md)
     * [Variable categories](variables.md#variable-categories)
     * [Default values](variables.md#default-values)
     * [Definite assignment](variables.md#definite-assignment)
     * [Variable references](variables.md#variable-references)
     * [Atomicity of variable references](variables.md#atomicity-of-variable-references)
+* CS059AIT [Variables Task](csharp_variables_tasks.md)
 
 * CS060AID [Expressions](csharp_expressions.md)
     * [Expression classifications](expressions.md#expression-classification)    
