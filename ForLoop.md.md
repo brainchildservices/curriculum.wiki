@@ -119,11 +119,12 @@ Enter a number: 1234006
 Expected Output :  
 1234006 is balanced  
 
-Q27: Given a number N, write a program to find a maximum number that can be formed using all of the digits of this number.  
+Q27: Given a number N, write a program to find the largest  and smallest digit in the number
 Test Data :   
 Enter a number: 1234006  
 Expected Output :  
-Largest number that can be made is 6432100  
+Largest digit is: 6   
+Smallest digit is: 0  
 
 Q28: Given two integers L, R, and digit X.Find the number of occurrences of X in all the numbers in the range (L, R) Excluding L and R.  
 Test Data:  
