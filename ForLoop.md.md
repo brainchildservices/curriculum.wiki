@@ -21,7 +21,7 @@ Q12. Write a C# program Fibonacci Numbers to print numbers upto N, where N is a 
 Test Data :   
 Enter a number : 8  
 Expected Output :  
-First 8 Fibonacci Numbers are : 1 1 2 3 5 8 13 21  
+First 8 Fibonacci Numbers are : 0 1 1 2 3 5 8 13 21  
 Hint: The formula to form the Fibonacci sequence is:  
 _F0 = 1_  
 _F1 = 1_  
