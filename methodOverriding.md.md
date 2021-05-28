@@ -41,21 +41,41 @@ Following are the points we can notice.
 _**Using var to initialize a class:**_  
 var can be used to initialize an object that would let the compiler decide what type to be assigned for the object.
 Learn more about var on another section.  
-When we are creating an object of type var for a derived class, the object would behave just like it is of type derived type.Like,  
-* It would be able to access the methods of both a derived class and base class,
+When we are creating an object of type var for a derived class, the object will have the following features,  
+* It would be able to access the methods of both derived class and base class,
 * It would be able to access the methods of the derived class
 * If there is a method that is overridden, the object would point to the method in the derived class.  
 https://dotnetfiddle.net/qwJjIQ
 
-What do you do if you have to access an overridden member in a derived class?
+What do you do if you have to access an overridden member in a base class?
 We can access the overridden member using the base keyword.  
 When we call an overridden method in the derived class, it will call the method in the derived class. Here inside Method 3, we are calling Method1. The call goes to Method1 of the derived class.  
 https://dotnetfiddle.net/9F3sU3#  
 Putting base.Method1 will make the compiler call the Method1 in base class rather than the derived class.
 
-A practical example of method overloading
-https://dotnetfiddle.net/RF3c37
+_A practical example of method overloading:  _
+We have a base class Animal. Almost all animals walk on four lege. So we create a method walk that prints. "I walk on four legs."  
+We create an derived class Tiger which inherits class Animal. It has some methods of its own.  
+We create an object of Tiger which references Animal type. We call the method Walk and it prints. "I walk on four legs."   
+We create an object of Kangaroo which references Animal type. We call the method Walk and it prints. "I walk on four legs."  
+But Kangaroos doesn't walk on four legs. So we need to override the method. 
+So we make the Walk method in Animal virtual and create a Walk method with override in Kangaroo that prints. "I walk on four legs."  
+https://dotnetfiddle.net/pSFYlJ
 
+* Q1. What is method overriding?  
+The process of re-implementing a base class **non-static method** in the derived class with the **same signature** as defined in the superclass is called Function Overriding or Method Overriding in C#.
+
+* Q2. When do we need to override a method in C#?  
+If the base class method logic is not fulfilling the derived business requirements, then the derived class needs to override that method with the required business logic. Eg: The case were most animals walk on four legs but the Kangaroo walk on two legs.  
+
+* Q3. How to acheive method overriding?  
+In order to override a method:
+1. You need to add virtual keyword to the method in the base class
+2. You need to add override keyword to the same method in the derived class.
+3. Create object of derived class with reference to base class.
+
+* Q4. What is runtime polymorphism?
+Method Overriding is a type of polymorphism. It has several names like “Run Time Polymorphism” or “Dynamic Polymorphism” and sometime it is called “Late Binding”. 
 
 
 
