@@ -25,13 +25,13 @@ https://dotnetfiddle.net/3MWLDZ
 
 Exercise:
 
-1. Write a program that stores first 50 odd numbers to an array
+1. Write a program that stores first 50 odd numbers to an array. Print the elements of the array using a different loop.  
 
-2. Write a program that stores even numbers from 200 to 300 in  an array
+2. Write a program that stores even numbers from 200 to 300 in  an array. Print the elements of the array using a different loop.  
 
-3. Write a program that stores prime numbers from 1 to 100 in  an array
+3. Write a program that stores prime numbers from 1 to 100 in  an array. Print the elements of the array using a different loop.  
 
-4. Declare an int array of size 10. Take the input from the user and store it to the array. And then print the array
+4. Declare an int array of size 10. Take the input from the user and store it to the array. Print the elements of the array using a different loop.  
 
 Q5: Write a program to accept 10 numbers from the user and store it to an array. Print the largest number in the array
 
