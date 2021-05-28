@@ -51,14 +51,14 @@ What do you do if you have to access an overridden member in a base class?
 We can access the overridden member using the base keyword.  
 When we call an overridden method in the derived class, it will call the method in the derived class. Here inside Method 3, we are calling Method1. The call goes to Method1 of the derived class.  
 https://dotnetfiddle.net/9F3sU3#  
-Putting base.Method1 will make the compiler call the Method1 in base class rather than the derived class.
+Putting base.Method1 will make the compiler call the Method1 in the base class rather than the derived class.
 
-_A practical example of method overloading:  _
+_A practical example of method overloading:_  
 We have a base class Animal. Almost all animals walk on four lege. So we create a method walk that prints. "I walk on four legs."  
-We create an derived class Tiger which inherits class Animal. It has some methods of its own.  
+We create a derived class Tiger which inherits class Animal. It has some methods of its own.  
 We create an object of Tiger which references Animal type. We call the method Walk and it prints. "I walk on four legs."   
 We create an object of Kangaroo which references Animal type. We call the method Walk and it prints. "I walk on four legs."  
-But Kangaroos doesn't walk on four legs. So we need to override the method. 
+But Kangaroos don't walk on four legs. So we need to override the method. 
 So we make the Walk method in Animal virtual and create a Walk method with override in Kangaroo that prints. "I walk on four legs."  
 https://dotnetfiddle.net/pSFYlJ
 
@@ -66,38 +66,40 @@ https://dotnetfiddle.net/pSFYlJ
 The process of re-implementing a base class **non-static method** in the derived class with the **same signature** as defined in the superclass is called Function Overriding or Method Overriding in C#.
 
 * Q2. When do we need to override a method in C#?  
-If the base class method logic is not fulfilling the derived business requirements, then the derived class needs to override that method with the required business logic. Eg: The case were most animals walk on four legs but the Kangaroo walk on two legs.  
+If the base class method logic is not fulfilling the derived business requirements, then the derived class needs to override that method with the required business logic. Eg: The case where most animals walk on four legs but the Kangaroo walks on two legs.  
 
-* Q3. How to acheive method overriding?  
+* Q3. How to achieve method overriding?  
 In order to override a method:
 1. You need to add virtual keyword to the method in the base class
 2. You need to add override keyword to the same method in the derived class.
-3. Create object of derived class with reference to base class.
+3. Create an object of derived class with reference to the base class.
 
-* Q4. What is runtime polymorphism?
-Method Overriding is a type of polymorphism. It has several names like “Run Time Polymorphism” or “Dynamic Polymorphism” and sometime it is called “Late Binding”. 
-
-
-
-
-What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
-
-When do we use Parent C=new Child()?
+* Q4. What is runtime polymorphism?  
+Method Overriding is a type of polymorphism. It has several names like “Run Time Polymorphism” or “Dynamic Polymorphism” and sometimes it is called “Late Binding”. 
 When you compile your program the reference variable of the base class gets memory and the compiler checks all the methods in that class. So it checks all the base class methods but not the child class methods. Now at runtime when the object is created, only checked methods can run. In case a method is overridden in the child class that function runs. Child class other functions aren't run because the compiler hasn't recognized them at the compile time.
 runtime polymorphism
 
+* Q5. What are differences in creating an object like Child C=new Child(); and Parent C=new Child(); ?  
+When the object is created as Child C=new Child(); it is called Child object which references the Child class.In this case:  
+** Object C has access to members of the base class as well members of the Child class.  
+When the object is created as Parent C=new Child(); it is called Child object which references the Parent class.In this case:  
+** Object C has access to members of the parents class and only the overridden members of the Child class.  
+
+* Q6. What happens when the derived class and base class has the same member name?  
+** You get a warning message that the derived class members override the base class members.  
+
+* Q8. What is method hiding?  
+When the base class and derived class both have the same method name and signature, the compiler automatically hides the method in base class and gives out a warning message. Adding the new keyword to the method in derived class would explicitly hide the base class method and remove the warning message. This is called method hiding.
+
+* Q9. What does the base keyword do?
+Base keyword is used to access the members of the base class in the derived class that have been overridden or hidden.
+
+* Q10. What is the difference between method overloading and method overriding?
+![image](https://user-images.githubusercontent.com/46965212/119983418-c17ffc00-bfdd-11eb-9602-f928b3c52b1c.png)
+
+When do we use Parent C=new Child()?  
+
 What is Upcasting?
-
-What happens when the derived class and base class has the same member name?
-
-What does the new keyword do?
-
-What is method hiding?
-
-What does the base keyword do?
-Base keyword is used to access the members of the base class in the derived class that have been overridden or hidden
-
-What is method overloading?
 
 https://www.interviewsansar.com/up-casting-and-down-casting-in-csharp-interview-qa/
 https://www.c-sharpcorner.com/article/polymorphism-up-casting-and-down-casting/
