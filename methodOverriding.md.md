@@ -97,6 +97,8 @@ Base keyword is used to access the members of the base class in the derived clas
 * Q10. What is the difference between method overloading and method overriding?
 ![image](https://user-images.githubusercontent.com/46965212/119983418-c17ffc00-bfdd-11eb-9602-f928b3c52b1c.png)
 
+**Exercises:**  
+
 When do we use Parent C=new Child()?  
 
 What is Upcasting?
