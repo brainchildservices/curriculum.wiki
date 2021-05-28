@@ -47,12 +47,6 @@ When we are creating an object of type var for a derived class, the object will 
 * If there is a method that is overridden, the object would point to the method in the derived class.  
 https://dotnetfiddle.net/qwJjIQ
 
-What do you do if you have to access an overridden member in a base class?
-We can access the overridden member using the base keyword.  
-When we call an overridden method in the derived class, it will call the method in the derived class. Here inside Method 3, we are calling Method1. The call goes to Method1 of the derived class.  
-https://dotnetfiddle.net/9F3sU3#  
-Putting base.Method1 will make the compiler call the Method1 in the base class rather than the derived class.
-
 _A practical example of method overloading:_  
 We have a base class Animal. Almost all animals walk on four lege. So we create a method walk that prints. "I walk on four legs."  
 We create a derived class Tiger which inherits class Animal. It has some methods of its own.  
@@ -96,6 +90,15 @@ Base keyword is used to access the members of the base class in the derived clas
 
 * Q10. What is the difference between method overloading and method overriding?
 ![image](https://user-images.githubusercontent.com/46965212/119983418-c17ffc00-bfdd-11eb-9602-f928b3c52b1c.png)
+
+* Q11. What do you do if you have to access an overridden member of a base class in the derived class?
+We can access the overridden member using the base keyword.  
+When we call an overridden method in the derived class, it will only call the method in the derived class.  
+Here inside Method 3, we are calling Method1. The call goes to Method1 of the derived class.  
+https://dotnetfiddle.net/gWeADH  
+Putting base.Method1 will make the compiler call the Method1 in the base class rather than the derived class.  
+https://dotnetfiddle.net/gWeADH  
+
 
 **Exercises:**  
 Q1. Implement the following classes: Dog, Frog, Cat, Kitten and Tomcat. All of them are animals (Animal). Animals are characterized by age, name and gender. Each animal makes a sound (use a virtual method in the Animal class). Create an array of different animals and print on the console their name, age and the corresponding sound each one makes
