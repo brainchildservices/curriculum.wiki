@@ -98,6 +98,7 @@ Base keyword is used to access the members of the base class in the derived clas
 ![image](https://user-images.githubusercontent.com/46965212/119983418-c17ffc00-bfdd-11eb-9602-f928b3c52b1c.png)
 
 **Exercises:**  
+Q1. Implement the following classes: Dog, Frog, Cat, Kitten and Tomcat. All of them are animals (Animal). Animals are characterized by age, name and gender. Each animal makes a sound (use a virtual method in the Animal class). Create an array of different animals and print on the console their name, age and the corresponding sound each one makes
 
 When do we use Parent C=new Child()?  
 
