@@ -107,6 +107,9 @@ When do we use Parent C=new Child()?
 
 What is Upcasting?
 
+Difference between abstract and virtual?
+The purpose of the virtual access modifier is to allow you to provide a default implementation of your property on your base class that can optionally be overriden on your derived class. It is similar to the abstract keywords, but carries optional semantics instead of required semantics.
+
 https://www.interviewsansar.com/up-casting-and-down-casting-in-csharp-interview-qa/
 https://www.c-sharpcorner.com/article/polymorphism-up-casting-and-down-casting/
 https://www.geeksforgeeks.org/method-hiding-in-c-sharp/
