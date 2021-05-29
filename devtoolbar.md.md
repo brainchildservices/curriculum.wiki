@@ -6,7 +6,8 @@ DEV TOOLS
 
 - How to Access?
 
-    You can access Chrome DevTools in several ways.
+   - You can access Chrome DevTools in several ways.
+
         - by clicking F12
         - ctrl+ shift + I 
         - right-click on the web page and click on the Inspect option.
