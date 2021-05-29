@@ -108,6 +108,9 @@ Implement a method called 'MakeSound' which writes the result of the GetSound me
 Create a derived class named R2 that inherits from Astrodroid.  
 Override the GetSound method on the R2 class so that it returns "Beep bop".  
 
+MCQ Exercises: 
+https://www.sanfoundry.com/csharp-mcqs-method-overloading/
+
 When do we use Parent C=new Child()?  
 
 What is Upcasting?
