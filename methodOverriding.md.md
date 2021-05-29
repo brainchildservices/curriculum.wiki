@@ -103,6 +103,11 @@ https://dotnetfiddle.net/gWeADH
 **Exercises:**  
 Q1. Implement the following classes: Dog, Frog, Cat, Kitten and Tomcat. All of them are animals (Animal). Animals are characterized by age, name and gender. Each animal makes a sound (use a virtual method in the Animal class). Create an array of different animals and print on the console their name, age and the corresponding sound each one makes
 
+Q2. Create a class named Astrodroid that provides a virtual method called GetSound which returns a string. The default sound should be the words "Beep beep".  
+Implement a method called 'MakeSound' which writes the result of the GetSound method to the Console followed by a new line.  
+Create a derived class named R2 that inherits from Astrodroid.  
+Override the GetSound method on the R2 class so that it returns "Beep bop".  
+
 When do we use Parent C=new Child()?  
 
 What is Upcasting?
