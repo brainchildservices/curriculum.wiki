@@ -15,6 +15,8 @@
 
 [C# Inheritance](https://github.com/brainchildservices/curriculum/wiki/Inheritance.md)
 
+[Constructors and Destructors](https://github.com/brainchildservices/curriculum/wiki/ConstructorsDestructors.md)
+
 [C# Method Overriding](https://github.com/brainchildservices/curriculum/wiki/methodOverriding.md)
 
     * [Class declarations](classes.md#class-declarations)
