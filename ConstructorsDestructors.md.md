@@ -61,6 +61,19 @@ https://dotnetfiddle.net/9HDqr6
 * Q2: Add a constructor to your Animal class. Your constructor should pass in two string parameters named "name" and "sound". Call the Speak method in Main method.  
 https://dotnetfiddle.net/1j9iae  
 
+**C# Destructors:**  
+The Destructor is also a special type of method present in a class, just like a constructor, having the same name as the class name but prefix with ~ tilde.
+The destructor in C# gets executed when the object of the class is destroyed.  
+
+The object of a class in C# will be destroyed by the garbage collector in any of the following cases  
+* Case1: At the end of a program execution each and every object that is associated with the program will be destroyed by the garbage collector.  
+
+* Case2: The Implicit calling of the garbage collector occurs sometime in the middle of the program execution provided the memory is full so that the garbage collector will identify unused objects of the program and destroys them.  
+
+* Case 3: The Explicit calling of the garbage collector can be done in the middle of program execution with the help of the “GC.Collect()” statement so that if there are any unused objects associated with the program will be destroyed in the middle of the program execution.  
+
+Eg for destructor : Pending
+
 References:
 https://www.javatpoint.com/c-sharp-constructor  
 https://www.c-sharpcorner.com/UploadFile/0c1bb2/constructors-and-its-types-in-C-Sharp/  
@@ -70,9 +83,9 @@ https://dotnetcademy.net/Learn/2039/Pages/12
 https://www.w3schools.com/cs/cs_constructors.asp  
 https://www.interviewsansar.com/c-exercise-on-constructor-with-solution/  
 
-
-
-
+https://dotnettutorials.net/lesson/destructor-csharp/  
+https://www.tutorialspoint.com/What-are-destructors-in-Chash-programs  
+https://www.javatpoint.com/c-sharp-destructor  
 
 
 
