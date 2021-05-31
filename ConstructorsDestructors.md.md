@@ -17,3 +17,22 @@ Eg: https://dotnetfiddle.net/LpV1wV
 Case2: Manually created default constructor   
 Eg: https://dotnetfiddle.net/LpV1wV  
 
+**Default Constructor in C#**  
+A constructor which has no argument is known as default constructor. It is invoked at the time of creating object.  
+Things inside the default constructor gets executed when the object is created.  
+https://dotnetfiddle.net/LpV1wV  
+All numeric fields in the class are initialized to zero and all string and object fields to null.  
+https://dotnetfiddle.net/LpV1wV  
+
+**Parameterized Constructor in C#**  
+A constructor with at least one parameter is called a parameterized constructor. The advantage of a parameterized constructor is that you can initialize each instance of the class with a different value.  
+Eg: https://dotnetfiddle.net/U4hAZE  
+
+Eg: Case where more than one constructor exists. The constructors differ in the parameter list.
+
+Error:'Car' does not contain a constructor that takes 0 arguments
+If we create a parameter constructor, the default constructor is not created by the compiler at run time. 
+
+
+
+
