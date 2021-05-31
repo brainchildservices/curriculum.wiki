@@ -56,10 +56,20 @@ Constructor is used to initialize the class fields (class member variables) with
 Exercise:
 * Q1: Write a constructor in the Car class given below that initializes the brand field with the string “Ford”.  
 Call the getBrand() method in the Main method of the Program class and store the value of the brand in a variable, and print the variable.  
-https://dotnetfiddle.net/1j9iae  
+https://dotnetfiddle.net/9HDqr6  
 
 * Q2: Add a constructor to your Animal class. Your constructor should pass in two string parameters named "name" and "sound". Call the Speak method in Main method.  
 https://dotnetfiddle.net/1j9iae  
+
+References:
+https://www.javatpoint.com/c-sharp-constructor  
+https://www.c-sharpcorner.com/UploadFile/0c1bb2/constructors-and-its-types-in-C-Sharp/  
+https://www.geeksforgeeks.org/c-sharp-constructors/#:~:text=A%20constructor%20with%20no%20parameters,to%20null%20inside%20a%20class.  
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors  
+https://dotnetcademy.net/Learn/2039/Pages/12  
+https://www.w3schools.com/cs/cs_constructors.asp  
+https://www.interviewsansar.com/c-exercise-on-constructor-with-solution/  
+
 
 
 
