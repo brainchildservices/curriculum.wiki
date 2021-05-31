@@ -53,7 +53,9 @@ Q7: Write a program that takes 10 elements from the user and saves it to array1.
 
 Q8: Write a program that takes 10 elements from the user and saves it to array1. Declare another array array2. Copy the contents of array1 to array 2 in reverse order. Print elements of array2
 
-Q9: Write a program that takes 13 elements from the user and saves it to array1. Declare another array array2. Copy the contents of array1 to array 2 in reverse order. Print elements of array2
+Q9.1: Write a program that takes 13 elements from the user and saves it to array1. Declare another array array2. Copy the contents of array1 to array 2 in reverse order. Print elements of array2
+
+Q9.2: Write a program that takes size of the array from the user. Create a1 array with the size and store the elements input by the user. Declare another array array2. Copy the contents of array1 to array 2 in reverse order. Print elements of array2
 
 Q10: Write a program that first takes the size of the array as an input from the user. Create an array with with the specified size. Allow the user to input the array values. Count the number of even and odd elements in the array.
 
