@@ -31,7 +31,11 @@ Exercise:
 
 3. Write a program that stores prime numbers from 1 to 100 in  an array. Print the elements of the array using a different loop.  
 
-4. Declare an int array of size 10. Take the input from the user and store it to the array. Print the elements of the array using a different loop.  
+4. Declare an int array of size 10. Take the input from the user and store it to the array. 
+* 4.1 Print all the elements of the array.  
+* 4.2 Print first 4 elements of the array.  
+* 4.3 Print last 4 elements of the array.  
+* 4.4 Print elements from index 2 to 8 of the array.  
 
 Q5: Write a program to accept 10 numbers from the user and store it to an array. Print the largest number in the array
 
