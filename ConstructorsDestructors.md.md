@@ -32,7 +32,33 @@ Eg: Case where more than one constructor exists. The constructors differ in the 
 
 * Error:'Car' does not contain a constructor that takes 0 arguments  
 If we create a parameter constructor, the default constructor is not created by the compiler at run time.  
-https://dotnetfiddle.net/iIfsKM  
+https://dotnetfiddle.net/iIfsKM   
+
+*  Q1 When a class constructor gets called?  
+When we create an object of the class.  
+
+* Q2 If you create 5 objects of a class, then how many time constructors will be called?  
+Constructor will be called 5 times on creating 5 objects of the class. On every object creation a constructor gets called.  
+
+* Q3 When you write a constructor, what return type do you write in constructor declaration?  
+No need to write a return type in a constructor declaration.  
+
+* Q4 Why do you use constructor?  
+Constructor is used to initialize the class fields (class member variables) with default values / initial values.  
+
+Exercise:
+* Q1: Write a constructor in the Car class given below that initializes the brand field with the string “Ford”.  
+Call the getBrand() method in the Main method of the Program class and store the value of the brand in a variable, and print the variable.  
+https://dotnetfiddle.net/1j9iae  
+
+* Q2: Add a constructor to your Animal class. Your constructor should pass in two string parameters named "name" and "sound". Call the Speak method in Main method.  
+https://dotnetfiddle.net/1j9iae  
+
+
+
+
+
+
 
 
 
