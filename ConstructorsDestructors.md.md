@@ -72,7 +72,12 @@ The object of a class in C# will be destroyed by the garbage collector in any of
 
 * Case 3: The Explicit calling of the garbage collector can be done in the middle of program execution with the help of the “GC.Collect()” statement so that if there are any unused objects associated with the program will be destroyed in the middle of the program execution.  
 
-Eg for destructor : Pending
+https://dotnetfiddle.net/NhoXo3  
+
+What is Garbage Collection?  
+Automatic memory management is made possible by Garbage Collection in .NET Framework. When a class object is created at runtime, certain memory space is allocated to it in the heap memory. However, after all the actions related to the object are completed in the program, the memory space allocated to it is a waste as it cannot be used. In this case, garbage collection is very useful as it automatically releases the memory space after it is no longer required.
+
+
 
 References:
 https://www.javatpoint.com/c-sharp-constructor  
@@ -87,6 +92,7 @@ https://dotnettutorials.net/lesson/destructor-csharp/
 https://www.tutorialspoint.com/What-are-destructors-in-Chash-programs  
 https://www.javatpoint.com/c-sharp-destructor  
 
+https://www.geeksforgeeks.org/garbage-collection-in-c-sharp-dot-net-framework/
 
 
 
