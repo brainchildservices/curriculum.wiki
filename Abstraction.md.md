@@ -1,4 +1,12 @@
 ### Abstraction  
+Making coffee with a coffee machine is a good example of abstraction.
+
+You need to know how to use your coffee machine to make coffee. You need to provide water and coffee beans, switch it on and select the kind of coffee you want to get.
+
+The thing you don’t need to know is how the coffee machine is working internally to brew a fresh cup of delicious coffee. You don’t need to know the ideal temperature of the water or the amount of ground coffee you need to use.
+
+Someone else worried about that and created a coffee machine that now acts as an abstraction and hides all these details. You just interact with a simple interface that doesn’t require any knowledge about the internal implementation
+![image](https://user-images.githubusercontent.com/46965212/120326582-8136bb80-c306-11eb-8686-9e4d7ef70670.png)
 
 Data abstraction is the process of hiding certain details and showing only essential information to the user.
 Abstraction can be achieved with either abstract classes or interfaces. 
@@ -54,7 +62,7 @@ You will also need to create a Dog class that implements the above Animal class 
 
 To test the program ask the user for a dog name and create a new Dog type object from the Main of the program, give the Dog object a name, and then execute the GetName and Eat methods.  
 
-*Q2: 1. Create a class named SpaceStation that is abstract  
+* Q2: 1. Create a class named SpaceStation that is abstract  
 2. On that abstract class, add a abstract method called FireLaser  
 3. Create a derived class called DeathStar that implements the FireLaser method to write "Pew pew" to the Console followed by a new line.  
 
