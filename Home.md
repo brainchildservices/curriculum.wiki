@@ -245,6 +245,7 @@ We have Following different streams
     * [Inheritance](Inheritance.md)
     * [Constructors and Destructors](ConstructorsDestructors.md)
     * [C# Method Overriding](methodOverriding.md)  
+    * [C# Abstraction-Abstract Classes & Methods](Abstraction.md)  
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
     * [Events](classes.md#events)
