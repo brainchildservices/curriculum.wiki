@@ -29,7 +29,7 @@ https://dotnetfiddle.net/x836zj  (**Error**: _Cannot create an instance of the a
 We need to create an object of the derived class
 
 
-**Abstract Method:** A method which is declared abstract, has no “body” and declared inside an abstract class. An abstract method must be implemented in all non-abstract classes using the override keyword.  
+**Abstract Method:** A method which is declared abstract, has no “body” and declared inside an abstract class. An abstract method must be implemented in all non-abstract classes using the **override** keyword.  
 
 * Q1. When to use the abstract method in C#?  
 Abstract methods are usually declared where two or more subclasses are expected to fulfill a similar role in a different manner.  
@@ -47,11 +47,29 @@ No, because it should be allowed to override in subclasses.
 *Q5. Can we declare an abstract method as private?  
 No, because it should be inherited to subclasses  
 
+Exercises:  
+* Q1: Create a C# program that implements an abstract class Animal that has a Name property of type text and three methods SetName (string name), GetName and Eat. The Eat method will be an abstract method of type void.  
+
+You will also need to create a Dog class that implements the above Animal class and the Eat method that says the dog is Eating.  
+
+To test the program ask the user for a dog name and create a new Dog type object from the Main of the program, give the Dog object a name, and then execute the GetName and Eat methods.  
+
+*Q2: 1. Create a class named SpaceStation that is abstract  
+2. On that abstract class, add a abstract method called FireLaser  
+3. Create a derived class called DeathStar that implements the FireLaser method to write "Pew pew" to the Console followed by a new line.  
+
+
+
+
 References:  
 https://www.geeksforgeeks.org/c-sharp-abstract-classes/  
 https://www.c-sharpcorner.com/UploadFile/0c1bb2/using-abstract-class-in-C-Sharp/  
 https://dotnettutorials.net/lesson/abstract-class-abstract-methods-csharp/  
 https://www.w3schools.com/cs/cs_abstract.asp  
+https://stackoverflow.com/questions/47310158/exercise-implement-an-abstract-class  
+
+MCQ Questions from  
+https://www.interviewsansar.com/csharp-exercises-solutions-abstract-class/
 
 
 
