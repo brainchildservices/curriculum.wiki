@@ -23,6 +23,15 @@ First element of the array is at index 0 and the last element of the array is at
 You can loop through the array elements with the for loop, and use the Length property to specify how many times the loop should run.
 https://dotnetfiddle.net/3MWLDZ
 
+Simple Exercise:
+1. Declare an integer array of size 7. Save values to each index, one by one. Print values at index 2, 4, 6 one by one.
+2. Declare a string array of size 10. Save values to each index, one by one. Print values at index 0, 1, 9 one by one.
+3. Declare an integer array of size 10. Save values to each index, one by one. Check if the value at index 4 is even.
+4. Declare an integer array of size 8. Save values to each index, one by one. Check if the value at index 6 is odd.
+5. Declare an integer array of size 10. Save values to each index, one by one. Check if the value at index 7 is prime.
+6. Declare an integer array of size 10. Save values to each index, one by one. Find the factorial of value at index 9.
+
+
 Exercise:
 
 1. Write a program that stores first 50 odd numbers to an array. Print the elements of the array using a different loop.  
