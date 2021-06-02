@@ -63,9 +63,9 @@ Q11: Write a program that first takes the size of the array as an input from the
 
 Q12: There are two arrays: array1 and array2. The user gets the option to select the size of the array. Get the values of array 1 and arraay2 from the user. Combine both arrays to make a single array, array 3. Print array3
 
-Q13.1 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and print them.
-Q13.2 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and store it to array2. Print array2
-Q13.3 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and store it to array2. Reverse array2 and store it to array3. Print array3
+Q13.1 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and print them.  
+Q13.2 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and store it to array2. Print array2  
+Q13.3 Write a program to take size of array as input from the user, store elements to array 1. Check the prime numbers in array1 and store it to array2. Reverse array2 and store it to array3. Print array3  
 
 Q14. Write a program to take size of array as input from the user, store elements to array 1. Find prime numbers from 100 to 200 in array 2. Copy array1 and array2 to array3. Print array3.
 
@@ -78,13 +78,6 @@ Q17. Write a program to find prime numbers between n1 and n2(excluding n1 and n2
 If the user gives n1 as 10 and n2 as 20. You need to find the prime numbers between 10 and 20 and store to array
 
 Q18. Write a program to find prime numbers between n1 and n2(excluding n1 and n2), store to an array1; find the even numbers between n3 and n4(excluding n3 and n4) store to an array2, where are n1, n2,n3,n4  are four numbers input by the user. Reverse array1 and array2 and store to array3 and array4 respectively. Combine array3 and array4 to array5. Print array5
-
-
-
-
-
-
-
 
 
 
