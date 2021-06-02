@@ -295,3 +295,30 @@ We have Following different streams
     * [Attribute instances](attributes.md#attribute-instances)
     * [Reserved attributes](attributes.md#reserved-attributes)
     * [Attributes for Interoperation](attributes.md#attributes-for-interoperation)
+
+ASP.NET
+- [asp.net core:](aspdotnet_introduction.md)
+    - what is asp.net core
+    - why using asp.net core
+    - what is .net sdk? why using?
+    - practical Introduction
+        - simple webapp
+        - UI basics
+    - what is url ? what is uri?
+    - what is http Request
+    - what is http response
+    - what is client side?
+    - what is server side?
+- [View(UI) - Layout:](aspdotnet_layout.md)
+    - what is Layout
+    - uses of layout
+    - difference between RenderBody and RenderSection?
+- [Project Task:](aspdotnet_task.md)
+    - Build a simple asp.net core project.
+    - build a resume page in asp.net core.
+- [Lecture Session:](aspdotnet_get_post.md)
+    - Difference between Get & Post.
+- [Session Project:](aspdotnet_project.md)
+    - Build a calculator app in asp.net core
+- [Revising Session:](aspdotnet_fundamentals.md)
+    - Fundamentals in asp.net core.
