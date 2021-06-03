@@ -94,7 +94,7 @@ Sorting algorithms are a set of instructions that take an array or list as an in
 
 Some of the most common sorting algorithms we are going to learn are :  
 
-* Selection Sort  
+* Selection Sort  : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.
 * Bubble Sort  
 * Insertion Sort  
 * Merge Sort 
