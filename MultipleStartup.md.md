@@ -100,52 +100,5 @@ Each middleware component in the request pipeline is responsible for invoking th
 
 Additional services, such as IWebHostEnvironment, ILoggerFactory, or anything defined in ConfigureServices, can be specified in the Configure method signature. These services are injected if they're available.
 
-For more information on how to use IApplicationBuilder and the order of middleware processing, see ASP.NET Core Middleware.
+For more information on how to use IApplicationBuilder and the order of middleware processing, see [ASP.NET Core Middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0).
 
-### Configure services without Startup
-
-To configure services and the request processing pipeline without using a Startup class, call ConfigureServices and Configure convenience methods on the host builder. Multiple calls to ConfigureServices append to one another. If multiple Configure method calls exist, the last Configure call is used.
-
-      public class Program
-      {
-          public static void Main(string[] args)
-          {
-        CreateHostBuilder(args).Build().Run();
-          }
-
-          public static IHostBuilder CreateHostBuilder(string[] args) =>
-              Host.CreateDefaultBuilder(args)
-                  .ConfigureAppConfiguration((hostingContext, config) =>
-                  {
-                  })
-                  .ConfigureWebHostDefaults(webBuilder =>
-                  {
-                      webBuilder.ConfigureServices(services =>
-                      {
-                          services.AddControllersWithViews();
-                      })
-                      .Configure(app =>
-                      {
-                          var loggerFactory = app.ApplicationServices
-                              .GetRequiredService<ILoggerFactory>();
-                          var logger = loggerFactory.CreateLogger<Program>();
-                          var env = app.ApplicationServices.GetRequiredService<IWebHostEnvironment>();
-                          var config = app.ApplicationServices.GetRequiredService<IConfiguration>();
-      
-                          logger.LogInformation("Logged in Configure");
-
-                          if (env.IsDevelopment())
-                          {
-                        app.UseDeveloperExceptionPage();
-                          }
-                          else
-                          {
-                              app.UseExceptionHandler("/Home/Error");
-                              app.UseHsts();
-                          }
-
-                          var configValue = config["MyConfigKey"];
-                      });
-                  });
-              });
-      }
