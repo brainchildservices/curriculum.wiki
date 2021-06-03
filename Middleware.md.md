@@ -136,3 +136,12 @@ The following `Startup.Configure` method adds security-related middleware compon
                   pattern: "{controller=Home}/{action=Index}/{id?}");
           });
       }
+
+
+In the preceding code:
+
+* Middleware that is not added when creating a new web app with individual users accounts is commented out.
+* Not every middleware needs to go in this exact order, but many do. For example:
+  * UseCors, UseAuthentication, and UseAuthorization must go in the order shown.
+  * UseCors currently must go before UseResponseCaching due to [This Bug](https://github.com/dotnet/aspnetcore/issues/23218).
+
