@@ -318,3 +318,5 @@ We have Following different streams
     - Build a calculator app in asp.net core
 - [Revising Session:](aspdotnet_fundamentals.md)
     - [Fundamentals in asp.net core.](aspdotnet_fundamentals.md)
+    - [The Startup class](StartUp.md)
+    - [Dependency injection](DependencyInjection.md)
