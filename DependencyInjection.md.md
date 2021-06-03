@@ -1,5 +1,46 @@
 # Dependency injection in ASP.NET Core
 
+# Dependency injection (services)
+
+  ASP.NET Core includes a built-in dependency injection (DI) framework that makes configured services available throughout an app. For example, a logging 
+  component is a service.
+
+  Code to configure (or register) services is added to the Startup.ConfigureServices method. For example:
+ 
+     public void ConfigureServices(IServiceCollection services)
+     {
+         services.AddDbContext<RazorPagesMovieContext>(options =>
+             options.UseSqlServer(Configuration.GetConnectionString("RazorPagesMovieContext")));
+
+         services.AddControllersWithViews();
+         services.AddRazorPages();
+     }
+
+  Services are typically resolved from DI using constructor injection. With constructor injection, a class declares a constructor parameter of either the 
+  required type or an interface. The DI framework provides an instance of this service at runtime.
+
+  The following example uses constructor injection to resolve a RazorPagesMovieContext from DI:
+
+     public class IndexModel : PageModel
+     {
+         private readonly RazorPagesMovieContext _context;
+
+         public IndexModel(RazorPagesMovieContext context)
+         {
+             _context = context;
+         }
+
+         // ...
+
+         public async Task OnGetAsync()
+         {
+             Movies = await _context.Movies.ToListAsync();
+         }
+     }
+
+If the built-in Inversion of Control (IoC) container doesn't meet all of an app's needs, a third-party IoC container can be used instead.
+
+
 ASP.NET Core supports the dependency injection (DI) software design pattern, which is a technique for achieving Inversion of Control (IoC) between classes and their dependencies.
 
 For more information specific to dependency injection within MVC controllers, see Dependency injection into controllers in ASP.NET Core.
