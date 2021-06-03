@@ -145,3 +145,91 @@ In the preceding code:
   * UseCors, UseAuthentication, and UseAuthorization must go in the order shown.
   * UseCors currently must go before UseResponseCaching due to [This Bug](https://github.com/dotnet/aspnetcore/issues/23218).
 
+In some scenarios, middleware will have different ordering. For example, caching and compression ordering is scenario specific, and there's multiple valid orderings. For example:
+
+      app.UseResponseCaching();
+      app.UseResponseCompression();
+
+With the preceding code, CPU could be saved by caching the compressed response, but you might end up caching multiple representations of a resource using different compression algorithms such as gzip or brotli.
+
+The following ordering combines static files to allow caching compressed static files:
+
+      app.UseResponseCaching();
+      app.UseResponseCompression();
+      app.UseStaticFiles();
+
+The following `Startup.Configure` method adds middleware components for common app scenarios:
+
+1. Exception/error handling
+    * When the app runs in the Development environment:
+      * Developer Exception Page Middleware (UseDeveloperExceptionPage) reports app runtime errors.
+      * Database Error Page Middleware reports database runtime errors.
+    * When the app runs in the Production environment:
+      * Exception Handler Middleware (UseExceptionHandler) catches exceptions thrown in the following middlewares.
+      * HTTP Strict Transport Security Protocol (HSTS) Middleware (UseHsts) adds the Strict-Transport-Security header.
+1. HTTPS Redirection Middleware (UseHttpsRedirection) redirects HTTP requests to HTTPS.
+1. Static File Middleware (UseStaticFiles) returns static files and short-circuits further request processing.
+1. Cookie Policy Middleware (UseCookiePolicy) conforms the app to the EU General Data Protection Regulation (GDPR) regulations.
+1. Routing Middleware (UseRouting) to route requests.
+1. Authentication Middleware (UseAuthentication) attempts to authenticate the user before they're allowed access to secure resources.
+1. Authorization Middleware (UseAuthorization) authorizes a user to access secure resources.
+1. Session Middleware (UseSession) establishes and maintains session state. If the app uses session state, call Session Middleware after Cookie Policy Middleware and before MVC Middleware.
+1. Endpoint Routing Middleware (UseEndpoints with MapRazorPages) to add Razor Pages endpoints to the request pipeline.
+
+       public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+       {
+           if (env.IsDevelopment())
+           {
+               app.UseDeveloperExceptionPage();
+               app.UseDatabaseErrorPage();
+           }
+           else
+           {
+              app.UseExceptionHandler("/Error");
+              app.UseHsts();
+          }
+      
+          app.UseHttpsRedirection();
+          app.UseStaticFiles();
+          app.UseCookiePolicy();
+          app.UseRouting();
+          app.UseAuthentication();
+          app.UseAuthorization();
+          app.UseSession();
+
+          app.UseEndpoints(endpoints =>
+          {
+              endpoints.MapRazorPages();
+          });
+      }
+
+In the preceding example code, each middleware extension method is exposed on IApplicationBuilder through the Microsoft.AspNetCore.Builder namespace.
+
+UseExceptionHandler is the first middleware component added to the pipeline. Therefore, the Exception Handler Middleware catches any exceptions that occur in later calls.
+
+Static File Middleware is called early in the pipeline so that it can handle requests and short-circuit without going through the remaining components. The Static File Middleware provides no authorization checks. Any files served by Static File Middleware, including those under wwwroot, are publicly available. For an approach to secure static files, see Static files in ASP.NET Core.
+
+If the request isn't handled by the Static File Middleware, it's passed on to the Authentication Middleware (UseAuthentication), which performs authentication. Authentication doesn't short-circuit unauthenticated requests. Although Authentication Middleware authenticates requests, authorization (and rejection) occurs only after MVC selects a specific Razor Page or MVC controller and action.
+
+The following example demonstrates a middleware order where requests for static files are handled by Static File Middleware before Response Compression Middleware. Static files aren't compressed with this middleware order. The Razor Pages responses can be compressed.
+
+        public void Configure(IApplicationBuilder app)
+        {
+            // Static files aren't compressed by Static File Middleware.
+            app.UseStaticFiles();
+
+            app.UseRouting();
+
+            app.UseResponseCompression();
+
+            app.UseEndpoints(endpoints =>
+            {
+                endpoints.MapRazorPages();
+            });
+        }
+
+For Single Page Applications (SPAs), the SPA middleware UseSpaStaticFiles usually comes last in the middleware pipeline. The SPA middleware comes last:
+
+* To allow all other middlewares to respond to matching requests first.
+* To allow SPAs with client-side routing to run for all routes that are unrecognized by the server app.
+
