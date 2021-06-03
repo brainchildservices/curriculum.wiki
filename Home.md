@@ -317,7 +317,6 @@ We have Following different streams
 - [Session Project:](aspdotnet_project.md)
     - Build a calculator app in asp.net core
 - [Revising Session:](aspdotnet_fundamentals.md)
-    - [Fundamentals in asp.net core.](aspdotnet_fundamentals.md)
     - [The Startup class](StartUp.md)
     - [Multiple Startup](MultipleStartup.md)
     - [Configure services without Startup](ConfigureserviceswithoutStartup.md)
