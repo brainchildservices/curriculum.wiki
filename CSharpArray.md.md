@@ -88,7 +88,103 @@ If the user gives n1 as 10 and n2 as 20. You need to find the prime numbers betw
 
 Q18. Write a program to find prime numbers between n1 and n2(excluding n1 and n2), store to an array1; find the even numbers between n3 and n4(excluding n3 and n4) store to an array2, where are n1, n2,n3,n4  are four numbers input by the user. Reverse array1 and array2 and store to array3 and array4 respectively. Combine array3 and array4 to array5. Print array5
 
+**Sorting Algorithms:**  
 
+Sorting algorithms are a set of instructions that take an array or list as an input and arrange the items into a particular order.  
+
+Some of the most common sorting algorithms we are going to learn are :  
+
+* Selection Sort  
+* Bubble Sort  
+* Insertion Sort  
+* Merge Sort 
+* Quick Sort  
+
+Simple Exercise to be completed before learning Sorting Algorithms:  
+
+Q1: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter any number. Create a program that checks if the number input by the user is present in the array and at which index.  
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+15  
+17  
+Enter the element to be searched: 17  
+Expected Output:  
+Found 17 at index 3  
+--------  
+Enter the size of array: 3  
+Enter elements to array:  
+1  
+13  
+10  
+Enter the element to be searched: 17  
+Expected Output:  
+17 not found in the array  
+--------------------------------------------------------------------  
+Q2: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter two index numbers. Write a program that the numbers at the index position provided by the user: Print the array with swapped numbers  
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+15  
+17  
+Enter the index to be swapped:  
+1  
+3  
+Expected Output:  
+Array after swapping is  
+1 17 15 14  
+--------  
+Enter the size of array: 6  
+Enter elements to array:  
+1  
+13  
+10  
+6   
+8  
+78  
+Enter the index to be swapped:  
+0  
+3  
+Expected Output:  
+Array after swapping is  
+6 13 10 1 8 78  
+--------------------------------------------------------------------  
+Q3: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the largest number in the array  
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+15  
+17  
+Expected Output:  
+Largest number is: 17  
+--------------------------------------------------------------------
+Q3: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the smallest number in the array
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+-15  
+17  
+Expected Output:  
+Smallest number is: -15  
+--------------------------------------------------------------------
+Q4: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the second largest number in the array  
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+-15  
+17  
+Expected Output:  
+2nd largest number is: 14  
 
 
 
