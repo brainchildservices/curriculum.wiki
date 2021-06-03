@@ -320,4 +320,5 @@ We have Following different streams
     - [The Startup class](StartUp.md)
     - [Multiple Startup](MultipleStartup.md)
     - [Configure services without Startup](ConfigureserviceswithoutStartup.md)
+    - [Extend Startup with startup filters](Extend Startup.md)
     - [Dependency injection](DependencyInjection.md)
