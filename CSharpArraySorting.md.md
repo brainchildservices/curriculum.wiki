@@ -126,7 +126,10 @@ https://dotnetfiddle.net/iYRjej
 * O(n): Printing all the elements of an array of size n  
 https://dotnetfiddle.net/vCRlIh  
 
-* O(nlog(n)) : Merge Sort
+* O(nlog(n)) : Merge Sort  
+
+* O(n<sup>2</sup>) : Nested for loops that run from 0 to n, Selection Sort
+https://dotnetfiddle.net/2UcPYC
 
  
 
