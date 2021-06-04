@@ -295,7 +295,6 @@ We have Following different streams
 [ASP.NET]
 - [asp dotnet core:](aspdotnet_introduction.md)
     - [What is asp.net core](ASP.NETcore.md)
-    - [Why using asp.net core](WhyASP.NET.md)
     - [What is .net sdk? why using?](UseOfSDK.md)
     - [Practical Introduction](Practical.md)
         - simple webapp
