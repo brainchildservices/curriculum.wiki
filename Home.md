@@ -295,7 +295,7 @@ We have Following different streams
 - [asp dotnet core:](aspdotnet_introduction.md)
     - [What is asp.net core](ASP.NETcore.md)
     - [What is .net sdk? why using?](UseOfSDK.md)
-    - [Practical Introduction]
+    - Practical Introduction
         - [Simple Webapp](Practical.md)
         - [UI basics](UI.md)
     - [What is url ? what is uri?](URL.md)
