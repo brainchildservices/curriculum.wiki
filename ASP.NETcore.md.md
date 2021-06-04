@@ -1,0 +1,1 @@
+ASP.NET Core is the open-source version of ASP.NET, that runs on macOS, Linux, and Windows. ASP.NET Core was first released in 2016 and is a re-design of earlier Windows-only versions of ASP.NET. ASP.NET is a popular web-development framework for building web apps on the .NET platform.
