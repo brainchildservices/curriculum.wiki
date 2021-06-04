@@ -36,7 +36,6 @@ Enter the index to be swapped:
 Expected Output:  
 Array after swapping is  
 1 17 15 14  
-
 Enter the size of array: 6  
 Enter elements to array:  
 1  
@@ -52,7 +51,7 @@ Expected Output:
 Array after swapping is  
 6 13 10 1 8 78  
 
-Q3.1: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the largest number in the array  
+* Q3.1: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the largest number in the array  
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -118,11 +117,17 @@ The most common metric is using Big O notation.
 * O(1): Simple assignment statements, reading a variable etc  
 https://dotnetfiddle.net/8J7ehJ  
 
-* O(nlog(n)) : Merge Sort
+* O(log(n)): Binary Search of a sorted array
 
 * O(sqrt(n)) : A program that finds the square root of perfect squares
 https://onlinegdb.com/YVrMS0gjo  
 https://dotnetfiddle.net/iYRjej  
+
+* O(n): Printing all the elements of an array of size n  
+https://dotnetfiddle.net/vCRlIh  
+
+* O(nlog(n)) : Merge Sort
+
  
 
 
