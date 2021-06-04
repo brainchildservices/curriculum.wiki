@@ -142,9 +142,21 @@ Sorting algorithms are a set of instructions that take an array or list as an in
 Some of the most common sorting algorithms we are going to learn are :  
 
 * Selection Sort : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.  
+ Time Complexity: O(n<sup>2</sup>)
 https://www.youtube.com/watch?v=GUDLRan2DWM&t=321s  
+Method1 : Finding the index of the smallest number and swapping the numbers after the inner for loop iteration completes  
+https://dotnetfiddle.net/2enz3R  
+
+Method2: Swapping the numbers between start of the unsorted array section and the number as soon as a smaller number is found 
+https://dotnetfiddle.net/D6SWh9  
+
 * Bubble Sort :  
 https://www.youtube.com/watch?v=Jdtq5uKz-w4&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=4  
+Case1: Not optimized  
+https://dotnetfiddle.net/3InKV9  
+Case2: Optimized: The outloop stops if there is no swap inside the inner for loop  
+https://dotnetfiddle.net/SzFLze  
+Time Complexity: O(n<sup>2</sup>)
 
 * Insertion Sort :  
 https://www.youtube.com/watch?v=TzeBrDU-JaY&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=5  
