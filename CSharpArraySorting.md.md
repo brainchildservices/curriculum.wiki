@@ -120,7 +120,10 @@ https://dotnetfiddle.net/8J7ehJ
 
 * O(nlog(n)) : Merge Sort
 
-* O(sqrt(n)) : A program that finds the square root of a number by checking the 
+* O(sqrt(n)) : A program that finds the square root of perfect squares
+https://onlinegdb.com/YVrMS0gjo  
+https://dotnetfiddle.net/iYRjej  
+ 
 
 
 
