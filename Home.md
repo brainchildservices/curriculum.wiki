@@ -322,4 +322,6 @@ We have Following different streams
     - [Extend Startup with startup filters](ExtendStartup.md)
     - [Middleware](Middleware.md)
     - [Host](Host.md)
+      - [Internet](Internet.md)
+      - [Web Server](WebServer.md)
     - [Dependency injection](DependencyInjection.md)
