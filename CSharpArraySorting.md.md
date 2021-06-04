@@ -131,15 +131,9 @@ https://dotnetfiddle.net/vCRlIh
 * O(n<sup>2</sup>) : Nested for loops that run from 0 to n, Selection Sort
 https://dotnetfiddle.net/2UcPYC
 
- 
+* O(2<sup>n</sup>) : Recursive calling of the Fibonacci series
 
-
-
-
-
-
-
-
+* O(n!): Any algorithm that calculates all permutation of a given array. 
 
 **Sorting Algorithms:**  
 
@@ -147,8 +141,18 @@ Sorting algorithms are a set of instructions that take an array or list as an in
 
 Some of the most common sorting algorithms we are going to learn are :  
 
-* Selection Sort : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.
-* Bubble Sort  
-* Insertion Sort  
-* Merge Sort 
+* Selection Sort : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.  
+https://www.youtube.com/watch?v=GUDLRan2DWM&t=321s  
+* Bubble Sort :  
+https://www.youtube.com/watch?v=Jdtq5uKz-w4&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=4  
+
+* Insertion Sort :  
+https://www.youtube.com/watch?v=TzeBrDU-JaY&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=5  
+
+* Merge Sort  
+https://www.youtube.com/watch?v=0nlPxaC2lTw&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=6  
+
 * Quick Sort  
+https://www.youtube.com/watch?v=COk73cpQbFQ  
+
+* Binary Search  
