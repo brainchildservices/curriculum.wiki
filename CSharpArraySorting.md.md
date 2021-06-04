@@ -150,7 +150,7 @@ https://dotnetfiddle.net/2enz3R
 Method2: Swapping the numbers between start of the unsorted array section and the number as soon as a smaller number is found 
 https://dotnetfiddle.net/D6SWh9  
 
-* Bubble Sort :  
+* Bubble Sort :In Bubble Sort adjacent elements are compared and least of which is moved towards left. After first iteration highest number is at the last index. After second iteration the second highest element is at second last position. So inside for loop becomes (j = 0; j < n - i - 1; j++)   
 https://www.youtube.com/watch?v=Jdtq5uKz-w4&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=4  
 Case1: Not optimized  
 https://dotnetfiddle.net/3InKV9  
