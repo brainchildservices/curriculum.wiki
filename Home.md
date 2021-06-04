@@ -231,9 +231,8 @@ We have Following different streams
 
 * [C# Arrays](CSharpArray.md)
 
-
+* [Time Complexity and Sorting Algorithms](CSharpArraySorting.md)
     
-
 * [Classes](classes.md)  
     * [C# Classes and Objects](ClassesAndObjects.md)  
     * [C# OOP](classesOOP.md)  
