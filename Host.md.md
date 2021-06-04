@@ -58,3 +58,15 @@ Unix sockets for high performance behind Nginx
 †HTTP/2 will be supported on macOS in a future release.
 
 Kestrel is supported on all platforms and versions that .NET Core supports.
+
+Kestrel is an open source, cross platform, light weight and a default webserver used for Asp.Net Core applications. Asp.Net Core applications run Kestrel webserver as in-process server to handle web request. Kestrel webserver is based on async I/O library called libuv primarily developed for Node.js.
+
+By default, all Asp.Net core project templates include Kestrel webserver when we create new Asp.Net Core Projects. As said before, Kestrel is a very light weight webserver that does not have every advanced features of webservers like IIS, Nginx, Apache, etc has. Due to its lightweight nature, Kestrel provides better request processing performance to Asp.Net Core applications. Some features of Kestrel,
+
+* Kestrel does not support multiple applications sharing same port similar to IIS where applications are differentiated by host header value.
+
+* Kestrel is cross platform, runs in Windows, LINUX and Mac.
+
+* Kestrel webserver supports SSL.
+
+Let’s understand why there is a new webserver called Kestrel when we already have a feature-rich and most used webserver IIS.
