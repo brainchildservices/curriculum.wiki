@@ -25,4 +25,9 @@ ASP.NET Core is the open-source version of ASP.NET, that runs on macOS, Linux, a
 * Side-by-side versioning.
 * Tooling that simplifies modern web development.
 
+## What is .net SDK? why using?
 
+The .NET SDK is a set of libraries and tools that allow developers to create .NET applications and libraries. It contains the following components that are used to build and run applications:
+The .NET CLI.
+.NET libraries and runtime.
+The dotnet driver.
