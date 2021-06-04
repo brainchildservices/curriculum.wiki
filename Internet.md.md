@@ -40,3 +40,24 @@ That's perfectly fine for computers, but we human beings have a hard time rememb
 
 ![image](https://user-images.githubusercontent.com/67912894/120762132-96446200-c533-11eb-93b4-342d45e672c8.png)
 
+## What is the difference between webpage, website, web server, and search engine?
+
+As with any area of knowledge, the web comes with a lot of jargon. Don't worry, we won't overwhelm you with all of it (we have a glossary if you're curious). However, there are a few basic terms you need to understand at the outset, since you'll hear these expressions all the time as you read on. It's easy to confuse these terms sometimes since they refer to related but different functionalities. In fact, you'll sometimes see these terms misused in news reports and elsewhere, so getting them mixed up is understandable!
+
+We'll cover these terms and technologies in more detail as we explore further, but these quick definitions will be a great start for you:
+
+### web page
+
+A document which can be displayed in a web browser such as Firefox, Google Chrome, Opera, Microsoft Internet Explorer or Edge, or Apple's Safari. These are also often called just "pages."
+
+### website
+
+A collection of web pages which are grouped together and usually connected together in various ways. Often called a "web site" or a "site."
+
+### web server
+
+A computer that hosts a website on the Internet.
+
+### search engine
+
+A web service that helps you find other web pages, such as Google, Bing, Yahoo, or DuckDuckGo. Search engines are normally accessed through a web browser (e.g. you can perform search engine searches directly in the address bar of Firefox, Chrome, etc.) or through a web page (e.g. bing.com or duckduckgo.com).
