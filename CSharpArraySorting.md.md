@@ -160,11 +160,11 @@ Time Complexity: O(n<sup>2</sup>)
 
 * Insertion Sort :  
 https://www.youtube.com/watch?v=TzeBrDU-JaY&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=5  
+Here we create a hole and move it towards the start. The hole value is compared with all the elements to the left of it and if an element is larger it is moved one place to right.
+https://dotnetfiddle.net/XbpgMU
 
 * Merge Sort  
 https://www.youtube.com/watch?v=0nlPxaC2lTw&list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U&index=6  
 
 * Quick Sort  
 https://www.youtube.com/watch?v=COk73cpQbFQ  
-
-* Binary Search  
