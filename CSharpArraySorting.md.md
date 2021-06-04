@@ -1,20 +1,8 @@
 ## Time Complexity and Sorting Algorithms:  
 
-**Sorting Algorithms:**  
-
-Sorting algorithms are a set of instructions that take an array or list as an input and arrange the items into a particular order.  
-
-Some of the most common sorting algorithms we are going to learn are :  
-
-* Selection Sort  : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.
-* Bubble Sort  
-* Insertion Sort  
-* Merge Sort 
-* Quick Sort  
-
 Simple Exercise to be completed before learning Sorting Algorithms:  
 
-Q1: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter any number. Create a program that checks if the number input by the user is present in the array and at which index.  
+* Q1: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter any number. Create a program that checks if the number input by the user is present in the array and at which index.  
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -34,7 +22,7 @@ Enter the element to be searched: 17
 Expected Output:  
 17 not found in the array  
 
-Q2: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter two index numbers. Write a program that the numbers at the index position provided by the user: Print the array with swapped numbers  
+* Q2: Take the size of array as input from user. Prompt user to enter elements to the array. Prompt user to enter two index numbers. Write a program that the numbers at the index position provided by the user: Print the array with swapped numbers  
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -64,7 +52,7 @@ Expected Output:
 Array after swapping is  
 6 13 10 1 8 78  
 
-Q3: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the largest number in the array  
+Q3.1: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the largest number in the array  
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -75,7 +63,7 @@ Enter elements to array:
 Expected Output:  
 Largest number is: 17  
 
-Q3: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the smallest number in the array
+* Q3.2: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the smallest number in the array
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -86,7 +74,7 @@ Enter elements to array:
 Expected Output:  
 Smallest number is: -15  
 
-Q4: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the second largest number in the array  
+* Q4: Take the size of array as input from user. Prompt user to enter elements to the array. Write a program to print the second largest number in the array without completely sorting the array.  
 Test Data:  
 Enter the size of array: 4  
 Enter elements to array:  
@@ -96,3 +84,60 @@ Enter elements to array:
 17  
 Expected Output:  
 2nd largest number is: 14  
+
+* Q5: Take the size of array as input from the user. Prompt user to enter elements to the array. Write a program to reverse the array(without using another array) and print the array    
+Test Data:  
+Enter the size of array: 4  
+Enter elements to array:  
+1  
+14  
+-15  
+17  
+Expected Output:  
+The reversed array is : 17 -15 14 1
+
+### Time Complexity  
+Consider the example of finding the sum of first N Natural numbers.
+Case1:  https://dotnetfiddle.net/zwKKen  Using a for loop and adding each term to the sum.  
+But if we put one more zero, dotn't fiddle can no longer handle it as Execute time goes over 10 seconds.  
+
+Case2: https://dotnetfiddle.net/R82no9  
+Here we have used the arithmetic expression formula to calculate the sum of N terms. Since there is no for loop involved, the execution time is more fast and we can find the answer for larger and larger numbers.  
+
+The purpose of programming is not just to write some code, but to write code that has good performance and efficiency.  
+Finding out the time complexity of your code can help you develop better programs that run faster.  
+
+How to calculate the time complexity of any algorithm or program?  
+The most common metric is using Big O notation.   
+* Big O notation cares about the worst-case scenario. E.g., when you want to sort and elements in the array are in reverse order for some sorting algorithms or the loop has to run all the iterations to complete the sorting.
+* It helps us to find the amount of work the CPU has to do (time complexity) as the input size grows (towards infinity).  
+* Big O = Big Order function. Drop constants and lower order terms. E.g. O(3*n^2 + 10n + 10) becomes O(n^2).
+
+![image](https://user-images.githubusercontent.com/46965212/120758402-6c893c00-c52f-11eb-8c5a-fcf62554f283.png)  
+
+* O(1): Simple assignment statements, reading a variable etc  
+https://dotnetfiddle.net/8J7ehJ  
+
+* O(nlog(n)) : Merge Sort
+
+* O(sqrt(n)) : A program that finds the square root of a number by checking the 
+
+
+
+
+
+
+
+
+
+**Sorting Algorithms:**  
+
+Sorting algorithms are a set of instructions that take an array or list as an input and arrange the items into a particular order.  
+
+Some of the most common sorting algorithms we are going to learn are :  
+
+* Selection Sort : Smallest number is found and saved to the start of the index on first iteration. In the next iteration, the next smallest number is found and is saved to the second index and so on.
+* Bubble Sort  
+* Insertion Sort  
+* Merge Sort 
+* Quick Sort  
