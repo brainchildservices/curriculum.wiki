@@ -294,17 +294,17 @@ We have Following different streams
 
 [ASP.NET]
 - [asp dotnet core:](aspdotnet_introduction.md)
-    - what is asp.net core
-    - why using asp.net core
-    - what is .net sdk? why using?
-    - practical Introduction
+    - [What is asp.net core](ASP.NETcore.md)
+    - [Why using asp.net core](WhyASP.NET.md)
+    - [What is .net sdk? why using?](UseOfSDK.md)
+    - [Practical Introduction](Practical.md)
         - simple webapp
         - UI basics
-    - what is url ? what is uri?
-    - what is http Request
-    - what is http response
-    - what is client side?
-    - what is server side?
+    - [What is url ? what is uri?](URL.md)
+    - [what is http Request](HttpRequest.md)
+    - [What is http response](HttpResponse.md)
+    - [What is client side?](Clientside.md)
+    - [What is server side?](ServerSide.md)
 - [View(UI) - Layout:](aspdotnet_layout.md)
     - what is Layout
     - uses of layout
