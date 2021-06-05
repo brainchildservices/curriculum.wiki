@@ -37,7 +37,7 @@
                         Host: www.guru99.com  
                         user=value1&pass=value2
 
-                        ![032020_0831_GETvsPOSTKe2](https://user-images.githubusercontent.com/29180114/120863329-fbd23600-c5a7-11eb-8632-8a910039be56.png)
+![032020_0831_GETvsPOSTKe2](https://user-images.githubusercontent.com/29180114/120863329-fbd23600-c5a7-11eb-8632-8a910039be56.png)
   
 
 - Difference between GET and POST method
