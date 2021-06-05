@@ -18,7 +18,7 @@
 
                         GET/RegisterStudent.asp?user=value1&pass=value2  
 
-                        ![032020_0831_GETvsPOSTKe1](https://user-images.githubusercontent.com/29180114/120863186-c299c600-c5a7-11eb-8b3b-2daea0f67f3e.png)
+              ![032020_0831_GETvsPOSTKe1](https://user-images.githubusercontent.com/29180114/120863186-c299c600-c5a7-11eb-8b3b-2daea0f67f3e.png)
 
 
 - POST Request 
