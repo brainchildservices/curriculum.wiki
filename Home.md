@@ -311,7 +311,7 @@ We have Following different streams
     - Build a simple asp.net core project.
     - build a resume page in asp.net core.
 - [Lecture Session:](aspdotnet_get_post.md)
-    - Difference between Get & Post.
+    - [Difference between Get & Post.](aspdotnet_get_post.md)
 - [Session Project:](aspdotnet_project.md)
     - Build a calculator app in asp.net core
 - [Revising Session:](aspdotnet_fundamentals.md)
@@ -325,3 +325,5 @@ We have Following different streams
       - [Internet](Internet.md)
       - [Web Server](WebServer.md)
     - [Dependency injection](DependencyInjection.md)
+    - [WebRoot](aspdotnet_webroot.md)
+    - [ContentRoot](aspdotnet_contentroot.md)
