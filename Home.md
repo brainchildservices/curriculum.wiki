@@ -325,5 +325,6 @@ We have Following different streams
       - [Internet](Internet.md)
       - [Web Server](WebServer.md)
     - [Dependency injection](DependencyInjection.md)
+    - [Routing](aspdotnet_routing.md)
     - [WebRoot](aspdotnet_webroot.md)
     - [ContentRoot](aspdotnet_contentroot.md)
