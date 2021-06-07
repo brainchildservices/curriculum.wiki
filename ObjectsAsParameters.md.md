@@ -30,8 +30,13 @@ Eg: We first create a class Rectange which has two properties leght and breadth.
 https://dotnetfiddle.net/Q3tEEW  
 
 Now we get a new requirement where we are asked to enlarge the rectangle by a given factor.  
-https://dotnetfiddle.net/du1cdm  
-
+So we create a new class ShapeChanger. Inside it we create a class Enlarge.  
+The Enlarge method takes rectangle as one parameter and factor by which the shape is to be enlarged as the other parameter.  
+Inside the method we increase the size size and length by factor times the original size of the rectangle.  
+And then return the rectangle that is now bigger than the original. 
+In the main method we call the Enlarge method and pass the previously created rectangle object.  
+And after that we try to print the Area of the rectangle and we could see that the area has increased.  
+https://dotnetfiddle.net/S1ixy0  
 
 References:  
 https://www.codeguru.com/columns/dotnet/using-objects-as-parameters-in-c.htm  
