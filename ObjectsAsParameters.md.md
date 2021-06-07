@@ -38,5 +38,18 @@ In the main method we call the Enlarge method and pass the previously created re
 And after that we try to print the Area of the rectangle and we could see that the area has increased.  
 https://dotnetfiddle.net/S1ixy0  
 
+Exercise:  
+* Q: Create a class Time. It has two fields hour and minute.  
+Create a method GetTime that when called prompts the user to enter the hour and minute and the values read and saved to the fields hour and minute.  
+Create a method Display that prints the time using the hour and minute fields.  
+Call the methods in Main method.
+https://dotnetfiddle.net/XaIaue  
+You are asked to add an additional functionality to your program. You need to take two Time parameters and print the sum of the two Times.  
+For that create a new class TimeChanger. In that create a method AddTime. The AddTime method takes two parameters other are Time class objects.  
+Create an object of class Time inside the method.
+Inside the method add the individual hours of both objects and save to hour field of the created Time object, add the individual minutes of both objects and save to hour filed of the created Time object. And return the Time object.  
+https://dotnetfiddle.net/28pcdh  
+
 References:  
 https://www.codeguru.com/columns/dotnet/using-objects-as-parameters-in-c.htm  
+https://www.geeksforgeeks.org/c-sharp-method-returning-an-object/  
