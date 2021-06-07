@@ -2,12 +2,33 @@
 
 Q1: Write a class Employee that has a method that takes employee details like, first name, last name, middle name, age, address, weight and height as parameters and makes a meaningful sentence using the parameters which gets printed.  Use the method to print the details of 4 employees in the Main method.  
 https://dotnetfiddle.net/8fYYjb
-Look at the length of the parameter list of method Print which affects the  readability of the program.
+Look at the length of the parameter list of method Print which affects the readability of the program.
 
-Q2: There was a requirement that asked to include the salary to the details of the Employee.
-No of changes required:
-1. Had to add additional parameter to the Print method in class Employee which caused all the previous method calls in Main method to error out.  
-2. Had to update the print statement inside the Console.WriteLine.  
-3. Had to update every individual method call in Main Method.  
+Q2: There was a requirement that asked to include the salary to the details of the Employee.  
+No of changes required for this are:
+1. Add an additional parameter to the Print method in class Employee which caused all the previous method calls in the Main method to error out.  
+2. Update the Console.WriteLine in the Print method.  
+3. Update every individual method call in Main Method.  
 
-https://dotnetfiddle.net/3jcoEd
+Another approach of doing this is to create a class with all the parameters as fields or properties. So we define a class with properties for first name, last name, middle name, age, address, weight and height. And then instead of passing each detail separately to the method Print, we pass an object of the class Person. The object of Person has access to the all public members. This makes the code more readable.  
+https://dotnetfiddle.net/xTqneJ  
+
+Now if we are asked to enter the salary details:
+1. We add a property for Salary in the Person class. Our program still works, unlike the previous case. So one of the important things to be taken care of while programming is to make sure that extending the program doesn't cause our previous version to break.  
+2. Update the Console.WriteLine in the Print method.  
+3. Pass the value of salary to all the Person object.  
+https://dotnetfiddle.net/qSf1CU  
+
+### Method returning an object  
+Similar to the way we return int, string and array as return from methods we can return objects as well. Instead of int,string etc in the return type, the name of the class is provided. And the return will be an object of the class.  
+`AccessModifier ClassName MethodName(parameters)`  
+`{`  
+`Method body;`  
+`return objectofClassName;`  
+`}`  
+Eg: We first create a class Rechat
+
+
+
+References:  
+https://www.codeguru.com/columns/dotnet/using-objects-as-parameters-in-c.htm  
