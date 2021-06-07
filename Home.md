@@ -246,6 +246,7 @@ We have Following different streams
     * [C# Method Overriding](methodOverriding.md)  
     * [C# Abstraction-Abstract Classes & Methods](Abstraction.md)  
     * [Interfaces](interfaces.md)
+    * [Using Objects as Parameters in C#](ObjectsAsParameters.md)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
     * [Events](classes.md#events)
