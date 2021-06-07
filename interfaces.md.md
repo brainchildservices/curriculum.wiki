@@ -67,7 +67,8 @@ UDisk : ReadData method should print - "Reading from USB Flash drive", Descripti
 The Drive method will print on the screen that the car is Driving, if the gasoline is greater than 0. The Refuel method will increase the gasoline of the car and return true.  
 To carry out the tests, create an object of type Car with 0 of gasoline in the Main of the program and ask the user for an amount of gasoline to refuel, finally execute the Drive method of the car.  
 
-
+MCQ:  
+https://www.interviewsansar.com/programming-exercises-solutions-c-interface/
 
 
 
