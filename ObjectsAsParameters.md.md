@@ -26,8 +26,11 @@ Similar to the way we return int, string and array as return from methods we can
 `Method body;`  
 `return objectofClassName;`  
 `}`  
-Eg: We first create a class Rechat
+Eg: We first create a class Rectange which has two properties leght and breadth. There is a method Area which calculates and returns an integer value.  
+https://dotnetfiddle.net/Q3tEEW  
 
+Now we get a new requirement where we are asked to enlarge the rectangle by a given factor.  
+https://dotnetfiddle.net/du1cdm  
 
 
 References:  
