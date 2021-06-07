@@ -42,17 +42,46 @@ Both cannot be declared as sealed.
 
 * Q4: What are the differences between the interface and abstract class?
 ![image](https://user-images.githubusercontent.com/46965212/120806412-711c1780-c564-11eb-9ff0-4df2a3f3bf23.png)
-![image](https://user-images.githubusercontent.com/46965212/120806485-8b55f580-c564-11eb-943f-615d7ee0154e.png)
+![image](https://user-images.githubusercontent.com/46965212/120806485-8b55f580-c564-11eb-943f-615d7ee0154e.png)  
+
+**Exercises**:  
+* Q1: Define the interface IBattle, which contains the functions Attack(), Move(), Jump();  
+Define the interface IRest, which contains Function SitDown(), Sleep().  
+Define the interface IPlayer, and the interface IPlayer inherits IBattle and IRest.  
+Define Soldier class implements IPlayer interface.  
+Attach method should print "Attach enemy!"  
+Move method should print "Move array forward!"  
+Jump method should print "Jump over the fence!"  
+SitDown method should print "Sit down and take cover!"  
+Rest method should print "Troup sleep!"  
+Call the above methods in the Main method to display the results.
+
+* Q2: Define the interface IUSB, which defines the data reading method ReadData();  
+Define the abstract class MemoryDevice, this abstract class MemoryDevice implements IUSB interface. The ReadData method prints "Reading data from....". And there is an abstract method Description.  
+There are three types of harddisk:SSD, HardDisk and UDisk. Create classes for each of the harddisk type and inherit the abstract class MemoryDevice.  
+SSD: ReadData method should print - "Reading from SSD", Description method should print "I am a solid state drive, and my read and write speeds are fast!"  
+HardDisk : ReadData method should print - "Reading from HDD", Description method should print "I am a mechanical hard drive, and my read and write speeds are average!"  
+UDisk : ReadData method should print - "Reading from USB Flash drive", Description method should print "I am a usb flash drive, and my read and write speeds are slow!"   
+
+* Q3: Create a C# program that implements an IVehicle interface with two methods, one for Drive of return type void and another for Refuel of return type bool that has a parameter of type integer with the amount of gasoline to refuel. Then create a Car class with a constructor that receives a parameter with the car's starting gasoline amount and implements the Drive and Refuel methods of the car.  
+The Drive method will print on the screen that the car is Driving, if the gasoline is greater than 0. The Refuel method will increase the gasoline of the car and return true.  
+To carry out the tests, create an object of type Car with 0 of gasoline in the Main of the program and ask the user for an amount of gasoline to refuel, finally execute the Drive method of the car.  
 
 
 
-* Interface declarations
-* Interface members
-* Fully qualified interface member names
-* Interface implementations
+
+
+
+
 
 References:  
 https://dotnettutorials.net/lesson/interface-c-sharp/  
 https://www.w3schools.com/cs/cs_interface.asp  
 https://www.tutorialsteacher.com/csharp/csharp-interface  
 https://www.c-sharpcorner.com/blogs/multiple-inheritance-in-c-sharp-using-interfaces1  
+
+https://www.programmersought.com/article/44684977808/
+https://www.exercisescsharp.com/oop/interfaces/
+
+Main Exercise:  
+http://www.cs.columbia.edu/~lok/csharp/assignments.html  
