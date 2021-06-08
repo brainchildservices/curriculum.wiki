@@ -1,8 +1,6 @@
-Now we will proceed with our CRUD operations.
-
-In CRUD Operations the first one is Create.
-
 ## Create
+
+This will add new rows to the menu table, and each entry will have a unique id.
 
 ![image](https://user-images.githubusercontent.com/67912894/121174144-3c1b0800-c877-11eb-9f37-b7b8f47377dd.png)
 
