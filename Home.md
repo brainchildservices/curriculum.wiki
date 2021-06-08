@@ -336,4 +336,4 @@ We have Following different streams
     - [WebRoot](aspdotnet_webroot.md)
     - [ContentRoot](aspdotnet_contentroot.md)
 - [Project Structure:](aspdotnet_Project.md)
-    - [Different Functionalities](Basic_Logic.md)
+    - [Different Functionalities](ProjectStructure-asp.netcore.md)
