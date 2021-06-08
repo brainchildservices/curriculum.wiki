@@ -11,11 +11,11 @@ WHAT IS THE DIFFERENCE BETWEEN GET AND POST; HOW TO CONTROL GET AND POST:
    - When you click on a submit button
    - When AUTOPOST back is set true and when a selection in the DropDownList is changed
 
-Http Handler Methods:
+- Http Handler Methods:
+     - Handler methods in Razor Pages are also based on naming conventions. 
+     - The basic methods work by matching HTTP verbs used for the request to the name of the method, and they are prefixed with "On": OnGet(), OnPost(), OnPut() etc. 
+     - They also have asynchronous equivalents: OnPostAsync(), OnGetAsync() etc.
 
-   - Handler methods in Razor Pages are also based on naming conventions. 
-   - The basic methods work by matching HTTP verbs used for the request to the name of the method, and they are prefixed with "On": OnGet(), OnPost(), OnPut() etc. 
-   - They also have asynchronous equivalents: OnPostAsync(), OnGetAsync() etc.
 
 - OnGet is called on a Razor Page to initialize the state for the page.
 
