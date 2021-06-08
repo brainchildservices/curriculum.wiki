@@ -33,5 +33,17 @@ Edited Details Reflected,
 
 
 
-   * Update Information.
-   * Delete Information.
+   * Details Information.
+   ## * Delete Information.
+
+   - Delete functionality in Razor page CRUD is used to remove already saved data from the List of data.
+   - A UI which accecpt  Get request to show the delete message , deleting data details and buttons is needed for delete page.
+
+example:
+![image](https://user-images.githubusercontent.com/29180114/121163940-d4f85600-c86c-11eb-8bb8-b2f7e1fa717a.png)
+
+   - clicking delete button should delete the Data details shown in delete page, and the respective Id details will be removed from the Data Table.
+   - Delete button will redirect to index page and give form action result for  OnPost.
+
+example: the above shown details got removed here.
+![image](https://user-images.githubusercontent.com/29180114/121166647-e3477180-c86e-11eb-8856-e0732ff65739.png)
