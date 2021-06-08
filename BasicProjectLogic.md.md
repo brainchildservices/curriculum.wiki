@@ -4,13 +4,9 @@
 
      ![image](https://user-images.githubusercontent.com/67912894/121162198-5949d980-c86b-11eb-9ffa-fc49a7df8ce4.png)
 
-     In the above example you can see a set of products, it contains the details about the products, such as Photo of the Product, Name of the Product, Price of the product, and a small list of the specifications also. it is showing as a list and its well arranged. Whenever a user enter to the above page There will be a `OnGet()` will get executed and and the page will get displayed. This page content can be anything like, An Application form, Booking forms, etc..
+     In the above example you can see a set of products, it contains the details about the products, such as Photo of the Product, Name of the Product, Price of the product, and a small list of the specifications also. it is showing as a list and its well arranged. Whenever a user enter to the above page There will be a `OnGet()` will get executed and and the page will get displayed. This page content can be anything like, An Application form, Article, etc..
 
-If you are Making a WebApp the First Part you should be thinking about how are you going to communicate with the user, because when a user come to visit your Webapp he must've understand how to use the Functionalities, So it will be better to keep a user friendly structure for the information's, Products, Etc.. 
-
-
-
-The Show Information About the Product, Article, etc.. is the a Major part for the User to communicate with you through your Website.
+If you are Making a WebApp the First Part you should be thinking about how are you going to communicate with the user through the webpage. when someone come to you and ask you to create a webapp for them their main agenda will be grow their business world wide. So it will be better to keep a user friendly structure for the information's, Products, Etc.. Because when a webapp become too complex the use of the Webapp will be less. 
 
 As we see in the Above Example Every product in that list can be Edited, Updated and Deleted.
 
