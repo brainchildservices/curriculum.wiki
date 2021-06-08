@@ -6,7 +6,7 @@
 
      in the above example you can see a set of products, so the user can see the interface and he can get whatever the product he/her is looking for if its available. mainly a webapp is a virtual space to showcase Products or information. we can say 'Show information' as UI (USER Interface)
 
-If you are Making a WebApp the First Part you should be thinking about how are you going to communicate with the user, because when a user come to visit your Webapp he must've understand how to use the webapp and the Functionalities, So it will be better to keep the interaction pages clean and Tidy. 
+If you are Making a WebApp the First Part you should be thinking about how are you going to communicate with the user, because when a user come to visit your Webapp he must've understand how to use the Functionalities, So it will be better to keep a user friendly structure for the information's, Products, Etc.. 
 
 The Show Information About the Product, Article, etc.. is the a Major part for the User to communicate with you through your Website.
 
