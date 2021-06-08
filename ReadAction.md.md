@@ -1,5 +1,9 @@
 ## Read
 
+The read function is similar to a search function, as it allows you to retrieve specific records and read their values. Read refers to SELECT
+
+This will not make any changes to the menu table but will simply display all the records in that table.
+
 In The Previous session we learned how to create a new data, What if we want to see The Details of the data which we added? That's where the Read Comes in Handy.
 
 ![image](https://user-images.githubusercontent.com/67912894/121182601-e4819a00-c880-11eb-90af-ec12a080942f.png)
