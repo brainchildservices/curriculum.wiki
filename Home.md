@@ -315,6 +315,12 @@ We have Following different streams
     - [Difference between Get & Post.](aspdotnet_get_post.md)
 - [Session Project:](aspdotnet_project.md)
     - Build a calculator app in asp.net core
+    - [how to start with a simple ASP.NET Core  Webapp](aspdotnet_webapp.md) 
+    - [How a request is processed - client and server,HTTP GET AND POST](aspdotnet_request.md)
+    - [what is razor page and how it works with get and post](aspdotnet_razor_page.md)
+    - [How to read values from input  html controls](aspdotnet_codebehind.md)
+    - [Two Model Binding Types](aspdotnet_model_binding.md)
+    - [How to display values (pass value from code behind to html view)](aspdotnet_show_result_in_html_view.md)
 - [Revising Session:](aspdotnet_fundamentals.md)
     - [The Startup class](StartUp.md)
     - [Multiple Startup](MultipleStartup.md)
