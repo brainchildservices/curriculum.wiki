@@ -11,7 +11,7 @@ If you are Making a WebApp the First Part you should be thinking about how are y
 As we see in the Above Example Every product in that list can be Edited, Updated and Deleted.
 
 
-   ## * Details Information.
+   ## * Update Information.
 
  
    Edit Information, this section is important if you want to make any changes in your products, information, etc.. Lets say you have a website for storing Teachers details of your institution, you have to change the any details of the teachers like, Mobile Number, Address, Qualification, etc.. you can simply done it by Using Edit information. 
