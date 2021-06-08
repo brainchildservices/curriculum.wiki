@@ -343,6 +343,7 @@ We have Following different streams
       - [Delete](DeleteAction.md)
     - [Form Action](FormAction.md)
     - [How To Control GET & POST](GetandPost.md)
+    - [What is Status Code 200 & 404](StatusCode.md)
     - [how to Find How many UI Required](UIRequired.md)
     - [How To Link UI](LinkingUI.md)
     - [Routing Basics](RoutingBascis.md)
