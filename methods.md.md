@@ -37,7 +37,7 @@ Exercise:
 
 Q1. Create a class Printer. Inside class Printer create a method Welcome that prints "Welcome to BrainChild". Create another Method GoodDay that prints "Have a nice day". Call both the methods in Main method. 
 
-Q2. Create a class Printer. Inside class Printer create a method that takes one string input name that prints "Welcome George" where George is name entered by user. Call both the methods in Main method. 
+Q2. Create a class Printer. Inside class Printer create a method that takes one string as a parameter and prints "Welcome George" where George is parameter value entered by user when it calls the method. Call both the methods in Main method. 
 
 Q3. Create a class calculator. Inside class calculator, create a method Sum. The Sum method takes two integer parameters and returns an integer. Call both the methods in Main method to print the result.
 
