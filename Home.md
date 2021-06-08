@@ -319,7 +319,7 @@ We have Following different streams
     - [How a request is processed - client and server,HTTP GET AND POST](aspdotnet_request.md)
     - [what is razor page and how it works with get and post](aspdotnet_razor_page.md)
     - [How to read values from input  html controls](aspdotnet_codebehind.md)
-    - [Two Model Binding Types](aspdotnet_model_binding.md)
+    - [Model Binding Types](aspdotnet_model_binding.md)
     - [How to display values (pass value from code behind to html view)](aspdotnet_show_result_in_html_view.md)
 - [Revising Session:](aspdotnet_fundamentals.md)
     - [The Startup class](StartUp.md)
