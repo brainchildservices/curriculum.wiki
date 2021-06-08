@@ -335,3 +335,5 @@ We have Following different streams
     - [Routing](aspdotnet_routing.md)
     - [WebRoot](aspdotnet_webroot.md)
     - [ContentRoot](aspdotnet_contentroot.md)
+- [Project Structure:](aspdotnet_Project.md)
+    - [Different Functionalities](Basic_Logic.md)
