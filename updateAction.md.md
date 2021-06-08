@@ -14,4 +14,4 @@ Once you made the Required changes, Press the save button to Update the informat
 
 ![image](https://user-images.githubusercontent.com/67912894/121186249-85be1f80-c884-11eb-8462-a2c5228f5e7c.png)
 
-I've Made changes in 3rd Row of the table As you can see the Different between both images
+I've Made changes in 3rd Row of the table, i've changes the Mobile Number from 9999999999 to 9191919191 and the Attendance from 95 to 95%
