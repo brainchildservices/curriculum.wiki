@@ -1,4 +1,4 @@
-- **Model Binding** 
+**Model Binding** 
    - Model Binding in Razor Pages is the process that takes values from HTTP requests and maps them to handler method parameters or PageModel properties. 
    - Model binding reduces the need for the developer to manually extract values from the request and then assign them, one by one, to variables or properties for later processing
 
@@ -39,7 +39,7 @@
                                 }
                             }
 
-- **Binding Complex Objects**
+**Binding Complex Objects**
 
 - Fortunately model binding also works with complex objects. So the properties to be bound can be wrapped in an object that can be exposed as a property of the PageModel or a parameter for the handler method. 
    - Here's a class named Login that represents the form fields 
