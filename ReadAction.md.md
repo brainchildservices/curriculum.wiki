@@ -1,6 +1,6 @@
 ## READ
 
-The read function is similar to a search function, as it allows you to retrieve specific records and read their values. Read refers to SELECT
+The read function is similar to a search function, as it allows you to retrieve specific records and read their values.
 
 This will not make any changes to the menu table but will simply display all the records in that table.
 
