@@ -50,6 +50,28 @@ In main method, declare an int array. Allow user to input the size of array, and
 Use the method PrimeChecker to check if the numbers stored in the array are prime or not and count the number of prime numbers and display the count.
 
 
+Viva 
+What is class? 
+What is an object?  
+What is a field?  
+
+How to create an object?  
+How to instantiate a class?  
+How to create instance of a class?  
+
+What is OOPS?  
+What is polymorphism?  
+What is encapsulation?  
+What is Abstraction?  
+What is Inheritance?--->Base class/Parent class & Derived class/Child Class  
+
+What is a method?  
+What is method return type?  
+What do you mean by defining a method?  
+What do you mean by calling a method?  
+What are parameters?  
+Does order of parameter matter?  
+
 
 
 
