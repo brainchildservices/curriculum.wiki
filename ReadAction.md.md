@@ -1,4 +1,4 @@
-## Read
+## READ
 
 The read function is similar to a search function, as it allows you to retrieve specific records and read their values. Read refers to SELECT
 
