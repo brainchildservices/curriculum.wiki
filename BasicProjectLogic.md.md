@@ -2,11 +2,13 @@
 
    ## * Show Information About the Product, Article. - Eg. Flipkart
 
-     ![image](https://user-images.githubusercontent.com/67912894/121139213-26e1b180-c856-11eb-9100-26da39f94659.png)
+     ![image](https://user-images.githubusercontent.com/67912894/121162198-5949d980-c86b-11eb-9ffa-fc49a7df8ce4.png)
 
-     in the above example you can see a set of products, so the user can see the interface and he can get whatever the product he/her is looking for if its available. mainly a webapp is a virtual space to showcase Products or information. we can say 'Show information' as UI (USER Interface)
+     In the above example you can see a set of products, it contains the details about the products, such as Photo of the Product, Name of the Product, Price of the product, and a small list of the specifications also. it is showing as a list and its well arranged. Whenever a user enter to the above page There will be a `OnGet()` will get executed and and the page will get displayed. This page content can be anything like, An Application form, Booking forms, etc..
 
 If you are Making a WebApp the First Part you should be thinking about how are you going to communicate with the user, because when a user come to visit your Webapp he must've understand how to use the Functionalities, So it will be better to keep a user friendly structure for the information's, Products, Etc.. 
+
+
 
 The Show Information About the Product, Article, etc.. is the a Major part for the User to communicate with you through your Website.
 
