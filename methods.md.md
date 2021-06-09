@@ -29,9 +29,37 @@ Method body − This contains the set of instructions needed to complete the req
 ![image](https://user-images.githubusercontent.com/46965212/119094671-f6fd7600-ba2e-11eb-95de-e65ef5629a9c.png)
 
 
+_Method Signature_  
+Method Signature --> Parameters  
+1. Number of parameters  
+2. Order of parameters  
+3. Type of parameters  
+
 _Calling Methods_  
 If the method is not static, we can call the method using the format.  
-`objectname.Methodname(arguments);`
+`objectname.Methodname(arguments);  `
+
+Writing a method to check if a number is prime or not:  
+https://dotnetfiddle.net/QFOsrJ  
+
+Some types of methods based on return type and parameters:   
+1. Returun type void:   
+2. Return type int:  
+3. Return trype string  
+4. Return type boolean  
+5. Return type double  
+6. 2 integer parameters  
+7. 2 string parameters  
+8. 1 string and 1 int parameter  
+9. 1 int and 1 string parameter  
+
+
+If the method has a return value:  
+While calling the method:  
+returntype variableName= object.MethodName(parameterValues);  
+
+If the method doesn't have any return values:  
+object.MethodName(parametervalues)  
 
 Exercise: 
 
@@ -71,6 +99,7 @@ What do you mean by defining a method?
 What do you mean by calling a method?  
 What are parameters?  
 Does order of parameter matter?  
+What is method signature?  
 
 
 
