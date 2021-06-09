@@ -349,7 +349,15 @@ We have Following different streams
     - [Routing Basics](RoutingBascis.md)
 
 -[Aspdotnet core application work]
-   - []()
-   - []()
-   - []()
-   - []()
+   - [what is a process](aspdotnet_process.md)
+   - [what is a server](aspdotnet_server.md)
+   - [console application](aspdotnet_console.md)
+   - [starting aspdotnet core hosting inside console](aspdotnet_core_hosting_inside_console.md)
+   - [what is middle ware](aspdotnet_middleware.md)
+   - [request flow in aspdotnet core](aspdotnet_request_flow.md)
+   - [demo 404, 200 for a request  - one liner explanation](aspdotnet_404_200_for_request.md)
+   - [static middleware - what is it doing](aspdotnet_static_middleware.md)
+   - [How URLs are matched](aspdotnet_how_URLs_matched.md)
+   - [Areas in aspdotnet core](aspdotnet_core_Areas.md)
+   - [Changing the default Razor Pages root folder](aspdotnet_change_default_razorpage_root.md)
+
