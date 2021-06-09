@@ -6,7 +6,7 @@ The HTTP error 404, or more commonly called "404 error", means that the page you
 
 Lets Say You have a Simple Asp.Net Core Webapp. When you Open it you can find a folder called Pages. In Pages Folder you can find files with `.cshtml` extensions. Most Commonly in a Simple Webapp you can find `Index.cshtml` and `Privacy.cshtml`. if you run the app and you navigate to the URL `https://localhost:5001/index1` you'll get an `ERROR 404`. this is Because in our Project there is no pages named Index1.cshtml.
 
-Example:- A man walks into a store looking for a particular model water gun. In each scenario, he is greeted by a different Sales Associate (our response codes).
+Example:- A man walks into a store looking for a particular model water gun. In this scenario, he is greeted by a Sales Associate called 200(our response codes).
 
 ### 404 Not Found
 
@@ -17,7 +17,7 @@ Example:- A man walks into a store looking for a particular model water gun. In 
 An HTTP status code 200 means success. The client has requested documents from the server. The server has replied to the client and given the client the documents. All is well.
 
 Example:-
-A man walks into a store looking for a particular model water gun. In this scenario, he is greeted by a different Sales Associate (our response codes).
+A man walks into a store looking for a particular model water gun. In this scenario, he is greeted by a Sales Associate called 404(our response codes).
 
 ## 200 OK
 ![image](https://user-images.githubusercontent.com/67912894/121350810-b9627d80-c948-11eb-8498-8ab18973032a.png)
