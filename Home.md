@@ -348,7 +348,7 @@ We have Following different streams
     - [How To Link UI](LinkingUI.md)
     - [Routing Basics](RoutingBascis.md)
 
--[Aspdotnet core application work](aspdotnetcore_application_works.md)
+- [Aspdotnet core application work](aspdotnetcore_application_works.md)
    - [what is a process](aspdotnet_process.md)
    - [what is a server](aspdotnet_server.md)
    - [console application](aspdotnet_console.md)
