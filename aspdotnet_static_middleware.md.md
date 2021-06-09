@@ -5,7 +5,7 @@ Static middleware
    - Process an incoming HTTP request, modify it, and pass it on to another piece of middleware.
    - Process an outgoing HTTP response, modify it, and pass it on to either another piece of middleware, or the ASP.NET Core web server.
 
-- **app.UseStaticFiles();** is the code accessing **UseStaticFiles** middleware
+- **app.UseStaticFiles();** is the inbuilt API to accessing StaticFiles as per requirements.
    - This middleware help to access all static files needed for an aspdotnet core application.
    - all middlewares are included in Configure function of Startup.cs in aspdotnet core application.
    - Below image show the site.css file in css(see the URL) for local aspdotnet core application.
