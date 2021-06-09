@@ -10,4 +10,4 @@
    - Below image show the site.css file in css(see the URL) for local aspdotnet core application.
 ![image](https://user-images.githubusercontent.com/29180114/121344573-8cf73300-c941-11eb-84ac-2cccb3fcd7d8.png)
 
-   - Without UseStaticFiles middleware , static files would not be accessible.
+- Without UseStaticFiles middleware , static files would not be accessible in aspdotnet core application.
