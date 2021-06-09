@@ -20,3 +20,8 @@ Request Flow in Aspdotnet core application.
 
    - Routing:
      - UseRouting is the middleware used here.
+     - Routing is the system that matches URLs to Razor pages.
+
+   - Endpoint
+     - UseEndpoints is the middleware used.
+     - Execute Endpoint, Adds endpoint execution to the middleware pipeline.
