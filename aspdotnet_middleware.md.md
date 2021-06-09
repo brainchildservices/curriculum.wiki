@@ -1,10 +1,74 @@
 ## Middleware
 
-Middleware is a (loosely defined) term for any software or service that enables the parts of a system to communicate and manage data. It is the software that handles communication between components and input/output, so developers can focus on the specific purpose of their application.
+ In ASP.NET Core, middleware are C# classes that can handle an HTTP request or response. Middleware can either: 
 
-In server-side web application frameworks, the term is often more specifically used to refer to pre-built software components that can be added to the framework's request/response processing pipeline, to handle tasks such as database access.
 
-![image](https://user-images.githubusercontent.com/67912894/121334431-469cd680-c937-11eb-9fb9-aee28d667ccf.png)
+
+* Handle an incoming HTTP request by generating an HTTP response.
+* Process an incoming HTTP request, modify it, and pass it on to another piece of middleware.
+* Process an outgoing HTTP response, modify it, and pass it on to either another piece of middleware, or the ASP.NET Core web server.
+
+In ASP.NET Core there are so many built-in Middleware components that are already made available that you can use directly. If you want then you can also create your own Middleware components in asp.net core applications.
+
+![image](https://user-images.githubusercontent.com/67912894/121341597-71d6f400-c93e-11eb-9dad-70fbcce27fd3.png)
+
+As you can see, Whenever a Request comes it will go through the given middleware and perform required actions and give a response as per the user requirements. 
+
+In the given code, we have used a few Middleware.
+
+    using System;
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Threading.Tasks;
+    using Microsoft.AspNetCore.Builder;
+    using Microsoft.AspNetCore.Hosting;
+    using Microsoft.AspNetCore.HttpsPolicy;
+    using Microsoft.Extensions.Configuration;
+    using Microsoft.Extensions.DependencyInjection;
+    using Microsoft.Extensions.Hosting;
+
+    namespace newWebapp
+    {
+        public class Startup
+        {
+            public Startup(IConfiguration configuration)
+            {
+                Configuration = configuration;
+            }
+
+            public IConfiguration Configuration { get; }
+
+            // This method gets called by the runtime. Use this method to add services to the container.
+            public void ConfigureServices(IServiceCollection services)
+            {
+                services.AddRazorPages();
+            }
+
+            // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
+            public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+            {
+                if (env.IsDevelopment())
+                {
+                    app.UseDeveloperExceptionPage();
+                }
+                else
+                {
+                    app.UseExceptionHandler("/Error");
+                    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+                }
+
+                app.UseHttpsRedirection();
+                app.UseStaticFiles();
+
+                app.UseRouting();
+
+                app.UseEndpoints(endpoints =>
+                {
+                    endpoints.MapRazorPages();
+                });
+            }
+        }
+    }
 
 In this example, there are several `Middleware` are used for different purposes.
 
@@ -14,6 +78,10 @@ In this example, there are several `Middleware` are used for different purposes.
 * UseRouting - Find Endpoint,  Adds route matching to the middleware pipeline. This middleware looks at the set of endpoints defined in the app, and selects the best match based on the request. Will discuss about this more in future sessions.
 * UseEndpoints - Execute Endpoint, Adds endpoint execution to the middleware pipeline. It runs the delegate associated with the selected endpoint.
 
+in the above example if we add the `app.UseEndpoints` before `app.UseRouting();` it won't work properly.
+
+`Note:- The Middleware are should be in an order to Work, other wise you won't be able to get the Required response.`
+
+Real Life Example:- Consider a Middleware as a water supply, when the water comes through the given pipe connection and reaches to a filter, in this case, we can consider the filter as the Middleware. Then the Filter will Clean the water and send/store it as per the Requirement. in this case we can consider `Filter` as our Middleware
+
 There are many more Middleware are available. Refer :- [MiddleWare](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0#built-in-middleware)
-
-
