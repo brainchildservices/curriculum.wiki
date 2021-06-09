@@ -8,5 +8,12 @@ Request Flow in Aspdotnet core application.
    - ExceptionHandler:
      - UseDeveloperExceptionPage is the middleware used here  for Exceptions in Developer Mode. This middleware help a developer to find where the error with ease.
      - UseExceptionHandler is another middleware here, that will help us to prevent the users to see the Actual Reason for the Error in hosted Web app.
-   - HSTS:
+
+   - HSTS :
      - 
+
+   - HttpsRedirection:
+     - UseHttpsRedirection is the middleware used. Will Middleware help us Redirect all HTTP requests to HTTPS.
+
+   - Static Files:
+     - UseStaticFiles is the middleware used. Will help to access all static files needed for an aspdotnet core application.
