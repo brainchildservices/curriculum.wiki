@@ -4,3 +4,9 @@ Request Flow in Aspdotnet core application.
 - You have full control over how to reorder existing middlewares or inject new custom middlewares as necessary for your scenarios.
 
 ![image](https://user-images.githubusercontent.com/29180114/121348900-8a4b0c80-c946-11eb-8c93-5e5399fb3348.png)
+
+   - ExceptionHandler:
+     - UseDeveloperExceptionPage is the middleware used here  for Exceptions in Developer Mode. This middleware help a developer to find where the error with ease.
+     - UseExceptionHandler is another middleware here, that will help us to prevent the users to see the Actual Reason for the Error in hosted Web app.
+   - HSTS:
+     - 
