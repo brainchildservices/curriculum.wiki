@@ -361,4 +361,5 @@ We have Following different streams
    - [How URLs are matched](aspdotnet_how_URLs_matched.md)
    - [Areas in aspdotnet core](aspdotnet_core_Areas.md)
    - [Changing the default Razor Pages root folder](aspdotnet_change_default_razorpage_root.md)
+   - [Task](ASP.NetTask.md)
 
