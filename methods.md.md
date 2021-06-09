@@ -77,6 +77,21 @@ Q6. Write a Class Calculator. Inside class calculator create a method PrimeCheck
 In main method, declare an int array. Allow user to input the size of array, and the numbers into the array.
 Use the method PrimeChecker to check if the numbers stored in the array are prime or not and count the number of prime numbers and display the count.
 
+Q7. Write a class ArrayManipulator. Inside class ArrayManipulator declare a method Printer that returns void, has three parameters, an integer array, starting index and ending index. The function of Printer method is to print the elements of integer array from starting index to the  ending index.
+In Main method, declare an integer array, array1 and enter elements to it. Call the Printer method from class ArrayManipulator and pass array1 and two indexes to the method.
+
+Q8. Write a class ArrayManipulator.
+Inside class ArrayManipulator declare method Printer that returns void, has three parameters, an integer array, starting index and ending index. The function of Printer method is to print the elements of integer array from starting index to the  ending index.
+Inside class ArrayManipulator declare another method Reverse that returns an int[], has three parameters, an integer array, starting index and ending index. The function of Reverse Method is to reverse the elements of array received from starting index to the ending index store to another array and return the reversed array.
+In Main method, declare an integer array, array1 and enter elements to it. Call the Reverse method from class ArrayManipulator and pass array1 and two indexes to the method. Save the value returned to array2
+Call the Printer method from class ArrayManipulator and pass array2 and two indexes to the method to print the reversed array
+
+Q9. Write a class ArrayManipulator.
+Inside class ArrayManipulator declare method Printer that returns void, has three parameters, an integer array, starting index and ending index. The function of Printer method is to print the elements of integer array from starting index to the ending index.
+Inside class ArrayManipulator declare another method Scanner that returns void, has 2 parameters, an integer array, an integer to store how many elements to be saved into the array. The function of Scanner method is to enter elements into the array.
+In Main method, declare an integer array, array1. Call Scanner method from class ArrayManipulator and pass array1 and a number(the number of elements to be stored).
+Call the Printer method from class ArrayManipulator and pass array2 and two indexes to the method to print the array
+
 
 Viva 
 What is class? 
