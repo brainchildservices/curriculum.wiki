@@ -1,8 +1,8 @@
 ## Middleware
 
+Lets Start with Real Life Example:- Consider a Middleware as a water supply, when the water comes through the given pipe connection and reaches to a filter, in this case, we can consider the filter as the Middleware. Then the Filter will Clean the water and send/store it as per the Requirement. in this case we can consider `Filter` as our Middleware
+
  In ASP.NET Core, middleware are C# classes that can handle an HTTP request or response. Middleware can either: 
-
-
 
 * Handle an incoming HTTP request by generating an HTTP response.
 * Process an incoming HTTP request, modify it, and pass it on to another piece of middleware.
@@ -81,7 +81,5 @@ In this example, there are several `Middleware` are used for different purposes.
 in the above example if we add the `app.UseEndpoints` before `app.UseRouting();` it won't work properly.
 
 `Note:- The Middleware are should be in an order to Work, other wise you won't be able to get the Required response.`
-
-Real Life Example:- Consider a Middleware as a water supply, when the water comes through the given pipe connection and reaches to a filter, in this case, we can consider the filter as the Middleware. Then the Filter will Clean the water and send/store it as per the Requirement. in this case we can consider `Filter` as our Middleware
 
 There are many more Middleware are available. Refer :- [MiddleWare](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0#built-in-middleware)
