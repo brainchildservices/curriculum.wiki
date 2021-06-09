@@ -1,22 +1,17 @@
 ## What is a Server?
 
-A server is a computer or system that provides resources, data, services, or programs to other computers, known as clients, over a network. In theory, whenever computers share resources with client machines they are considered servers. There are many types of servers, including web servers, mail servers, and virtual servers.
+A web server is a computer that stores web server software and a website's component files. (for example, HTML documents, images, CSS stylesheets, and JavaScript files) A web server connects to the Internet and supports physical data interchange with other devices connected to the web.
 
-An individual system can provide resources and use them from another system at the same time. This means that a device could be both a server and a client at the same time.
+a web server includes several parts that control how web users access hosted files. At a minimum, this is an HTTP server. An HTTP server is software that understands URLs (web addresses) and HTTP (the protocol your browser uses to view webpages). An HTTP server can be accessed through the domain names of the websites it stores, and it delivers the content of these hosted websites to the end user's device.
 
 ### How a server works?
 
-To function as a server, a device must be configured to listen to requests from clients on a network connection. This functionality can exist as part of the operating system as an installed application, role, or a combination of the two.
+whenever a browser needs a file that is hosted on a web server, the browser requests the file via HTTP. When the request reaches the correct (hardware) web server, the (software) HTTP server accepts the request, finds the requested document, and sends it back to the browser, also through HTTP. (If the server doesn't find the requested document, it returns a 404 response instead.)
 
-### Types of servers
+![image](https://user-images.githubusercontent.com/67912894/121317049-8b207600-c927-11eb-816e-b6d3be353281.png)
 
-   * File servers
-   * Print servers
-   * Application servers
-   * DNS servers
-   * Mail servers
-   * Web servers
-   * Database servers
-   * Virtual servers
-   * Proxy servers
-   * Monitoring and management servers
+To publish a website, you need either a static or a dynamic web server.
+
+A **static web server**, or stack, consists of a computer (hardware) with an HTTP server (software). We call it "static" because the server sends its hosted files as-is to your browser.
+
+A **dynamic web server** consists of a static web server plus extra software, most commonly an application server and a database. We call it "dynamic" because the application server updates the hosted files before sending content to your browser via the HTTP server.
