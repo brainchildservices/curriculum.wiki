@@ -6,7 +6,7 @@
 
 - **app.UseStaticFiles();** is the code accessing **UseStaticFiles** middleware
    - This middleware help to access all static files needed for an aspdotnet core application.
-   - 
+   - all middlewares are included in Configure function of Startup.cs in aspdotnet core application.
    - Below image show the site.css file in css(see the URL) for local aspdotnet core application.
 ![image](https://user-images.githubusercontent.com/29180114/121344573-8cf73300-c941-11eb-84ac-2cccb3fcd7d8.png)
 
