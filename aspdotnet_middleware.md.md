@@ -10,9 +10,10 @@ In this example, there are several `Middleware` are used for different purposes.
 
 * UseDeveloperExceptionPage - Using for Exceptions in Developer Mode. This middleware help a developer to find where the error with ease.
 * UseExceptionHandler - This will help us to prevent the users to see the Actual Reason for the Error in hosted Web app.
-* UseHttpsRedirection - This Middleware help us to Redirect to a different page.
+* UseHttpsRedirection - This Middleware help us Redirect all HTTP requests to HTTPS.
 * UseRouting - Find Endpoint,  Adds route matching to the middleware pipeline. This middleware looks at the set of endpoints defined in the app, and selects the best match based on the request. Will discuss about this more in future sessions.
 * UseEndpoints - Execute Endpoint, Adds endpoint execution to the middleware pipeline. It runs the delegate associated with the selected endpoint.
 
+There are many more Middleware are available. Refer :- https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0#built-in-middleware
 
 
