@@ -1,3 +1,4 @@
+Static middleware
 - In ASP.NET Core, middleware are C# classes that can handle an HTTP request or response. Middleware can either:
 
    - Handle an incoming HTTP request by generating an HTTP response.
