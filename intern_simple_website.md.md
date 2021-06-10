@@ -9,3 +9,7 @@ WHAT IS WEBPAGE - A web page is a simple document displayable by a browser. Such
                              * style information — controlling a page's look-and-feel
                              * scripts — which add interactivity to the page
                              * media — images, sounds, and videos.
+
+
+- Your website after the session of HTML basics should look like this
+![afterbasichtml](https://user-images.githubusercontent.com/29180114/121497628-436a1f00-c9f9-11eb-9163-daa8e926e644.png)
