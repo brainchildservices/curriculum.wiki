@@ -12,4 +12,8 @@ WHAT IS WEBPAGE - A web page is a simple document displayable by a browser. Such
 
 
 - **Your website after the session of HTML basics should look like this**
+   - Heading should be included your name
+   - image should follow the instruction added in HTML basic task
+   - Your self introduction have to shown as a paragraph
+   - portfolio section should be included as ordered or unordered list.
 ![afterbasichtml](https://user-images.githubusercontent.com/29180114/121497628-436a1f00-c9f9-11eb-9163-daa8e926e644.png)
