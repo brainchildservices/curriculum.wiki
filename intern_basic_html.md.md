@@ -12,6 +12,7 @@
    - HTML is a markup language that defines the structure of your content. 
    - HTML consists of a series of elements, which you use to enclose, or wrap, different parts of the content to make it appear a certain way, or act a certain way. 
    - The enclosing tags can make a word or image hyperlink to somewhere else, can italicize words, can make the font bigger or smaller, and so on.
+
 - USING CODEPEN OR JSFIDDLE TRY TO DO BELOW TASKS.  
    - INTRODUCTION TO HTML ELEMENTS
      - An HTML element is defined by a start tag, some content, and an end tag.
@@ -32,6 +33,9 @@
                             The class attribute allows you to give the element a non-unique identifier that can be used to target it (and any other elements with the same class value) with style information and other things.
 
      - TASK TO DO:
+
+                            - "Name is cool": add this content to a 'h1 tag' (replace Name with your name) 
+                            - Add a simple self introduction of yours to a 'p tag' .
 
    - ADD IMAGE TO YOUR WEBSITE
    - MAKE DIFFERENT LINKS USING ANCHOR ELEMENT
