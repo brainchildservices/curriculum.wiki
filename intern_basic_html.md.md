@@ -34,8 +34,8 @@
 
      - TASK TO DO:
 
-                            - "Name is cool": add this content to a 'h1 tag' (replace Name with your name) 
-                            - Add a simple self introduction of yours to a 'p tag' .
+                            1. "Name is cool": add this content to a 'h1 tag' (replace Name with your name) 
+                            2. Add a simple self introduction of yours to a 'p tag' .
 
    - ADD IMAGE TO YOUR WEBSITE
    - MAKE DIFFERENT LINKS USING ANCHOR ELEMENT
