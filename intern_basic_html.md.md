@@ -40,5 +40,6 @@
 - ALMOST ALL CONTENT TO TEACH HTML INCLUDED IN THIS(CREATED BY ANEESH)
    - https://docs.google.com/document/d/1l-JDUT7OhgnSfZkkyz-o66oYReayBC_B2oxfjmy3SJI/edit 
 
+MAJOR TASKS:
 - [Design a simple HTML page with your image and description](inern_HTMLpage_image_description.md) 
 - [Design HTML page with portfolio contents](intern_HTMLpage_portfolio.md)
