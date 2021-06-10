@@ -11,7 +11,7 @@ WHAT IS WEBPAGE - A web page is a simple document displayable by a browser. Such
                              * media — images, sounds, and videos.
 
 
-- **Your website after the session of HTML basics should look like this**
+- **YOUR WEBSITE AFTER THE SESSION OF HTML BASICS SHOULD LOOK LIKE THIS**
    - Heading should be included your name("Yourname" is cool)
    - image should follow the instruction added in HTML basic task(https://github.com/brainchildservices/curriculum/wiki/HTMLpage_image_description.md)
    - Your self introduction have to shown as a paragraph
