@@ -1,4 +1,4 @@
-Online Code Editors to Kickstart your website development
+**Online Code Editors to Kickstart your website development**
 
 - LOGIN TO JS FIDDLE.
 https://jsfiddle.net/
@@ -6,7 +6,9 @@ https://jsfiddle.net/
 - LOGIN TO CODEPEN.
 https://codepen.io/BrainchildSchool/pens/
 
-INSTALLING BASIC SOFTWARE
+
+
+**INSTALLING BASIC SOFTWARE**
 
 - INSTALL VS CODE IN YOUR SYSTEM.
 
