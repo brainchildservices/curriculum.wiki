@@ -41,6 +41,15 @@ https://dotnetfiddle.net/7op0hx
 To fix the issue, we would need to create an explicit default constructor  
 https://dotnetfiddle.net/kryRnS  
 
+**Constructor Overloading in C#**  
+It is the ability to redefine a Constructor in more than one form.  
+We can overload constructors in different ways as follows:  
+1. By using different type of arguments  
+2. By using different number of arguments  
+3. By using different order of arguments 
+
+https://dotnetfiddle.net/CHREsq 
+
 *  Q1 When a class constructor gets called?  
 When we create an object of the class.  
 
