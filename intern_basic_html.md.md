@@ -1,10 +1,5 @@
-[What are websites](intern_HTML_Introduction.md) 
-[Jump Into HTML Straight Away](intern_HTML_freecodecamp.md#html)  
-[Design a simple HTML page with your image and description](inern_HTMLpage_image_description.md) 
-[Design HTML page with portfolio contents](intern_HTMLpage_portfolio.md)
 
 
-[Jump Into HTML Straight Away](intern_HTML_freecodecamp.md#html)
 
 - INTRODUCTION
    - HTML (Hypertext Markup Language) is the code that is used to structure a web page and its content. 
@@ -44,3 +39,6 @@
 
 - ALMOST ALL CONTENT TO TEACH HTML INCLUDED IN THIS(CREATED BY ANEESH)
    - https://docs.google.com/document/d/1l-JDUT7OhgnSfZkkyz-o66oYReayBC_B2oxfjmy3SJI/edit 
+
+- [Design a simple HTML page with your image and description](inern_HTMLpage_image_description.md) 
+- [Design HTML page with portfolio contents](intern_HTMLpage_portfolio.md)
