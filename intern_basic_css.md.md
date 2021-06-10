@@ -14,6 +14,14 @@ CSS BASICS:
      - Property value : To the right of the property—after the colon—there is the property value. This chooses one out of many possible appearances for a given property. (For example, there are many color values in addition to red.)
      - Note the other important parts of the syntax:
 
-                                       1. Apart from the selector, each ruleset must be wrapped in curly braces. ({})
-                                       2. Within each declaration, you must use a colon (:) to separate the property from its value or values.
-                                       3. Within each ruleset, you must use a semicolon (;) to separate each declaration from the next one.
+                                1. Apart from the selector, each ruleset must be wrapped in curly braces. ({})
+                                2. Within each declaration, you must use a colon (:) to separate the property from its value or values.
+                                3. Within each ruleset, you must use a semicolon (;) to separate each declaration from the next one.
+
+     - To modify multiple property values in one ruleset, write them separated by semicolons, like this:
+
+                              p {
+                                color: red;
+                                width: 500px;
+                                border: 1px solid black;
+                                }
