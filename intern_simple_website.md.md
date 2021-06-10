@@ -6,6 +6,6 @@ WHAT IS WEBSITE - A website is a collection of linked web pages (plus their asso
 
 WHAT IS WEBPAGE - A web page is a simple document displayable by a browser. Such documents are written in the HTML language (which we look into in more detail in other articles). A web page can embed a variety of different types of resources such as:
 
-                            - style information — controlling a page's look-and-feel
-                            - scripts — which add interactivity to the page
-                            - media — images, sounds, and videos.
+                             * style information — controlling a page's look-and-feel
+                             * scripts — which add interactivity to the page
+                             * media — images, sounds, and videos.
