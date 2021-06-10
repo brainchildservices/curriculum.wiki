@@ -26,3 +26,15 @@ CSS BASICS:
                                 width: 500px;
                                 border: 1px solid black;
                                 }
+
+- SELECTING MULTIPLE ELEMENTS
+   - You can also select multiple elements and apply a single ruleset to all of them. 
+   - Separate multiple selectors by commas.
+
+                                p, li, h1 {
+                                         color: red;
+                                       }
+
+- DIFFERENT TYPE OF SELECTORS
+
+![image](https://user-images.githubusercontent.com/29180114/121520981-2c372b80-ca11-11eb-8c59-c9c8de20d2de.png)
