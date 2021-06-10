@@ -15,9 +15,14 @@ We can use the this. keyword before a method when it is being called inside the 
 https://dotnetfiddle.net/iWPAN3  
 https://dotnetfiddle.net/5xt9m2  
 
-3. **Use ‘this’ keyword to call a constructor in the same class.** 
+3. **Use ‘this’ keyword to call a constructor in the same class.** : Constructor chaining  
+We have two constructors for class Add: One with two parameter and the other with three parameter.  
+We call the second constructor and pass the values.  
+https://dotnetfiddle.net/8OjwXC  
+We also have an option to call the first constructor inside the second constructor and do the same operation. This is achieved using this keyword
+https://dotnetfiddle.net/K4do76   
 
-
+4. **Use of ‘this’ keyword is that we can use it to declare indexers.* : Learn later
 
 References:  
 https://www.educba.com/this-keyword-in-c-sharp/   
@@ -25,6 +30,7 @@ https://www.geeksforgeeks.org/c-sharp-this-keyword/
 https://www.c-sharpcorner.com/UploadFile/puranindia/this-keyword-in-C-Sharp/  
 https://www.tutorialspoint.com/this-keyword-in-Chash  
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/this  
+https://www.geeksforgeeks.org/constructor-chaining-java-examples/  
 
 
 
