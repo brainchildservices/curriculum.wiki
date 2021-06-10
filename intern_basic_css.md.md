@@ -7,6 +7,7 @@ CSS BASICS:
 - A CSS Ruleset:
 
 ![css-declaration-small](https://user-images.githubusercontent.com/29180114/121518474-255ae980-ca0e-11eb-93c6-ce7235084caf.png)
+   
    - The whole structure is called a ruleset. (The term ruleset is often referred to as just rule.)
      - Selector : This is the HTML element name at the start of the ruleset. It defines the element(s) to be styled (in this example, <p> elements). To style a different element, change the selector. 
      - Declaration : This is a single rule like color: red;. It specifies which of the element's properties you want to style.
