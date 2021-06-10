@@ -248,7 +248,7 @@ We have Following different streams
     * [Interfaces](interfaces.md)
     * [Using Objects as Parameters & Return type in C#](ObjectsAsParameters.md)
     * [this keyword](thisKeyword.md)
-    * [Indexers](classes.md#indexers)
+    * [Indexers](Indexers.md)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
     * [Events](classes.md#events)
