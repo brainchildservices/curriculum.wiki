@@ -10,11 +10,11 @@ https://codepen.io/BrainchildSchool/pens/
 
 **INSTALLING BASIC SOFTWARE**
 
-- INSTALL VS CODE IN YOUR SYSTEM.
+- INSTALL VS CODE IN YOUR SYSTEM.(https://github.com/brainchildservices/curriculum/wiki/vscodeintroduction.md)
 
 https://code.visualstudio.com/download
 
-- INSTALL GIT GUI IN YOUR SYSTEM.
+- INSTALL GIT GUI IN YOUR SYSTEM.(https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md)
 
    - Get 'git' installed using -> (https://git-scm.com/)
 
