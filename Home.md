@@ -363,3 +363,11 @@ We have Following different streams
    - [Changing the default Razor Pages root folder](aspdotnet_change_default_razorpage_root.md)
    - [Task](ASP.NetTask.md)
 
+- [INTERNSHIP](internship_frontend.md)
+   - [online code editors and basic software installation](intern_code_editors_basic_softwares.md)
+   - [what will your website look like](intern_simple_website.md)
+   - [deal with your website files](intern_order_website_files.md)
+   - [HTML Basics](intern_basic_html.md)
+   - [CSS Basics](intern_basic_css.md)
+   - [Bootstrap Basics](intern_basic_bootstrap.md)
+
