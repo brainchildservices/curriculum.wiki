@@ -112,3 +112,5 @@ CSS BASICS:
                                 
                                 </style>
                                 <h1 class="pink-text blue-text">Hello World!</h1>
+
+   -  **id declarations override class declarations**, regardless of where they are declared in your style element CSS.
