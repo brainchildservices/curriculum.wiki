@@ -75,3 +75,19 @@ CSS BASICS:
    - Example: for Lobster font copy following code-snippet and paste it into the head block of your html code
  
                                         <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
+
+   - Now you can use the Lobster font in your CSS by using Lobster as the FAMILY_NAME as in the following example:
+
+                                        font-family: FAMILY_NAME, GENERIC_NAME;
+
+   - The GENERIC_NAME is optional, and is a fallback font in case the other specified font is not available.
+   - There are several default fonts that are available in all browsers. These generic font families include monospace, serif and sans-serif.
+   - When one font isn't available, you can tell the browser to "degrade" to another font.
+   - For example, if you wanted an element to use the Helvetica font, but degrade to the sans-serif font when Helvetica isn't available, you will specify it as follows:
+                                        
+                                        p {
+                                       font-family: Helvetica, sans-serif;
+                                             }
+
+   - Family names are case-sensitive and need to be wrapped in quotes if there is a space in the name. For example, you need quotes to use the "Open Sans" font, but not to use the Lobster font.
+   - Generic font family names are not case-sensitive. Also, they do not need quotes because they are CSS keywords.
