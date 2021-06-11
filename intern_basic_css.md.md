@@ -47,3 +47,7 @@ CSS BASICS:
    - border-width:
      - The border-width property specifies the width of the four borders.
      - The width can be set as a specific size (in px, pt, cm, em, etc) or by using one of the three pre-defined values: thin, medium, or thick:
+   - border-radius:
+     - The border-radius property is used to add rounded borders to an element:
+   - All CSS border property:
+![image](https://user-images.githubusercontent.com/29180114/121670907-91e7ee00-cacb-11eb-89a3-06f8678e8862.png)
