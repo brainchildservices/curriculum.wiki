@@ -5,7 +5,7 @@ Bootstrap is a free and open-source CSS framework directed at responsive, mobile
 
 There are multiple ways to customize Bootstrap. Your best path can depend on your project, the complexity of your build tools, the version of Bootstrap you’re using, browser support, and more.
 
-### Precompiled Bootstrap
+## Precompiled Bootstrap
 
 Once downloaded, unzip the compressed folder and you’ll see something like this:
 
@@ -57,15 +57,15 @@ Once downloaded, unzip the compressed folder and you’ll see something like thi
 	    ├── bootstrap.min.js
 	    └── bootstrap.min.js.map
 
-## Colors
+# Colors
 Bootstrap is supported by an extensive color system that themes our styles and components. This enables more comprehensive customization and extension for any project.
 
 Form More Check [Check Bootstrap Colors](https://getbootstrap.com/docs/5.0/customize/color/)
 
-## Breakpoints
+# Breakpoints
 Breakpoints are customizable widths that determine how your responsive layout behaves across device or viewport sizes in Bootstrap
 
-### Core concepts
+## Core concepts
 
 * **Breakpoints are the building blocks of responsive design.** Use them to control when your layout can be adapted at a particular viewport or device size.
 * **Use media queries to architect your CSS by breakpoint.** Media queries are a feature of CSS that allow you to conditionally apply styles based on a set of browser and operating system parameters. We most commonly use `min-width` in our media queries.
@@ -93,7 +93,7 @@ See them in action and compare them in our [Grid Example](https://getbootstrap.c
 
 To know more about `.Container` Visit:- [Bootstrap Container](https://getbootstrap.com/docs/5.0/layout/containers/)
 
-## Grid system
+# Grid system
 
 Bootstrap’s grid system uses a series of containers, rows, and columns to layout and align content. It’s built with flexbox and is fully responsive. Below is an example and an in-depth explanation for how the grid system comes together.
 
@@ -140,3 +140,103 @@ As noted above, each of these breakpoints have their own container, unique class
 ![image](https://user-images.githubusercontent.com/67912894/121674211-61a24e80-cacf-11eb-86e9-6a2a04bbac65.png)
 
 For More Visit:- [Bootstrap Grid System](https://getbootstrap.com/docs/5.0/layout/grid/#auto-layout-columns)
+
+# Responsive images
+
+Images in Bootstrap are made responsive with `.img-fluid`. This applies `max-width: 100%;` and `height: auto;` to the image so that it scales with the parent element.
+
+![image](https://user-images.githubusercontent.com/67912894/121677252-420d2500-cad3-11eb-80ba-dff4fe0fd2b0.png)
+
+## Image thumbnails
+
+In addition to our border-radius utilities, you can use `.img-thumbnail` to give an image a rounded 1px border appearance.
+
+![image](https://user-images.githubusercontent.com/67912894/121677323-581ae580-cad3-11eb-9815-85cceb3cfb34.png)
+
+For More Visit [Responsive images](https://getbootstrap.com/docs/5.0/content/images/#aligning-images)
+
+# Navbar
+
+Here’s what you need to know before getting started with the navbar:
+
+* Navbars require a wrapping `.navbar` with `.navbar-expand{-sm|-md|-lg|-xl|-xxl}` for responsive collapsing and color scheme classes.
+* Navbars and their contents are fluid by default. Change the container to limit their horizontal width in different ways.
+* Use our spacing and flex utility classes for controlling spacing and alignment within navbars.
+* Navbars are responsive by default, but you can easily modify them to change that. Responsive behavior depends on our Collapse JavaScript plugin.
+* Ensure accessibility by using a `<nav>` element or, if using a more generic element such as a `<div>`, add a `role="navigation"` to every navbar to explicitly identify it as a landmark region for users of assistive technologies.
+* Indicate the current item by using `aria-current="page"` for the current page or `aria-current="true"` for the current item in a set.
+
+## Supported content
+
+Navbars come with built-in support for a handful of sub-components. Choose from the following as needed:
+
+* `.navbar-brand` for your company, product, or project name.
+* `.navbar-nav` for a full-height and lightweight navigation (including support for dropdowns).
+* `.navbar-toggler` for use with our collapse plugin and other navigation toggling behaviors.
+* Flex and spacing utilities for any form controls and actions.
+* `.navbar-text` for adding vertically centered strings of text.
+* `.collapse.navbar-collapse` for grouping and hiding navbar contents by a parent breakpoint.
+* Add an optional `.navbar-scroll` to set a `max-height` and scroll expanded navbar content.
+
+Here’s an example of all the sub-components included in a responsive light-themed navbar that automatically collapses at the lg (large) breakpoint.
+
+![image](https://user-images.githubusercontent.com/67912894/121681683-bd250a00-cad8-11eb-9615-1906758f861c.png)
+
+For More About [Navbar](https://getbootstrap.com/docs/5.0/components/navbar/#supported-content)
+
+# Dropdowns
+
+Dropdowns are toggleable, contextual overlays for displaying lists of links and more. They’re made interactive with the included Bootstrap dropdown JavaScript plugin. They’re toggled by clicking, not by hovering.
+
+Dropdowns are built on a third party library, Popper, which provides dynamic positioning and viewport detection. Be sure to include popper.min.js before Bootstrap’s JavaScript or use bootstrap.bundle.min.js / bootstrap.bundle.js which contains Popper. Popper isn’t used to position dropdowns in navbars though as dynamic positioning isn’t required.
+
+Single button
+
+Any single `.btn` can be turned into a dropdown toggle with some markup changes. Here’s how you can put them to work with either `<button>` elements:
+
+![image](https://user-images.githubusercontent.com/67912894/121682122-50f6d600-cad9-11eb-929d-3300b32d5303.png)
+
+For More About Visit: [DropDown](https://getbootstrap.com/docs/5.0/components/dropdowns/#single-button)
+
+# Navs and tabs
+
+Navigation available in Bootstrap share general markup and styles, from the base .nav class to the active and disabled states. Swap modifier classes to switch between each style.
+
+## Base nav
+
+The base `.nav` component is built with flexbox and provide a strong foundation for building all types of navigation components. It includes some style overrides (for working with lists), some link padding for larger hit areas, and basic disabled styling.
+
+      Note:- The base .nav component does not include any .active state. The following examples include the class, mainly to demonstrate that this particular class does not trigger any special styling.
+
+      To convey the active state to assistive technologies, use the aria-current attribute — using the page value for current page, or true for the current item in a set.
+
+![image](https://user-images.githubusercontent.com/67912894/121682685-03c73400-cada-11eb-83ff-0768616cc1e8.png)
+
+      <ul class="nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Active</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+
+
+Classes are used throughout, so your markup can be super flexible. Use `<ul>`s like above, `<ol>` if the order of your items is important, or roll your own with a `<nav>` element. Because the `.nav` uses `display: flex`, the nav links behave the same as nav items would, but without the extra markup.
+
+![image](https://user-images.githubusercontent.com/67912894/121682904-4a1c9300-cada-11eb-93e3-b01587309dcc.png)
+
+      <nav class="nav">
+        <a class="nav-link active" aria-current="page" href="#">Active</a>
+        <a class="nav-link" href="#">Link</a>
+        <a class="nav-link" href="#">Link</a>
+        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+      </nav>
+
+To Learn More About Visit:- [Navs and tabs](https://getbootstrap.com/docs/5.0/components/navs-tabs/#available-styles)
