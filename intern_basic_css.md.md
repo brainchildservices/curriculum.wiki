@@ -96,7 +96,7 @@ CSS BASICS:
 
    - well explained here --> https://github.com/brainchildservices/curriculum/wiki/CSS_boxmodel.md.
 
-- INHERIT OR OVERRIDE STYLES IN CSS.
+- **INHERIT OR OVERRIDE STYLES IN CSS**.
    - Sometimes your HTML elements will receive multiple styles that conflict with one another. For example, your h1 element can't be both green and pink at the same time.
    - **An extra color class applied to a text tag element can override the body elements color CSS property.**
 
