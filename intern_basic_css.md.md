@@ -67,3 +67,11 @@ CSS BASICS:
                                             background-color: green;
                                              }
    - Note that inside your style element, you always reference classes by putting a '.' in front of their names. You always reference ids by putting a '#' in front of their names.
+
+- IMPORT A GOOGLE FONT OR USE BUILT IN FONT. SPECIFY HOW FONT DEGRADE.
+   - In addition to specifying common fonts that are found on most operating systems, we can also specify non-standard, custom web fonts for use on our website. There are many sources for web fonts on the Internet. For this example we will focus on the Google Fonts library.
+   - https://fonts.google.com/: is a free library of web fonts that you can use in your CSS by referencing the font's URL.
+   - To import a Google Font, you can copy the font's URL from the Google Fonts library and then paste it in your HTML.
+   - Example: for Lobster font copy following code-snippet and paste it into the head block of your html code
+ 
+                                        <link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
