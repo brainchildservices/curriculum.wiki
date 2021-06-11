@@ -38,3 +38,12 @@ CSS BASICS:
 - DIFFERENT TYPE OF SELECTORS
 
 ![image](https://user-images.githubusercontent.com/29180114/121520981-2c372b80-ca11-11eb-8c59-c9c8de20d2de.png)
+
+- CSS BORDERS
+   - The CSS border properties allow you to specify the style, width, and color of an element's border.
+   - border-style:
+     - The border-style property specifies what kind of border to display.
+     - The border-style property can have from one to four values (for the top border, right border, bottom border, and the left border).
+   - border-width:
+     - The border-width property specifies the width of the four borders.
+     - The width can be set as a specific size (in px, pt, cm, em, etc) or by using one of the three pre-defined values: thin, medium, or thick:
