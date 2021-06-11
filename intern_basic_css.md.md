@@ -91,3 +91,8 @@ CSS BASICS:
 
    - Family names are case-sensitive and need to be wrapped in quotes if there is a space in the name. For example, you need quotes to use the "Open Sans" font, but not to use the Lobster font.
    - Generic font family names are not case-sensitive. Also, they do not need quotes because they are CSS keywords.
+
+- ADJUST PADDING AND MARGIN OF AN ELEMENT.
+
+
+- INHERIT OR OVERRIDE STYLES IN CSS.
