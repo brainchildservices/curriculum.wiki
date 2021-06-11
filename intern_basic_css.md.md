@@ -101,7 +101,7 @@ CSS BASICS:
    - **An extra color class applied to a text tag element can override the body elements color CSS property.**
 
    -  Browsers read CSS from top to bottom in order of their declaration. That means that, in the event of a conflict, the browser will use whichever CSS declaration came last.
-     - from below code , say which color will the Heading have.
+       - from below code , say which color will the Heading have.
  
                                    .pink-text {
                                     color: pink;
