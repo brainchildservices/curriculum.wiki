@@ -114,3 +114,9 @@ CSS BASICS:
                                 <h1 class="pink-text blue-text">Hello World!</h1>
 
    -  **id declarations override class declarations**, regardless of where they are declared in your style element CSS.
+   - inline styles will override all the CSS declarations in your style element.
+       - please the color of text below
+
+                                <h1 id="orange-text" class="pink-text blue-text" style="color: white">Hello World!</h1>
+
+   - In many situations, you will use CSS libraries. These may accidentally override your own CSS. So when you absolutely need to be sure that an element has specific CSS, you can use **!important**.
