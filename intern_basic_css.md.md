@@ -120,3 +120,8 @@ CSS BASICS:
                                 <h1 id="orange-text" class="pink-text blue-text" style="color: white">Hello World!</h1>
 
    - In many situations, you will use CSS libraries. These may accidentally override your own CSS. So when you absolutely need to be sure that an element has specific CSS, you can use **!important**.
+
+- REF Link:
+   - https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics
+   - https://www.freecodecamp.org/learn/responsive-web-design/#basic-css
+   - https://www.w3schools.com/Css/default.asp
