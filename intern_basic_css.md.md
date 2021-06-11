@@ -94,5 +94,6 @@ CSS BASICS:
 
 - ADJUST PADDING AND MARGIN OF AN ELEMENT.
 
+   - well explained here --> https://github.com/brainchildservices/curriculum/wiki/CSS_boxmodel.md.
 
 - INHERIT OR OVERRIDE STYLES IN CSS.
