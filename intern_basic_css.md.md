@@ -51,3 +51,11 @@ CSS BASICS:
      - The border-radius property is used to add rounded borders to an element:
    - All CSS border property:
 ![image](https://user-images.githubusercontent.com/29180114/121670907-91e7ee00-cacb-11eb-89a3-06f8678e8862.png)
+
+- ELEMENT ID
+   - In addition to classes, each HTML element can also have an id attribute.
+   - There are several benefits to using id attributes: You can use an id to style a single element and later you'll learn that you can use them to select and modify specific elements with JavaScript.
+   - id attributes should be unique. Browsers won't enforce this, but it is a widely agreed upon best practice. So please don't give more than one element the same id attribute.
+   - Example:
+
+                                      <h2 id="your-id">
