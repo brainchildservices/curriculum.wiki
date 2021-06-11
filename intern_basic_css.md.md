@@ -4,7 +4,7 @@ CSS BASICS:
 - Like HTML, CSS is not a programming language. It's not a markup language either. **CSS is a style sheet language**.
 - CSS is what you use to selectively style HTML elements.
 
-- A CSS Ruleset:
+- **A CSS Ruleset**:
 
 ![css-declaration-small](https://user-images.githubusercontent.com/29180114/121518474-255ae980-ca0e-11eb-93c6-ce7235084caf.png)
    
@@ -39,7 +39,7 @@ CSS BASICS:
 
 ![image](https://user-images.githubusercontent.com/29180114/121520981-2c372b80-ca11-11eb-8c59-c9c8de20d2de.png)
 
-- CSS BORDERS
+- **CSS BORDERS**
    - The CSS border properties allow you to specify the style, width, and color of an element's border.
    - border-style:
      - The border-style property specifies what kind of border to display.
@@ -52,7 +52,7 @@ CSS BASICS:
    - All CSS border property:
 ![image](https://user-images.githubusercontent.com/29180114/121670907-91e7ee00-cacb-11eb-89a3-06f8678e8862.png)
 
-- ELEMENT ID
+- **ELEMENT ID**
    - In addition to classes, each HTML element can also have an id attribute.
    - There are several benefits to using id attributes: You can use an id to style a single element and later you'll learn that you can use them to select and modify specific elements with JavaScript.
    - id attributes should be unique. Browsers won't enforce this, but it is a widely agreed upon best practice. So please don't give more than one element the same id attribute.
@@ -68,7 +68,7 @@ CSS BASICS:
                                              }
    - Note that inside your style element, you always reference classes by putting a '.' in front of their names. You always reference ids by putting a '#' in front of their names.
 
-- IMPORT A GOOGLE FONT OR USE BUILT IN FONT. SPECIFY HOW FONT DEGRADE.
+- **IMPORT A GOOGLE FONT OR USE BUILT IN FONT. SPECIFY HOW FONT DEGRADE**.
    - In addition to specifying common fonts that are found on most operating systems, we can also specify non-standard, custom web fonts for use on our website. There are many sources for web fonts on the Internet. For this example we will focus on the Google Fonts library.
    - https://fonts.google.com/: is a free library of web fonts that you can use in your CSS by referencing the font's URL.
    - To import a Google Font, you can copy the font's URL from the Google Fonts library and then paste it in your HTML.
@@ -92,7 +92,7 @@ CSS BASICS:
    - Family names are case-sensitive and need to be wrapped in quotes if there is a space in the name. For example, you need quotes to use the "Open Sans" font, but not to use the Lobster font.
    - Generic font family names are not case-sensitive. Also, they do not need quotes because they are CSS keywords.
 
-- ADJUST PADDING AND MARGIN OF AN ELEMENT.
+- **ADJUST PADDING AND MARGIN OF AN ELEMENT**.
 
    - well explained here --> https://github.com/brainchildservices/curriculum/wiki/CSS_boxmodel.md.
 
