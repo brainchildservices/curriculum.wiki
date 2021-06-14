@@ -13,7 +13,8 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
    - This is an example of what the .gitignore file could look like:
 - ![image](https://user-images.githubusercontent.com/29180114/121852162-b252bb00-cd0c-11eb-874d-2f89f3fbd8ef.png)
 
-- GIT- How to
+- **GIT- How to**
+
 1. Starting a new process- Create a new branch. Click on the branch name(bottom left corner) from where you want to create the new branch from. In the command palette type the name of new branch and create branch
 ![image](https://user-images.githubusercontent.com/29180114/121848278-7406cd00-cd07-11eb-8eb4-d51fa6a6b414.png)
    - then 
