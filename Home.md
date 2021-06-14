@@ -368,6 +368,8 @@ We have Following different streams
    - [git introduction](intern_git_intro.md)
    - [what will your website look like](intern_simple_website.md)
    - [what will your e-learn website look like](intern_e-learn_website.md)
+   - [create model object](intern_model_object_requirement.md)
+   - [create database](intern_database_requirement.md)
    - [deal with your website files](intern_order_website_files.md)
    - [HTML Basics](intern_basic_html.md)
    - [CSS Basics](intern_basic_css.md)
