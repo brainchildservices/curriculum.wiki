@@ -6,6 +6,11 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 ![image](https://user-images.githubusercontent.com/29180114/121848278-7406cd00-cd07-11eb-8eb4-d51fa6a6b414.png)
    - then 
 ![image](https://user-images.githubusercontent.com/29180114/121848475-b4fee180-cd07-11eb-8708-b811c00d1082.png)
+   - enter the name of your branch
+![image](https://user-images.githubusercontent.com/29180114/121848593-e1b2f900-cd07-11eb-88a8-83289a604517.png)
+   - you now working on the branch
+![image](https://user-images.githubusercontent.com/29180114/121848664-fabbaa00-cd07-11eb-95f7-0835d7e8ec67.png)
+
 
 2. Make the changes and when the changes are done. Stage changes. Click on "Source Control" icon on the left hand pane. Click on the PLUS sign of the files you want to stage
 3. Once the files are staged, next step is to commit the changes. Enter meaningful messages for the changes you have saved and click on the tick mark
