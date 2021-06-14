@@ -367,6 +367,7 @@ We have Following different streams
    - [online code editors and basic software installation](intern_code_editors_basic_softwares.md)
    - [git introduction](intern_git_intro.md)
    - [what will your website look like](intern_simple_website.md)
+   - [what will your e-learn website look like](intern_e-learn_website.md)
    - [deal with your website files](intern_order_website_files.md)
    - [HTML Basics](intern_basic_html.md)
    - [CSS Basics](intern_basic_css.md)
