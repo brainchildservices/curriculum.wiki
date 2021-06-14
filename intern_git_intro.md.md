@@ -12,6 +12,9 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 
        - This will create the file ~/.gitignore_global. Now you can edit that file the same way as a local .gitignore file. All of your Git repositories will ignore the files and folders listed in the global .gitignore file.
 
+- Add .gitignore and README file when creating Repository directly from Github platform.
+   - ![image](https://user-images.githubusercontent.com/29180114/121856293-f7c5b700-cd11-11eb-828d-7022c6ce4adb.png)
+   - ![image](https://user-images.githubusercontent.com/29180114/121856507-322f5400-cd12-11eb-9de1-4ff20ce1113f.png)
 
 
 - **GIT- How to**
