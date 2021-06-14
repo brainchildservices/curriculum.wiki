@@ -366,12 +366,17 @@ We have Following different streams
 - [INTERNSHIP](internship_frontend.md)
    - [online code editors and basic software installation](intern_code_editors_basic_softwares.md)
    - [git introduction](intern_git_intro.md)
-   - [what will your website look like](intern_simple_website.md)
-   - [what will your e-learn website look like](intern_e-learn_website.md)
-   - [create model object](intern_model_object_requirement.md)
-   - [create database](intern_database_requirement.md)
-   - [deal with your website files](intern_order_website_files.md)
    - [HTML Basics](intern_basic_html.md)
    - [CSS Basics](intern_basic_css.md)
    - [Bootstrap Basics](intern_basic_bootstrap.md)
+   - [deal with your website files](intern_order_website_files.md)
+   - [what will your website look like](intern_simple_website.md)
+   - [what will your e-learn website look like](intern_e-learn_website.md)
+   - [Create Layout for each Admin,Facilitator and Learner.](intern_layout_e-learn.md)
+   - [create model object](intern_model_object_requirement.md)
+   - [create database](intern_database_requirement.md)
+   - [Add sql commands and test your Database connection.](intern_sql_command_test_database.md)
+   - [Make sql commands for CRUD application of Facilitator, Learner,Course and Course contents respectively.](intern_CRUD_sql_command.md)
+
+
 
