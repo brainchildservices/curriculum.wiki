@@ -2,9 +2,9 @@
 https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 - [**.gitignore- what, why and how**](intern_gitignore_what_why_how.md)
 
-   - Create a .gitignore file in your project. Make use of the below link:
-       - so basically copy the contents and create .gitignore file locally(using any code editor)
-       - https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
+- **Create a .gitignore file in your project.** Make use of the below link:
+   - so basically copy the contents and create .gitignore file locally(using any code editor)
+   - https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
    - To add or change your global .gitignore file, run the following command:
 
@@ -14,8 +14,9 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 
 - Add .gitignore and README file when creating Repository directly from Github platform.
    - ![image](https://user-images.githubusercontent.com/29180114/121856293-f7c5b700-cd11-11eb-828d-7022c6ce4adb.png)
+   - when you want to create Repository directly from Github, you can select Repositories and then browser will show a new button like above. Clicking on new button can take you to new Repo creating page.(below).
    - ![image](https://user-images.githubusercontent.com/29180114/121856507-322f5400-cd12-11eb-9de1-4ff20ce1113f.png)
-
+   - check both add .gitignore and add README file to initialise your repo with. so that both files will be easily added to your project.
 
 - **GIT- How to**
 
