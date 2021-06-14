@@ -1,5 +1,7 @@
-- Database creating requirements included in the given PPT:
-   - [Learning Portal Plan.pptx](https://github.com/brainchildservices/Brainchildschool.in/files/6647575/Learning.Portal.Plan.pptx)
+- Database Table creation should follow below given Details:
+
+![image](https://user-images.githubusercontent.com/29180114/121878391-49c60700-cd29-11eb-88cd-b4b95bd0634a.png)
+
 - Creation Process to follow:
 1. Pull to main branch
 2. Create new branch Database
