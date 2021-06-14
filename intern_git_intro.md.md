@@ -2,6 +2,9 @@
 https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 - [**.gitignore- what, why and how**](intern_gitignore_what_why_how.md)
 
+   - Create a .gitignore file in your project. Make use of the below link:
+       - so basically copy the contents and create .gitignore file locally(using any code editor)
+       - https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
    - To add or change your global .gitignore file, run the following command:
 
@@ -9,9 +12,7 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 
        - This will create the file ~/.gitignore_global. Now you can edit that file the same way as a local .gitignore file. All of your Git repositories will ignore the files and folders listed in the global .gitignore file.
 
-   - Create a .gitignore file in your project. Make use of the below link:
-       - so basically copy the contents and create .gitignore file locally(using any code editor)
-       - https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
+
 
 - **GIT- How to**
 
