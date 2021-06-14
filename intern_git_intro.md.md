@@ -1,2 +1,17 @@
 - previous details included:
 https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
+
+- GIT- How to
+1. Starting a new process- Create a new branch. Click on the branch name(bottom left corner) from where you want to create the new branch from. In the command palette type the name of new branch and create branch
+2. Make the changes and when the changes are done. Stage changes. Click on "Source Control" icon on the left hand pane. Click on the PLUS sign of the files you want to stage
+3. Once the files are staged, next step is to commit the changes. Enter meaningful messages for the changes you have saved and click on the tick mark
+4. Next stage is to push changes to Git. Go to terminal and type
+git push
+      When you push for the first time from a new branch you will get an error. Copy the comment and paste it, run it to push the changes
+5. Once git push is success, you will see create pull request option. Press control click on link which will open the page that would allow you to create the pull request
+6. Important: Change the base branch to the one where you want to merge it
+7. In comments enter all the changes you have made and create pull request. Attach images if required.
+8. Post the url for the pull request in the training channel and wait for the pull request to be merged
+9. If changes are requested, go back to the program, make changes to the program, repeat steps 2,3 and 4
+10. If the pull request is merged, pull the changes to the local system. To do that, go to terminal type
+git pull origin baseBranchName
