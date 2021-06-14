@@ -5,13 +5,13 @@
 2. Courses(/Course)  
 3. Learners(/Learner)
 - For Facilitator -- Homepage is Facilitator/Index 
-1. Facilitator(/Facilitator/Details)   
+1. Facilitator(/Facilitator/Index)   
 2. Courses(/Course)  
 3. Learners(/Learner)
-- For Learner -- Homepage is Learner/Details 
-1. Facilitator(Facilitator/Details)   
-2. Courses(/Course/Details)   
-3. Learners(/Learner/Details)
+- For Learner -- Homepage is Learner/Index 
+1. Facilitator(Facilitator/Index)   
+2. Courses(/Course/Index)   
+3. Learners(/Learner/Index)
 - Create three Layouts under Pages Shared folder:
    - _AdminLayout
    - _FacilitatorLayout
