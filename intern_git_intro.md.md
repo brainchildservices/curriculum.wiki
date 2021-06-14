@@ -3,6 +3,10 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 
 - GIT- How to
 1. Starting a new process- Create a new branch. Click on the branch name(bottom left corner) from where you want to create the new branch from. In the command palette type the name of new branch and create branch
+![image](https://user-images.githubusercontent.com/29180114/121848278-7406cd00-cd07-11eb-8eb4-d51fa6a6b414.png)
+   - then 
+![image](https://user-images.githubusercontent.com/29180114/121848475-b4fee180-cd07-11eb-8708-b811c00d1082.png)
+
 2. Make the changes and when the changes are done. Stage changes. Click on "Source Control" icon on the left hand pane. Click on the PLUS sign of the files you want to stage
 3. Once the files are staged, next step is to commit the changes. Enter meaningful messages for the changes you have saved and click on the tick mark
 4. Next stage is to push changes to Git. Go to terminal and type
