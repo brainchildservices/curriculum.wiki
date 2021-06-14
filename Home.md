@@ -371,6 +371,8 @@ We have Following different streams
    - [Bootstrap Basics](intern_basic_bootstrap.md)
    - [deal with your website files](intern_order_website_files.md)
    - [what will your website look like](intern_simple_website.md)
+   - [how to start with a simple ASP.NET Core  Webapp](aspdotnet_webapp.md) 
+   - [what is razor page and how it works with get and post](aspdotnet_razor_page.md)
    - [what will your e-learn website look like](intern_e-learn_website.md)
    - [Create Layout for each Admin,Facilitator and Learner.](intern_layout_e-learn.md)
    - [create model object](intern_model_object_requirement.md)
