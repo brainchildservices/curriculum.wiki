@@ -13,6 +13,12 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
    - This is an example of what the .gitignore file could look like:
 - ![image](https://user-images.githubusercontent.com/29180114/121852162-b252bb00-cd0c-11eb-874d-2f89f3fbd8ef.png)
 
+   - To add or change your global .gitignore file, run the following command:
+
+                                           git config --global core.excludesfile ~/.gitignore_global
+
+       - This will create the file ~/.gitignore_global. Now you can edit that file the same way as a local .gitignore file. All of your Git repositories will ignore the files and folders listed in the global .gitignore file.
+
 - **GIT- How to**
 
 1. Starting a new process- Create a new branch. Click on the branch name(bottom left corner) from where you want to create the new branch from. In the command palette type the name of new branch and create branch
