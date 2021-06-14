@@ -13,6 +13,10 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
 
 
 2. Make the changes and when the changes are done. Stage changes. Click on "Source Control" icon on the left hand pane. Click on the PLUS sign of the files you want to stage
+![image](https://user-images.githubusercontent.com/29180114/121848945-5f770480-cd08-11eb-91bb-e5144c017f44.png)
+   - this will stage the changes and make them ready to commit
+- ![image](https://user-images.githubusercontent.com/29180114/121849084-89302b80-cd08-11eb-85e8-9336bb676fde.png)
+
 3. Once the files are staged, next step is to commit the changes. Enter meaningful messages for the changes you have saved and click on the tick mark
 4. Next stage is to push changes to Git. Go to terminal and type
 git push
