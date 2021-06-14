@@ -1,0 +1,2 @@
+- Try to create similar UIs for your your website. Each razor page views presented with its respective URLs.
+   - [Admin Dashboard UI.pdf](https://github.com/brainchildservices/Brainchildschool.in/files/6647395/Admin.Dashboard.UI.pdf)
