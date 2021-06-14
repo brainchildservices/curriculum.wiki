@@ -1,6 +1,6 @@
 - previous details included:
 https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
-- .**gitignore- what, why and how**
+- [**.gitignore- what, why and how**](intern_gitignore_what_why_how.md)
    - . gitignore tells git which files (or patterns) it should ignore. It's usually used to avoid committing transient files from your working directory that aren't useful to other collaborators, such as compilation products, temporary files IDEs create, etc.
    - The .gitignore file is a text file that tells Git which files or folders to ignore in a project.
    - A local .gitignore file is usually placed in the root directory of a project. You can also create a global .gitignore file and any entries in that file will be ignored in all of your Git repositories.
@@ -18,6 +18,10 @@ https://github.com/brainchildservices/curriculum/wiki/gitandversioncontrol.md
                                            git config --global core.excludesfile ~/.gitignore_global
 
        - This will create the file ~/.gitignore_global. Now you can edit that file the same way as a local .gitignore file. All of your Git repositories will ignore the files and folders listed in the global .gitignore file.
+
+   - Create a .gitignore file in your project. Make use of the below link:
+       - so basically copy the contents and create .gitignore file locally(using any code editor)
+       - https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
 
 - **GIT- How to**
 
