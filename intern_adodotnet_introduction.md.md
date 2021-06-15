@@ -20,3 +20,11 @@
        - Prepare an SQL Command
        - Execute the Command
        - Retrieve the results and display them in the application
+   - And this is possible with the help of .NET Data Providers.
+
+- ADO.NET code to connect to SQL Server Database
+   - The following image shows the sample ADO.NET code which is connecting to SQL Server Database and retrieves data. 
+   - If you notice in the below image, here, we are using some classes such as SQLConnection, SQLCommand, and SQLDataReader. 
+   - These classes are called Provider classes and these classes are responsible for interacting with the database. 
+   - If you further notice all the classes are prefixed with the word SQL, it means these classes are going to interact with only the SQL Server database.
+![image](https://user-images.githubusercontent.com/29180114/122042074-51ec7800-cdf7-11eb-870b-ab3179593dc1.png)
