@@ -8,7 +8,7 @@
 
 To create a model you can simply copy paste any of the existing model.cs file in the `Models` folder in solution explorer and rename it as per your requirement. Or you can simply right click on the models folder and add a file with `YourModelName.cs` and you can add content as per your requirement.
 
-![image](https://user-images.githubusercontent.com/67912894/122009316-95cf8500-cdd7-11eb-868f-db584c6628e6.png)
+![image](https://user-images.githubusercontent.com/67912894/122010239-8c92e800-cdd8-11eb-85df-c4f4b709944c.png)
 
 in the above example I've created Several model. 
 
