@@ -38,4 +38,9 @@
    - DataReader – SQLDataReader
    - DataAdapter – SQLDataAdapter
 
-
+- DataSet:
+   - The DataSet object is not specific to provider-specific. 
+   - Once you connect to a database, execute the command, and retrieve data into the .NET application. 
+   - The data can then be stored in a DataSet and work independently of the database. 
+   - So, it is used to access data independently from any data source. 
+   - The DataSet contains a collection of one or more DataTable objects.
