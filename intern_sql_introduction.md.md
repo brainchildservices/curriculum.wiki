@@ -74,8 +74,8 @@
 
    - WHERE Clause Example:
 
-                            The following SQL statement selects all the customers from the country "Mexico", in the "Customers" table:
+                            The following SQL statement selects all the students from the district "Ernakulam", in the "Students" table:
 
-                            SELECT * FROM Customers
-                            WHERE Country='Mexico';
+                            SELECT * FROM Students
+                            WHERE District='Ernakulam';
 
