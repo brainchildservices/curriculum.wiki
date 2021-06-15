@@ -12,3 +12,11 @@
    - ADO.NET has two main components that are used for accessing and manipulating data. They are as follows:
        - Data provider and
        - DataSet.
+
+- What is .NET Data Providers?
+   - The Database can not directly execute our C# code, it only understands SQL. 
+   - So, if a .NET application needs to retrieve data or to do some insert, update, and delete operations from or to a database, then the .NET application needs to
+       - Connect to the Database
+       - Prepare an SQL Command
+       - Execute the Command
+       - Retrieve the results and display them in the application
