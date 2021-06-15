@@ -196,3 +196,5 @@
 
        - The PersonID column is of type int and will hold an integer.
        - The LastName, FirstName, Address, and City columns are of type varchar and will hold characters, and the maximum length for these fields is 255 characters.
+
+- REF Link: https://www.w3schools.com/sql/default.asp
