@@ -184,12 +184,12 @@
                             * The datatype parameter specifies the type of data the column can hold (e.g. varchar, integer, date, etc.).
 
    - SQL CREATE TABLE Example:
-       - The following example creates a table called "Persons" that contains five columns: PersonID, LastName, FirstName, Address, and City:
+       - The following example creates a table called "Persons" that contains five columns: PersonID, FirstName, LastName, Address, and City:
 
                             CREATE TABLE Persons (
                                 PersonID int,
-                                LastName varchar(255),
                                 FirstName varchar(255),
+                                LastName varchar(255),
                                 Address varchar(255),
                                 City varchar(255)
                             );
