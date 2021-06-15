@@ -1,0 +1,14 @@
+- What is ADO.NET?
+   - ADO stands for Microsoft ActiveX Data Objects. 
+   - ADO.NET is one of Microsoft’s Data Access technology. 
+   - It is a part of the .Net Framework which is used to establish a connection between the .NET Application and data sources. 
+   - The Data sources can be SQL Server, Oracle, MySQL, and XML, etc. 
+   - ADO.NET consists of a set of classes that can be used to connect, retrieve, insert and delete data from data sources. 
+   - ADO.NET mainly uses System.Data.dll and System.Xml.dll.
+
+- Components of ADO.NET
+   - Components are designed for data manipulation and fast access to data. 
+   - Connection, Command, DataReader, DataAdapter, DataSet, and DataView are the components of ADO.NET that are used to perform database operations. 
+   - ADO.NET has two main components that are used for accessing and manipulating data. They are as follows:
+       - Data provider and
+       - DataSet.
