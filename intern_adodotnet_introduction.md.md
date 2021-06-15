@@ -45,5 +45,7 @@
    - So, it is used to access data independently from any data source. 
    - The DataSet contains a collection of one or more DataTable objects.
 
+- **In our introduction part, we discussed that Connection, Command, DataAdapter, and DataReader objects are providers specific where the DataSet is provider independent. That means if you are going to work with SQL Server database, then you need to use SQL-specific provider objects such as SQLConnection, SqlCommand, SqlDataAdapter, and SqlDataReader objects which belong to the System.Data.SqlClient namespace.**
+
 - REF Link:
    - https://dotnettutorials.net/lesson/what-is-ado-net/
