@@ -1,3 +1,35 @@
+# What is Database?
+
+Before we learn about a database, let us understand -
+
+## What is Data?
+
+In simple words, data can be facts related to any object in consideration. For example, your name, age, height, weight, etc. are some data related to you. A picture, image, file, pdf, etc. can also be considered data.
+
+## Database
+
+A database is a systematic collection of data. They support electronic storage and manipulation of data. Databases make data management easy.
+
+Let us discuss a database example: An online telephone directory uses a database to store data of people, phone numbers, and other contact details. Your electricity service provider uses a database to manage billing, client-related issues, handle fault data, etc.
+
+Let us also consider Facebook. It needs to store, manipulate, and present data related to members, their friends, member activities, messages, advertisements, and a lot more. We can provide a countless number of examples for the usage of databases.
+
+## What is a Database Management System (DBMS)?
+
+**Database Management System (DBMS)** is a collection of programs that enable its users to access databases, manipulate data, report, and represent data. It also helps to control access to the database. Database Management Systems are not a new concept and, as such, had been first implemented in the 1960s.
+
+## Why use a database?
+
+Databases are useful in many different scenarios for storing data. It is typical to use a database when different sets of data needs to be linked together, such as:
+
+* Pupils in a school and their grades
+* Customer records and sales information
+* Patients’ and doctors’ records
+* Transactions between different bank accounts
+* Taxpayers and income tax payments
+
+#
+
 - Database Table creation should follow below given Details:
 
 ![image](https://user-images.githubusercontent.com/29180114/121878391-49c60700-cd29-11eb-88cd-b4b95bd0634a.png)
