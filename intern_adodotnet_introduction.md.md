@@ -28,3 +28,14 @@
    - These classes are called Provider classes and these classes are responsible for interacting with the database. 
    - If you further notice all the classes are prefixed with the word SQL, it means these classes are going to interact with only the SQL Server database.
 ![image](https://user-images.githubusercontent.com/29180114/122042074-51ec7800-cdf7-11eb-870b-ab3179593dc1.png)
+
+   - All these classes are present in System.Data.SqlClient namespace. 
+   - We can also say that the .NET data provider for the SQL Server database is System.Data.SqlClient.
+
+- **Note: The point that you need to remember is depending on the provider, the ADO.NET objects (Connection, Command, DataReader, and DataAdapter) have a different prefix as shown below.**
+   - Connection – SQLConnection
+   - Command – SQLCommand
+   - DataReader – SQLDataReader
+   - DataAdapter – SQLDataAdapter
+
+
