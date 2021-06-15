@@ -124,6 +124,26 @@
                             FROM table_name
                             WHERE column_name IS NOT NULL;
 
+- The SQL UPDATE Statement:
+   - The UPDATE statement is used to modify the existing records in a table.
+   - UPDATE Syntax:
+  
+                            UPDATE table_name
+                            SET column1 = value1, column2 = value2, ...
+                            WHERE condition;
 
+   - UPDATE Table:
+       - The following SQL statement updates the first student (StudentID = 1) with a new contact person and a new city.
 
+                            UPDATE Customers
+                            SET ContactName = 'Rahul', City= 'Calicut'
+                            WHERE StudentID = 1;
+
+   - UPDATE Multiple Records:
+       - It is the WHERE clause that determines how many records will be updated.
+       - The following SQL statement will update the ContactName to "Harry" for all records where district is "Idukki":
+
+                            UPDATE Customers
+                            SET ContactName='Harry'
+                            WHERE District='Idukki';
 
