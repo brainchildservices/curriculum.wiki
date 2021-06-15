@@ -1,0 +1,1 @@
+https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
