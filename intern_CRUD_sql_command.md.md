@@ -14,4 +14,5 @@
 The file names to be saved as dbo.Name.sql
 - Inside Database folder create another folder SQLCommands include the create sql query commands that were used on the dummy data.
 
-- Add more contents on ADO.NET  using SQL server:https://dotnettutorials.net/lesson/ado-net-using-sql-server/
+- Add more contents on ADO.NET  using SQL server:::::
+   - https://dotnettutorials.net/lesson/ado-net-using-sql-server/
