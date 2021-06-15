@@ -147,3 +147,4 @@
                             SET ContactName='Harry'
                             WHERE District='Idukki';
 
+   - **NOTE: Be careful when updating records. If you omit the WHERE clause, ALL records will be updated!**
