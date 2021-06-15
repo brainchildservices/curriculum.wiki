@@ -148,3 +148,51 @@
                             WHERE District='Idukki';
 
    - **NOTE: Be careful when updating records. If you omit the WHERE clause, ALL records will be updated!**
+
+- The SQL DELETE Statement
+   - The DELETE statement is used to delete existing records in a table.
+   - DELETE Syntax:
+                            
+                            DELETE FROM table_name WHERE condition;
+
+   - SQL DELETE Example:
+       - The following SQL statement deletes the customer "Alfreds Futterkiste" from the "Customers" table:
+
+                            DELETE FROM Customers WHERE CustomerName='Alfreds Futterkiste';
+
+   - Delete All Records:
+       - It is possible to delete all rows in a table without deleting the table. This means that the table structure, attributes, and indexes will be intact:
+
+                            DELETE FROM table_name;
+
+       - The following SQL statement deletes all rows in the "Customers" table, without deleting the table:
+
+                            DELETE FROM Customers;
+
+- The SQL CREATE TABLE Statement
+   - The CREATE TABLE statement is used to create a new table in a database.
+   - Syntax:
+
+                            CREATE TABLE table_name (
+                                column1 datatype,
+                                column2 datatype,
+                                column3 datatype,
+                               ....
+                            );
+
+                            * The column parameters specify the names of the columns of the table.
+                            * The datatype parameter specifies the type of data the column can hold (e.g. varchar, integer, date, etc.).
+
+   - SQL CREATE TABLE Example:
+       - The following example creates a table called "Persons" that contains five columns: PersonID, LastName, FirstName, Address, and City:
+
+                            CREATE TABLE Persons (
+                                PersonID int,
+                                LastName varchar(255),
+                                FirstName varchar(255),
+                                Address varchar(255),
+                                City varchar(255)
+                            );
+
+       - The PersonID column is of type int and will hold an integer.
+       - The LastName, FirstName, Address, and City columns are of type varchar and will hold characters, and the maximum length for these fields is 255 characters.
