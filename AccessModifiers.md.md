@@ -39,16 +39,16 @@ https://dotnetfiddle.net/CaV4mw
 
 Q2. Modify the example class Person  
 Make the class private  
-Add a private method to the example class that contains the method body "return Age.ToString()".  
-https://dotnetfiddle.net/ByvI6P  
+Add a private method to the example class that contains the method body "return age.ToString()".  
+https://dotnetfiddle.net/1U9vrl  
 
 Q3. Modify the example classes  
-Add a protected property to the class 'Student' named 'GraduationYear' of type int.  
-https://dotnetfiddle.net/D2eAGf  
+Add a protected field to the class 'Student' named 'graduationYear' of type int.  
+https://dotnetfiddle.net/e8n15v  
 
 Q4. Modify the example class  
-Add an internal property to the example class called 'Order' of type 'int'".  
-https://dotnetfiddle.net/yCSrvC
+Add an internal field to the example class called 'order' of type 'int'".  
+https://dotnetfiddle.net/zpgTXO
 
 **Static Modifier**  
 --> static class: If a class is defined as static, then the class cannot be instantiated. Meaning an object of the class cannot be created using the new keyword or an instance of the class cannot be created.   
