@@ -57,7 +57,9 @@ In the above example as you can see the security came to check whether our guy i
 
 As per the example our ConnectionString will come like this:
 
-    SqlConnection _Con = new SqlConnection("Data Source= (local); Initial Catalog= APARTMENT; User ID=ENTRYID; pwd=APPOINTMENTLETTER" Integrated Security=”True”);
+    SqlConnection connection = new SqlConnection("Data Source= (local); Initial Catalog= APARTMENT; User ID=ENTRYID; pwd=APPOINTMENTLETTER" Integrated Security=”True”);
+    Connection.Open()
+    Connection.Close()
 
 as you can see once all the credential are have to match to open a connection with the database. because database contains sensitive data, like Name, Contact Details, etc.
 
@@ -70,6 +72,8 @@ Closes the connection to the database. This is the preferred method of closing a
 an Error you Might See if you dont close the connection
 
 `System.InvalidOperationException: The connection was not closed. The connection's current state is open`
+
+![image](https://user-images.githubusercontent.com/67912894/122220646-24263280-cece-11eb-9968-8e0c32ca1e26.png)
 
 #
 
