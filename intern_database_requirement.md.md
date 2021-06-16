@@ -97,6 +97,13 @@ CREATE DATABASE database_name;
 
 - Database Table creation should follow below given Details:
 
+Table creation is an easy process when using SQL Server or Visual Studio for your Database purpose.
+Expand your respective Database and right click on Table, and then click on Add New Table
+
+![image](https://user-images.githubusercontent.com/29180114/122197444-cede2700-ceb5-11eb-9d1c-749e5714419f.png)
+
+Or you can Enter your SQL query to create a table.
+
 ![image](https://user-images.githubusercontent.com/29180114/121878391-49c60700-cd29-11eb-88cd-b4b95bd0634a.png)
 
 - Creation Process to follow:
