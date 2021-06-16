@@ -27,43 +27,14 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
 
 - **ExecuteReader** method of SqlCommand Object in C#:
    - As we already discussed this method is used to send the CommandText to the Connection and builds a SqlDataReader. When your SQL statement returns more than a single value (for example rows of data), then you need to use the ExecuteReader method.
-   - The following example uses the ExecuteReader method of the SqlCommand object to executes the SQL statement which returns multiple rows of data.
+   - The following example uses the ExecuteReader method of the SqlCommand object(here **command**) to executes the SQL statement which returns multiple rows of data.
 
-                            using System;
-                            using System.Data.SqlClient;
-                            namespace AdoNetConsoleApplication
-                            {
-                                class Program
+                                SqlDataReader reader = command.ExecuteReader();
+                    
+                                while (reader.Read())
                                 {
-                                    static void Main(string[] args)
-                                    {
-                                        try
-                                        {
-                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
-                                            using (SqlConnection connection = new SqlConnection(ConString))
-                                            {
-                                                // Creating SqlCommand objcet   
-                                                SqlCommand cm = new SqlCommand("select * from student", connection);
-                            
-                                                // Opening Connection  
-                                                connection.Open();
-                            
-                                                // Executing the SQL query  
-                                                SqlDataReader sdr = cm.ExecuteReader();
-                                                while (sdr.Read())
-                                                {
-                                                    Console.WriteLine(sdr["Name"] + ",  " + sdr["Email"] + ",  " + sdr["Mobile"]);
-                                                }
-                                            }
-                                        }
-                                        catch (Exception e)
-                                        {
-                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
-                                        }
-                                        Console.ReadKey();
-                                    }
+                                    MovieList.Add(new Movie(reader.GetInt32(0), reader.GetString(1), reader.GetInt32(2), reader.GetString(3), reader.GetString(4), reader.                  GetString(5)));
                                 }
-                            }
 
 - Understanding the ADO.NET SqlCommand Object in C#:
    - In our example, we are creating an instance of the SqlCommand by using the constructor which takes two parameters as shown in the below image. The first parameter is the command text that we want to execute, and the second parameter is the connection object which provides the database details on which the command is going to execute.
