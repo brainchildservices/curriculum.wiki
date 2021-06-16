@@ -2,6 +2,8 @@
 A database is a systematic collection of data. They support electronic storage and manipulation of data. Databases make data management easy.
 In a server we can create n number of database, the only limitation is the storage. each and every database can contain several no of tables.
 
+For More Please [Refer](https://github.com/brainchildservices/curriculum/wiki/intern_database_requirement.md)
+
 ## Purpose Database?
 Databases are useful in many different scenarios for storing data. It is typical to use a database when different sets of data needs to be linked together, such as:
  * Pupils in a school and their grades
