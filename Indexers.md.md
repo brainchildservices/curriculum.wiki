@@ -33,3 +33,6 @@ https://dotnetfiddle.net/CeFqha
 But by creating an indexer, we can access the fields of the array like a array in the other class.
 https://dotnetfiddle.net/AqOaeV  
 
+Difference between Indexers and Properties:  
+![image](https://user-images.githubusercontent.com/46965212/122208345-ce975900-cec0-11eb-85fc-14d9bf6d21fd.png)   
+
