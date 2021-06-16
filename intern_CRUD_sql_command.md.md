@@ -31,9 +31,13 @@ The file names to be saved as dbo.Name.sql
    - In Delete , code behind page Get method should contain codes to access Data of Deleting Facilitators details and to show them in particular UI.
    - And Post method should include ADO.NET SQL Commands and Statements to DELETE records from Database.
 
-- Below Image Represent the Flow of Data in the Whole Process of CRUD:
+- Below Image Represent the Connection of all Data Process of CRUD:
   
    - ![ADO NET-Tutorial](https://user-images.githubusercontent.com/29180114/122211393-4dda5c00-cec4-11eb-8df8-53181e4f9196.png)
+
+_ Below image explaining flow of all Data in whole CRUD process discussed above:
+
+   - ![image](https://user-images.githubusercontent.com/29180114/122212872-f210d280-cec5-11eb-8ace-ef8eb4fbefcb.png)
 
 
 - Table creation is an easy process when using SQL Server or Visual Studio for your Database purpose.
