@@ -16,14 +16,18 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
 
 - Methods of SqlCommand Class in C#
    - Cancel(): This method tries to cancel the execution of a System.Data.SqlClient.SqlCommand.
-   - Clone(): This method creates a new System.Data.SqlClient.SqlCommand object is a copy of the current instance.
-   - CreateParameter(): This method creates a new instance of a System.Data.SqlClient.SqlParameter object.
-   - ExecuteReader(): This method Sends the System.Data.SqlClient.SqlCommand.CommandText to the System.Data.SqlClient.SqlCommand.Connection and builds a System.Data.SqlClient.SqlDataReader.
-   - ExecuteNonQuery(): This method executes a Transact-SQL statement against the connection and returns the number of rows affected.
 
-- ExecuteReader method of SqlCommand Object in C#:
-   - As we already discussed this method is used to send the CommandText to the Connection and builds a SqlDataReader. When your T-SQL statement returns more than a single value (for example rows of data), then you need to use the ExecuteReader method.
-   - The following example uses the ExecuteReader method of the SqlCommand object to executes the T-SQL statement which returns multiple rows of data.
+   - Clone(): This method creates a new System.Data.SqlClient.SqlCommand object is a copy of the current instance.
+
+   - CreateParameter(): This method creates a new instance of a System.Data.SqlClient.SqlParameter object.
+
+   - **ExecuteReader()**: This method Sends the System.Data.SqlClient.SqlCommand.CommandText to the System.Data.SqlClient.SqlCommand.Connection and builds a System.Data.SqlClient.SqlDataReader.
+
+   - **ExecuteNonQuery()**: This method executes a Transact-SQL statement against the connection and returns the number of rows affected.
+
+- **ExecuteReader** method of SqlCommand Object in C#:
+   - As we already discussed this method is used to send the CommandText to the Connection and builds a SqlDataReader. When your SQL statement returns more than a single value (for example rows of data), then you need to use the ExecuteReader method.
+   - The following example uses the ExecuteReader method of the SqlCommand object to executes the SQL statement which returns multiple rows of data.
 
                             using System;
                             using System.Data.SqlClient;
