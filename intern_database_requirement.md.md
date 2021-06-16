@@ -66,17 +66,6 @@ Various Syntax in SQL
 
 CREATE DATABASE database_name;
 
-## SQL CREATE TABLE Statement
-
-      CREATE TABLE table_name(
-      column1 datatype,
-      column2 datatype,
-      column3 datatype,
-      .....
-      columnN datatype,
-      PRIMARY KEY( one or more columns )
-      );
-
 ## SQL INSERT INTO Statement
 
       INSERT INTO table_name( column1, column2....columnN)
@@ -102,7 +91,18 @@ Expand your respective Database and right click on Table, and then click on Add 
 
 ![image](https://user-images.githubusercontent.com/29180114/122197444-cede2700-ceb5-11eb-9d1c-749e5714419f.png)
 
-Or you can Enter your SQL query to create a table.
+Or you can Enter your SQL query to create a table as shown below
+
+## SQL CREATE TABLE Statement
+
+      CREATE TABLE table_name(
+      column1 datatype,
+      column2 datatype,
+      column3 datatype,
+      .....
+      columnN datatype,
+      PRIMARY KEY( one or more columns )
+      );
 
 ![image](https://user-images.githubusercontent.com/29180114/121878391-49c60700-cd29-11eb-88cd-b4b95bd0634a.png)
 
