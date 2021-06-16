@@ -15,3 +15,90 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
    - CreateParameter(): This method creates a new instance of a System.Data.SqlClient.SqlParameter object.
    - ExecuteReader(): This method Sends the System.Data.SqlClient.SqlCommand.CommandText to the System.Data.SqlClient.SqlCommand.Connection and builds a System.Data.SqlClient.SqlDataReader.
    - ExecuteNonQuery(): This method executes a Transact-SQL statement against the connection and returns the number of rows affected.
+
+- ExecuteReader method of SqlCommand Object in C#:
+   - As we already discussed this method is used to send the CommandText to the Connection and builds a SqlDataReader. When your T-SQL statement returns more than a single value (for example rows of data), then you need to use the ExecuteReader method.
+   - The following example uses the ExecuteReader method of the SqlCommand object to executes the T-SQL statement which returns multiple rows of data.
+
+                            using System;
+                            using System.Data.SqlClient;
+                            namespace AdoNetConsoleApplication
+                            {
+                                class Program
+                                {
+                                    static void Main(string[] args)
+                                    {
+                                        try
+                                        {
+                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
+                                            using (SqlConnection connection = new SqlConnection(ConString))
+                                            {
+                                                // Creating SqlCommand objcet   
+                                                SqlCommand cm = new SqlCommand("select * from student", connection);
+                            
+                                                // Opening Connection  
+                                                connection.Open();
+                            
+                                                // Executing the SQL query  
+                                                SqlDataReader sdr = cm.ExecuteReader();
+                                                while (sdr.Read())
+                                                {
+                                                    Console.WriteLine(sdr["Name"] + ",  " + sdr["Email"] + ",  " + sdr["Mobile"]);
+                                                }
+                                            }
+                                        }
+                                        catch (Exception e)
+                                        {
+                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
+                                        }
+                                        Console.ReadKey();
+                                    }
+                                }
+                            }
+
+- ExecuteNonQuery Method of ADO.NET SqlCommand Object in C#:
+   - When you want to perform Insert, Update or Delete operations and want to return the number of rows affected by your query then you need to use the ExecuteNonQuery method of the SqlCommand object in C#.
+   - Let us understand this with an example. The following example performs an Insert, Update and Delete operations using the ExecuteNonQuery() method.
+
+                            using System;
+                            using System.Data.SqlClient;
+                            namespace AdoNetConsoleApplication
+                            {
+                                class Program
+                                {
+                                    static void Main(string[] args)
+                                    {
+                                        try
+                                        {
+                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
+                                            using (SqlConnection connection = new SqlConnection(ConString))
+                                            {
+                                            
+                                                SqlCommand cmd = new SqlCommand("insert into Student values (105, 'Ramesh', 'Ramesh@dotnettutorial.net', '1122334455')",
+                            
+                                                connection.Open();
+                                                int rowsAffected = cmd.ExecuteNonQuery();
+                                                Console.WriteLine("Inserted Rows = " + rowsAffected);
+                            
+                                                //Set to CommandText to the update query. We are reusing the command object, 
+                                                //instead of creating a new command object
+                                                cmd.CommandText = "update Student set Name = 'Ramesh Changed' where Id = 105";
+                                                rowsAffected = cmd.ExecuteNonQuery();
+                                                Console.WriteLine("Updated Rows = " + rowsAffected);
+                            
+                                                //Set to CommandText to the delete query. We are reusing the command object, 
+                                                //instead of creating a new command object
+                                                cmd.CommandText = "Delete from Student where Id = 105";
+                                               
+                                                rowsAffected = cmd.ExecuteNonQuery();
+                                                Console.WriteLine("Deleted Rows = " + rowsAffected);
+                                            }
+                                        }
+                                        catch (Exception e)
+                                        {
+                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
+                                        }
+                                        Console.ReadKey();
+                                    }
+                                }
+                            }
