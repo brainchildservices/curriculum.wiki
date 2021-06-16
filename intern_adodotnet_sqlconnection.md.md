@@ -45,6 +45,12 @@ Once guy went to purchase an APARTMENT . To enter the premises, he has to pass t
 
 # 
 
+## Connection to an ADO.NET Database
+
+Before working with the database, you must import a data provider namespace, by placing the following in the beginning your code module.
+
+For SqlClient .NET data provider namespace import code: 
+
 _**ConnectionOpen()**_
 
 In the above example as you can see the security came to check whether our guy is a genuine customer or not. Like that how our ConnectionOpen() is working, because whenever you give a connection string it always check whether the credential are matching or not.
