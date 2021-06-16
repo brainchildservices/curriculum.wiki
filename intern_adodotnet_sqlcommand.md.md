@@ -8,6 +8,11 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
 
 - SqlCommand(string cmdText, SqlConnection connection):
    - It is used to initializes a new instance of the System.Data.SqlClient.SqlCommand class with the text of the query and a System.Data.SqlClient.SqlConnection. Here, the cmdText is the text of the query that we want to execute and the parameter connection is the connection to an instance of SQL Server.
+   - Example: Here getting whole movies from database saved into **sqlSelect** and **connection** is the object of SqlConnection with connectionstring as its parameter
+
+                            string sqlSelect = "SELECT * FROM Movies";
+                            SqlCommand command = new SqlCommand(sqlSelect, connection);
+
 
 - Methods of SqlCommand Class in C#
    - Cancel(): This method tries to cancel the execution of a System.Data.SqlClient.SqlCommand.
