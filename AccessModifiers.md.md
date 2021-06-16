@@ -38,7 +38,7 @@ Add a public method named 'GetAge' that returns an int.
 https://dotnetfiddle.net/CaV4mw
 
 Q2. Modify the example class Person  
-Make the class private  
+Make the class internal  
 Add a private method to the example class that contains the method body "return age.ToString()".  
 https://dotnetfiddle.net/1U9vrl  
 
@@ -74,10 +74,9 @@ Ans: If we try to create an instance(object) of a static class.
 
 Exercise:
 1. Modify the example class  
-Modify the 'NewLine' property to make it static.  
-Add a new static method to the class called Version, of type 'int' which returns the number 4.  
-https://dotnetfiddle.net/Yszv7K
-
+Modify the 'newLine' field to make it static.  
+Add a new static method called Version to the class Environment, of return type 'int' which returns the number 4.  
+https://dotnetfiddle.net/llLfgS  
 
 References:   
 https://www.w3schools.com/cs/cs_access_modifiers.asp  
