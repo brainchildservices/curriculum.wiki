@@ -75,6 +75,10 @@ an Error you Might See if you dont close the connection
 
 `System.InvalidOperationException: The connection was not closed. The connection's current state is open`
 
+#
+
+## Work Flow
+
 ![image](https://user-images.githubusercontent.com/67912894/122220646-24263280-cece-11eb-9968-8e0c32ca1e26.png)
 
 #
