@@ -23,6 +23,7 @@ There are different types of database server, and they are also known as “Data
 An N-tier architecture divides an application into logical layers and physical tiers. Layers are a way to separate responsibilities and manage dependencies. A traditional three-tier application has a presentation tier, a middle tier, and a database tier. The middle tier is optional.
 
 ![image](https://user-images.githubusercontent.com/67912894/122178444-37bca380-cea4-11eb-8b34-0e0012749af6.png)
+![image](https://user-images.githubusercontent.com/67912894/122223189-94ce4e80-ced0-11eb-9806-7f59c5148ba7.png)
 
 N-tier architecture is also called multi-tier architecture because the software is engineered to have the processing, data management, and presentation functions physically and logically separated.  That means that these different functions are hosted on several machines or clusters, ensuring that services are provided without resources being shared and, as such, these services are delivered at top capacity.  The “N” in the name n-tier architecture refers to any number from 1.
 
