@@ -30,7 +30,7 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
    - The following example uses the ExecuteReader method of the SqlCommand object(here **command**) to executes the SQL statement which returns multiple rows of data.
 
                                 SqlDataReader reader = command.ExecuteReader();
-                    
+
                                 while (reader.Read())
                                 {
                                     MovieList.Add(new Movie(reader.GetInt32(0), reader.GetString(1), reader.GetInt32(2), reader.GetString(3), reader.GetString(4), reader.                  GetString(5)));
@@ -39,93 +39,39 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
 - Understanding the ADO.NET SqlCommand Object in C#:
    - In our example, we are creating an instance of the SqlCommand by using the constructor which takes two parameters as shown in the below image. The first parameter is the command text that we want to execute, and the second parameter is the connection object which provides the database details on which the command is going to execute.
 
-![image](https://user-images.githubusercontent.com/29180114/122158795-da682880-ce8a-11eb-81cb-d79ec0605faa.png)
+   - ![image](https://user-images.githubusercontent.com/29180114/122158795-da682880-ce8a-11eb-81cb-d79ec0605faa.png)
 
    - You can also create the SqlCommand object using the parameterless constructor, and later you can specify the command text and connection using the CommandText and the Connection properties of the SqlCommand object as shown in the below example.
 
-                            using System;
-                            using System.Data.SqlClient;
-                            namespace AdoNetConsoleApplication
+                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
+                            using (SqlConnection connection = new SqlConnection(ConString))
                             {
-                                class Program
+                                // Creating SqlCommand object 
+                                SqlCommand cmd = new SqlCommand();
+                                cmd.CommandText = "select * from student";
+                                cmd.Connection = connection;
+            
+                                // Opening Connection  
+                                connection.Open();
+            
+                                // Executing the SQL query  
+                                SqlDataReader sdr = cmd.ExecuteReader();
+                                while (sdr.Read())
                                 {
-                                    static void Main(string[] args)
-                                    {
-                                        try
-                                        {
-                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
-                                            using (SqlConnection connection = new SqlConnection(ConString))
-                                            {
-                                                // Creating SqlCommand objcet 
-                                                SqlCommand cmd = new SqlCommand();
-                                                cmd.CommandText = "select * from student";
-                                                cmd.Connection = connection;
-                            
-                                                // Opening Connection  
-                                                connection.Open();
-                            
-                                                // Executing the SQL query  
-                                                SqlDataReader sdr = cmd.ExecuteReader();
-                                                while (sdr.Read())
-                                                {
-                                                    Console.WriteLine(sdr["Name"] + ",  " + sdr["Email"] + ",  " + sdr["Mobile"]);
-                                                }
-                                            }
-                                        }
-                                        catch (Exception e)
-                                        {
-                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
-                                        }
-                                        Console.ReadKey();
-                                    }
+                                    Console.WriteLine(sdr["Name"] + ",  " + sdr["Email"] + ",  " + sdr["Mobile"]);
                                 }
                             }
+
+   - Best way to create SqlCommand object is given below. Here 'using' directive is not used.
+
+                            string sqlConnectString = "Data Source=(localdb)\\BookMyShowDB;Initial Catalog=BookMyShow;Integrated Security=True;";
+                            SqlConnection connection = new SqlConnection(sqlConnectString);
+                            connection.Open();
+
+                            string sqlSelect = "SELECT * FROM Movies WHERE MovieID=@MovieID";
+                            SqlCommand command = new SqlCommand(sqlSelect, connection);
                             
 
 
 - ExecuteNonQuery Method of ADO.NET SqlCommand Object in C#:
    - When you want to perform Insert, Update or Delete operations and want to return the number of rows affected by your query then you need to use the ExecuteNonQuery method of the SqlCommand object in C#.
-   - Let us understand this with an example. The following example performs an Insert, Update and Delete operations using the ExecuteNonQuery() method.
-
-                            using System;
-                            using System.Data.SqlClient;
-                            namespace AdoNetConsoleApplication
-                            {
-                                class Program
-                                {
-                                    static void Main(string[] args)
-                                    {
-                                        try
-                                        {
-                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
-                                            using (SqlConnection connection = new SqlConnection(ConString))
-                                            {
-                                            
-                                                SqlCommand cmd = new SqlCommand("insert into Student values (105, 'Ramesh', 'Ramesh@dotnettutorial.net', '1122334455')",
-                            
-                                                connection.Open();
-                                                int rowsAffected = cmd.ExecuteNonQuery();
-                                                Console.WriteLine("Inserted Rows = " + rowsAffected);
-                            
-                                                //Set to CommandText to the update query. We are reusing the command object, 
-                                                //instead of creating a new command object
-                                                cmd.CommandText = "update Student set Name = 'Ramesh Changed' where Id = 105";
-                                                rowsAffected = cmd.ExecuteNonQuery();
-                                                Console.WriteLine("Updated Rows = " + rowsAffected);
-                            
-                                                //Set to CommandText to the delete query. We are reusing the command object, 
-                                                //instead of creating a new command object
-                                                cmd.CommandText = "Delete from Student where Id = 105";
-                                               
-                                                rowsAffected = cmd.ExecuteNonQuery();
-                                                Console.WriteLine("Deleted Rows = " + rowsAffected);
-                                            }
-                                        }
-                                        catch (Exception e)
-                                        {
-                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
-                                        }
-                                        Console.ReadKey();
-                                    }
-                                }
-                            }
