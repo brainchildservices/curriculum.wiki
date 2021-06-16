@@ -16,17 +16,17 @@ The file names to be saved as dbo.Name.sql
 
 - Add more contents on ADO.NET  using SQL server:::::
 
-- Create(Add) Records to Facilitator Table in your Database
+- **Create(Add) Records to Facilitator Table in your Database**
    - Records adding in your ADD FACILITATOR UI should be added to your Database(under Facilitator Table).
    - ADO.NET SQL Commands and Statements for INSERT records have to be included in Codebehind page of Respective Razor page . This part of code is the essesntial section where Data is getting added from UI to DATABASE and viceversa.
 
-- Update(Edit) Records in Facilitator Table
+- **Update(Edit) Records in Facilitator Table**
    - Records editing in your EDIT FACILITATOR UI should be refelected in your Database(in Facilitator Table).
    - ADO.NET SQL Commands and Statements for UPDATE records have to be included in Codebehind page of Respective Razor page .
    - In this particular CodeBehind page of Edit Razor page, UI should show the Database content so that user can edit.
-       - for this purpose ADO.NET SQL Commands and Statements for SELECT records(READ records) should included in GET method of Edit page.
+       - for this purpose ADO.NET SQL Commands and Statements for **SELECT records(READ records)** should included in GET method of Edit page.
 
-- Delete Records from Database
+- **Delete Records from Database**
    - Records deleting in your DELETE FACILITATOR UI should be deleted from your Database(in Facilitator Table).
    - In Delete , code behind page Get method should contain codes to access Data of Deleting Facilitators details and to show them in particular UI.
    - And Post method should include ADO.NET SQL Commands and Statements to DELETE records from Database.
