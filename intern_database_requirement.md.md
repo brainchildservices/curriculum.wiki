@@ -104,6 +104,8 @@ Or you can Enter your SQL query to create a table as shown below
       PRIMARY KEY( one or more columns )
       );
 
+#
+
 ![image](https://user-images.githubusercontent.com/29180114/121878391-49c60700-cd29-11eb-88cd-b4b95bd0634a.png)
 
 - Creation Process to follow:
