@@ -56,6 +56,53 @@ https://dotnettutorials.net/lesson/ado-net-sqlcommand-class/
                                 }
                             }
 
+- Understanding the ADO.NET SqlCommand Object in C#:
+   - In our example, we are creating an instance of the SqlCommand by using the constructor which takes two parameters as shown in the below image. The first parameter is the command text that we want to execute, and the second parameter is the connection object which provides the database details on which the command is going to execute.
+
+![image](https://user-images.githubusercontent.com/29180114/122158795-da682880-ce8a-11eb-81cb-d79ec0605faa.png)
+
+   - You can also create the SqlCommand object using the parameterless constructor, and later you can specify the command text and connection using the CommandText and the Connection properties of the SqlCommand object as shown in the below example.
+
+                            using System;
+                            using System.Data.SqlClient;
+                            namespace AdoNetConsoleApplication
+                            {
+                                class Program
+                                {
+                                    static void Main(string[] args)
+                                    {
+                                        try
+                                        {
+                                            string ConString = "data source=.; database=StudentDB; integrated security=SSPI";
+                                            using (SqlConnection connection = new SqlConnection(ConString))
+                                            {
+                                                // Creating SqlCommand objcet 
+                                                SqlCommand cmd = new SqlCommand();
+                                                cmd.CommandText = "select * from student";
+                                                cmd.Connection = connection;
+                            
+                                                // Opening Connection  
+                                                connection.Open();
+                            
+                                                // Executing the SQL query  
+                                                SqlDataReader sdr = cmd.ExecuteReader();
+                                                while (sdr.Read())
+                                                {
+                                                    Console.WriteLine(sdr["Name"] + ",  " + sdr["Email"] + ",  " + sdr["Mobile"]);
+                                                }
+                                            }
+                                        }
+                                        catch (Exception e)
+                                        {
+                                            Console.WriteLine("OOPs, something went wrong.\n" + e);
+                                        }
+                                        Console.ReadKey();
+                                    }
+                                }
+                            }
+                            
+
+
 - ExecuteNonQuery Method of ADO.NET SqlCommand Object in C#:
    - When you want to perform Insert, Update or Delete operations and want to return the number of rows affected by your query then you need to use the ExecuteNonQuery method of the SqlCommand object in C#.
    - Let us understand this with an example. The following example performs an Insert, Update and Delete operations using the ExecuteNonQuery() method.
