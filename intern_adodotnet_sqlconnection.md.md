@@ -43,6 +43,8 @@ Once guy went to purchase an APARTMENT . To enter the premises, he has to pass t
 1. Then a manager came to help him to find his requirements. Because it’s not an easy task to go and visit all the apartments personally. So an expert came to sort thing out.
 1. Once he finished with this analysis he showed the perfect apartment as per the requirements.
 
+# 
+
 _**ConnectionOpen()**_
 
 In the above example as you can see the security came to check whether our guy is a genuine customer or not. Like that how our ConnectionOpen() is working, because whenever you give a connection string it always check whether the credential are matching or not.
@@ -53,6 +55,8 @@ As per the example our ConnectionString will come like this:
 
 as you can see once all the credential are have to match to open a connection with the database. because database contains sensitive data, like Name, Contact Details, etc.
 
+# 
+
 **_ConnectionClose()_**
 
 Closes the connection to the database. This is the preferred method of closing any open connection.
@@ -60,6 +64,8 @@ Closes the connection to the database. This is the preferred method of closing a
 an Error you Might See if you dont close the connection
 
 `System.InvalidOperationException: The connection was not closed. The connection's current state is open`
+
+#
 
 Major Properties of a Connection String:-
 
