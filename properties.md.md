@@ -164,8 +164,8 @@ Method: (1) Calling, (2) Messaging
 Body is string Field  
 Camera is a string write only property  
 Speaker is a string Property  
-Calling has no return value has one int parameter  
-Messaging has string return type and two input parameters string and int  
+Calling has no return value, has one int parameter and it prints the parameter number as "The call is being made to number- XXXXXXXXX"   
+Messaging has string return type and two input parameters string and int. The string parameter assigns its value to Camera. It then prints the name of the Speaker and Camera. The method then returns triple of the integer parameter.
 
 
 Reference: https://www.c-sharpcorner.com/blogs/why-we-use-properties-in-c-sharp1  
