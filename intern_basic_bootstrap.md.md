@@ -77,6 +77,24 @@ Find More Available breakpoints at [Bootstrap Breakpoints](https://getbootstrap.
 
 Containers are a fundamental building block of Bootstrap that contain, pad, and align your content within a given device or viewport.
 
+Containers are the most basic layout element in Bootstrap and are required when using our default grid system. Choose from a responsive, fixed-width container (meaning its max-width changes at each breakpoint) or fluid-width (meaning it’s 100% wide all the time).
+
+While containers can be nested, most layouts do not require a nested container.
+
+![image](https://user-images.githubusercontent.com/67912894/122379956-fe0f9980-cf84-11eb-90c8-3d2b55e94c45.png)
+
+     <div class="container">
+       <!-- Content here -->
+     </div>
+
+Use .container-fluid for a full width container, spanning the entire width of the viewport.
+
+![image](https://user-images.githubusercontent.com/67912894/122380112-2a2b1a80-cf85-11eb-8b11-a623d85381fa.png)
+
+     <div class="container-fluid">
+       ...
+     </div>
+
 ### How they work
 
 Containers are the most basic layout element in Bootstrap and are required when using our default grid system. Containers are used to contain, pad, and (sometimes) center the content within them. While containers can be nested, most layouts do not require a nested container.
@@ -238,5 +256,12 @@ Classes are used throughout, so your markup can be super flexible. Use `<ul>`s l
         <a class="nav-link" href="#">Link</a>
         <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
       </nav>
+
+## Footer
+
+The official Bootstrap documentation does not provide examples for footers, so we decided to provide Bootstrap footer example built using the containers, rows, and columns provided by the Bootstrap Web Framework. 
+
+Find the Footer [here](https://codepen.io/aviforever/pen/VjGGgp).
+
 
 To Learn More About Visit:- [Navs and tabs](https://getbootstrap.com/docs/5.0/components/navs-tabs/#available-styles)
