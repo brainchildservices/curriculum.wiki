@@ -137,24 +137,25 @@ Property1 : Vegetable is a string property
 Property2 :  Meats  is a write only property
 Method1 :  Washing  : Washing has string  return type that has one string parameter  
 Method2 : Cutting  : Cutting has int return type, Has two parameters string and int     
-In Main method,
-1. Assign value to room field. Print room field
-2. Assign value and print value of vegetable
-3. Assign value to Meats
-4. Print the result of method washing
-5. Print the result of method cutting
+In Main method,  
+1. Assign value to room field. Print room field  
+2. Assign value and print value of vegetable  
+3. Assign value to Meats  
+4. Print the result of method washing  
+5. Print the result of method cutting  
 
 Q5: ClassName: Company  
-Field: Owner  
-Property1: Client  
-Property2: Buyer  
-Method1: Designing  
-Method2: Development  
-Owner is string field  
-Client is string property  
-Buyer is an int read only property  
-Designing has string return type, two parameters 2 strings  
-Development has int return type has two parameters int and string   
+Field: Owner: Owner is string field. Declare and assign value
+Property1: Client :   Client is string property   
+Property2: Buyer  : Buyer is an int read only property   
+Method1: Designing  : Designing has string return type, two parameters 2 strings. The return includes the name of Owner and Client  
+Method2: Development: Development has int return type has two parameters int and string   
+In Main method,  
+1. Print field Owner 
+2. Assign value and print value of Client  
+3. Assign value to Buyer  
+4. Print the result of method Designing  
+5. Print the result of method Development  
 
 Q6: ClassName: Mobile  
 Field :  Body  
