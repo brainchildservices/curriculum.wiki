@@ -257,6 +257,48 @@ Classes are used throughout, so your markup can be super flexible. Use `<ul>`s l
         <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
       </nav>
 
+## Buttons
+
+Bootstrap includes several predefined button styles, each serving its own semantic purpose, with a few extras thrown in for more control.
+
+![image](https://user-images.githubusercontent.com/67912894/122390625-d671fe80-cf8f-11eb-9bae-3145fdcc9b0e.png)
+
+     <button type="button" class="btn btn-primary">Primary</button>
+     <button type="button" class="btn btn-secondary">Secondary</button>
+     <button type="button" class="btn btn-success">Success</button>
+     <button type="button" class="btn btn-danger">Danger</button>
+     <button type="button" class="btn btn-warning">Warning</button>
+     <button type="button" class="btn btn-info">Info</button>
+     <button type="button" class="btn btn-light">Light</button>
+     <button type="button" class="btn btn-dark">Dark</button>
+
+<button type="button" class="btn btn-link">Link</button>
+
+For more [Visit](https://getbootstrap.com/docs/4.0/components/buttons/#button-tags)
+
+## Cards
+
+A card is a flexible and extensible content container. It includes options for headers and footers, a wide variety of content, contextual background colors, and powerful display options.
+
+Cards are built with as little markup and styles as possible, but still manage to deliver a ton of control and customization. Built with flexbox, they offer easy alignment and mix well with other Bootstrap components. They have no margin by default, so use spacing utilities as needed.
+
+Below is an example of a basic card with mixed content and a fixed width. Cards have no fixed width to start, so they’ll naturally fill the full width of its parent element. This is easily customized with our various sizing options.
+
+![image](https://user-images.githubusercontent.com/67912894/122391419-9cedc300-cf90-11eb-82c1-9094d7ca8816.png)
+
+     <div class="card" style="width: 18rem;">
+       <img class="card-img-top" src="..." alt="Card image cap">
+       <div class="card-body">
+         <h5 class="card-title">Card title</h5>
+         <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+         <a href="#" class="btn btn-primary">Go somewhere</a>
+       </div>
+     </div>
+
+For More Visit [Bootstrap Cards ](https://getbootstrap.com/docs/4.0/components/card/)
+
+
+
 ## Footer
 
 The official Bootstrap documentation does not provide examples for footers, so we decided to provide Bootstrap footer example built using the containers, rows, and columns provided by the Bootstrap Web Framework. 
