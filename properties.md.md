@@ -166,6 +166,11 @@ Camera is a string write only property
 Speaker is a string Property  
 Calling has no return value, has one int parameter and it prints the parameter number as "The call is being made to number- XXXXXXXXX"   
 Messaging has string return type and two input parameters string and int. The string parameter assigns its value to Camera. It then prints the name of the Speaker and Camera. The method then returns triple of the integer parameter.
+In Main method:  
+1. Assign value to Camera
+2. Read value of Speaker
+3. Call the method calling
+4. Call the method Messaging
 
 
 Reference: https://www.c-sharpcorner.com/blogs/why-we-use-properties-in-c-sharp1  
