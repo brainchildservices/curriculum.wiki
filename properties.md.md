@@ -165,7 +165,7 @@ Body is string Field
 Camera is a string write only property  
 Speaker is a string Property  
 Calling has no return value, has one int parameter and it prints the parameter number as "The call is being made to number- XXXXXXXXX"   
-Messaging has string return type and two input parameters string and int. The string parameter assigns its value to Camera. It then prints the name of the Speaker and Camera. The method then returns triple of the integer parameter.
+Messaging has int return type and two input parameters string and int. The string parameter assigns its value to Camera. It then prints the name of the Speaker and Camera. The method then returns triple of the integer parameter.
 In Main method:  
 1. Assign value to Camera
 2. Read value of Speaker
