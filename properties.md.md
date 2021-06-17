@@ -136,10 +136,9 @@ Field : Room  : string field
 Property1 : Vegetable is a string property
 Property2 :  Meats  is a write only property
 Method1 :  Washing  : Washing has string  return type that has one string parameter  
-Method2 : Cutting  : Cutting has int return type, Has two parameters string and int  
-Room is a Vegetable is a string property   
+Method2 : Cutting  : Cutting has int return type, Has two parameters string and int     
 In Main method,
-1. Assign value to room field
+1. Assign value to room field. Print room field
 2. Assign value and print value of vegetable
 3. Assign value to Meats
 4. Print the result of method washing
