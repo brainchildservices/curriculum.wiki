@@ -145,13 +145,13 @@ In Main method,
 5. Print the result of method cutting  
 
 Q5: ClassName: Company  
-Field: Owner: Owner is string field. Declare and assign value
+Field: Owner: Owner is string field. Declare and assign value  
 Property1: Client :   Client is string property   
 Property2: Buyer  : Buyer is an int read only property   
 Method1: Designing  : Designing has string return type, two parameters 2 strings. The return includes the name of Owner and Client  
 Method2: Development: Development has int return type has two parameters int and string   
 In Main method,  
-1. Print field Owner 
+1. Print field Owner  
 2. Assign value and print value of Client  
 3. Assign value to Buyer  
 4. Print the result of method Designing  
