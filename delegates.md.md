@@ -35,24 +35,39 @@ A delegate is a class that encapsulates a method signature.
 **2. Set a target method**   
 In this stage, we create an instance of the delegate declared in step 1 and we pass the name of the target method as parameter to the constructor.
 This is similar to creating an instance of a class. But here we have to pass a method as the constructor parameter. The method passed must have the same signature as the signature of the delegate.  
-xample1:  
+The instance of a class is called an object, while instance of a delegate is called a delegate itself.  
+Example1:  
 https://dotnetfiddle.net/J76PTe  
 Example2: 
 https://dotnetfiddle.net/qaMg2k  
 Example3:  
 https://dotnetfiddle.net/iTlajB
 
-// Delegates declared outside the class  
+**3. Invoke a delegate** 
+In the third step, we call the target method. The target method can be invoked in 2 ways:
+1. Using the () operator or  
+2. Using the Invoke() method
+Example1:  
+https://dotnetfiddle.net/DIitNI  
+Example2: 
+https://dotnetfiddle.net/vyS0VR    
+Example3:  
+https://dotnetfiddle.net/PaUx2M  
+
+
+Most often Delegates are declared outside the classes just under the namespace/
+
+// Delegates declared outside the class, ie under the namespace  
 https://dotnetfiddle.net/1dMgvs  
 
 //When delegate is declared in the class where it is called  
 https://dotnetfiddle.net/PwOl5s  
 
-// Delegates declared inside the class where the methods exist
-https://dotnetfiddle.net/EyKJLW  
 
 
 References:  
 https://www.c-sharpcorner.com/UploadFile/puranindia/C-Sharp-net-delegates-and-events/  
 https://www.geeksforgeeks.org/c-sharp-delegates/  
 https://www.tutorialsteacher.com/csharp/csharp-delegates  
+https://www.youtube.com/watch?v=D8PyJyI4kb4  
+https://www.youtube.com/watch?v=ifbYA8hyvjc  
