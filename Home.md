@@ -260,7 +260,6 @@ We have Following different streams
     * [Async functions](classes.md#async-functions)
 * [Delegates](delegates.md)
     * [Delegate declarations](delegates.md#delegate-declarations)
-    * [Delegate compatibility](delegates.md#delegate-compatibility)
     * [Delegate instantiation](delegates.md#delegate-instantiation)
     * [Delegate invocation](delegates.md#delegate-invocation)
 * [Structs](structs.md)
