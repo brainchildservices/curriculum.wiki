@@ -4,4 +4,4 @@
        - The .NET CLI.
        - .NET libraries and runtime.
        - The dotnet driver.
-   - To learn how to install the .NET SDK, see [Install .NET Core](https://dotnet.microsoft.com/download).
+   - To learn how to install the .NET SDK, see [https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/install).
