@@ -68,6 +68,17 @@ https://dotnetfiddle.net/PwOl5s
 1. Type safety during method calls
 2. Helps with encapsulation of methods
 
+**SOME FACTS ABOUT DELEGATES**
+1. Delegates are reference type but instead of referencing objects it reference methods.
+2. Delegates have no method body.
+3. Delegates are type-safe, object-oriented and secure.
+4. A Delegate is a function pointer that allows you to reference a method.
+5. Delegates encapsulate methods.
+6. A Function that is added to delegates must have same return type and same signature as delegate.  
+
+**EXERCICES**  
+
+
 
 References:  
 https://www.c-sharpcorner.com/UploadFile/puranindia/C-Sharp-net-delegates-and-events/  
