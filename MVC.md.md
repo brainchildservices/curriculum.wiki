@@ -10,3 +10,12 @@ The three parts of the MVC software-design pattern can be described as follows:
 
 
 ![image](https://user-images.githubusercontent.com/67912894/122546898-0df2b080-d04d-11eb-9adb-70d1ca4c3581.png)
+
+Advantages Of Using MVC Framework
+
+1. Faster Development Process
+2. Ability To Provide Multiple Views
+3. Support For Asynchronous Technique
+4. The Modification Does Not Affect The Entire Model
+5. MVC Model Returns The Data Without Formatting
+6. SEO Friendly Development Platform
