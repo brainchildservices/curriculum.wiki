@@ -57,12 +57,16 @@ https://dotnetfiddle.net/PaUx2M
 
 Most often Delegates are declared outside the classes just under the namespace/
 
-// Delegates declared outside the class, ie under the namespace  
+**// Delegates declared outside the class, ie under the namespace**  
 https://dotnetfiddle.net/1dMgvs  
 
-//When delegate is declared in the class where it is called  
+**//When delegate is declared in the class where it is called**  
+In this case 
 https://dotnetfiddle.net/PwOl5s  
 
+**Uses of Delegates:**  
+1. Type safety during method calls
+2. Helps with encapsulation of methods
 
 
 References:  
