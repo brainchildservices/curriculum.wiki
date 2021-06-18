@@ -56,3 +56,6 @@ Open Pages/Index.cshtml and modify and save the page with the following highligh
 Open Pages/Index.cshtml and modify and save the page with the following highlighted markup:
 
 Browse to https://localhost:5001, refresh the page, and verify the changes are displayed.
+
+- **TASK TO DO**
+   - Add another webpage to your latest created webapp, where a simple self intro of yourself can be shown. (Include your image).
