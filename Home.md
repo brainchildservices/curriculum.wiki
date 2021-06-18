@@ -380,7 +380,7 @@ We have Following different streams
    - [Add sql commands and test your Database connection.](intern_sql_command_test_database.md)
    - [Make sql commands for CRUD application of Facilitator, Learner, Course and Course contents respectively.](intern_CRUD_sql_command.md)
 
-- [ASP.NET MVC](internship_frontend.md)
+- [ASP.NET MVC](ASP.NETMVC.md)
    - [What is ASP.net MVC?](MVC.md)
    - [ASP.NET MVC Architecture](MVCArchitecture.md)
      - [MODEL](MVC-MODEL.md)
@@ -399,6 +399,12 @@ We have Following different streams
      - [Strongly typed views](StronglyTypedViewsMVC.md)
      - [Tag Helpers](TagHelpersMVC.md)
      - [View Components](ViewComponentsMVC.md)
+   - [Create ASP.NET MVC Application ](MVCApplication.md)
+   - [Add a controller](ADDController.md)
+   - [Add a view](ADDView.md)
+   - [Add a data model class](ADDDataModel.md)
+   - [Work with a database](DatabaseMVC.md)
+   - [Controller Methods and Views in ASP.NET Core](ActionMethods.md)
 
 * [Internship Project Rework Task List](ProjectReworkTaskList.md)  
     * [BookMyshow Project Specification & Task List](BookMyshowTaskList.md)  
