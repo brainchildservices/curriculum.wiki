@@ -369,6 +369,7 @@ We have Following different streams
    - [HTML Basics](intern_basic_html.md)
    - [CSS Basics](intern_basic_css.md)
    - [Bootstrap Basics](intern_basic_bootstrap.md)
+   - [High Level Plan for Learning Portal Onepage UI](intern_onepage_ui_learn_portal.md)
    - [deal with your website files](intern_order_website_files.md)
    - [what will your website look like](intern_simple_website.md)
    - [how to start with a simple ASP.NET Core  Webapp](aspdotnet_webapp.md) 
