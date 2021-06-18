@@ -76,9 +76,6 @@ https://dotnetfiddle.net/PwOl5s
 5. Delegates encapsulate methods.
 6. A Function that is added to delegates must have same return type and same signature as delegate.  
 
-**EXERCICES**  
-
-
 
 References:  
 https://www.c-sharpcorner.com/UploadFile/puranindia/C-Sharp-net-delegates-and-events/  
