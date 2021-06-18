@@ -383,14 +383,10 @@ We have Following different streams
 
 - [ASP.NET MVC](internship_frontend.md)
    - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
-   - [ASP.NET MVC Architecture](MVCArchitecture.md)
+      - [MODEL](MVC-MODEL.md)
+      - [VIEW](MVC-VIEW.md)
+      - [CONTROLLER](MVC-CONTROLLER.md)
+
 
 * [Internsip Project Rework Task List](ProjectReworkTaskList.md)  
     * [BookMyshow Project Specification & Task List](BookMyshowTaskList.md)  
