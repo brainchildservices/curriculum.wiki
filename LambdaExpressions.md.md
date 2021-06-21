@@ -5,6 +5,10 @@ The difference that in Lambda expressions you don’t need to specify the type o
 
 The **‘=>’** is the lambda operator which is used in all lambda expressions.  
 The Lambda expression is divided into two parts, the left side is the input and the right is the expression.  
+A lambda expression can be of any of the following two forms:  
+1. Expression lambda: Expression lambda that has an expression as its body  
+2. Statement lambda: Statement lambda that has a statement block as its body:  
+![image](https://user-images.githubusercontent.com/46965212/122762139-9e81f880-d2ba-11eb-8f73-828755cb14af.png)  
 
 **Example1:**  
 1. Method call using delegate:(C# 1)  
