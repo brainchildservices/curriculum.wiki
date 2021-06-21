@@ -249,6 +249,7 @@ We have Following different streams
     * [Using Objects as Parameters & Return type in C#](ObjectsAsParameters.md)
     * [this keyword](thisKeyword.md)
     * [Indexers](Indexers.md)
+    * [Anonymous Methods](AnonymousMethods.md)
     * [Partial types](classes.md#partial-types)
     * [Constants](classes.md#constants)
     * [Events](classes.md#events)
