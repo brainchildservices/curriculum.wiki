@@ -1,3 +1,5 @@
+- Recheck on 
+   - [ASP.NET MVC ARCHITECTURE](https://github.com/brainchildservices/curriculum/wiki/MVCArchitecture.md)
 - Controller: Controller interacts among Models and Views.
    - Now let's add a controller to your project.
 ![image](https://user-images.githubusercontent.com/29180114/122749309-d08b5e80-d2aa-11eb-933b-711aeb71e328.png)
