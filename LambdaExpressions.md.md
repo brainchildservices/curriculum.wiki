@@ -6,11 +6,6 @@ The difference that in Lambda expressions you don’t need to specify the type o
 The **‘=>’** is the lambda operator which is used in all lambda expressions.  
 The Lambda expression is divided into two parts, the left side is the input and the right is the expression.  
 
-References:  
-https://www.youtube.com/watch?v=KHNx349xZ1o  
-https://www.geeksforgeeks.org/lambda-expressions-in-c-sharp/  
-https://itnext.io/delegates-anonymous-methods-and-lambda-expressions-5ea4e56bbd05  
-
 **Example1:**  
 1. Method call using delegate:(C# 1)  
 https://dotnetfiddle.net/OqhxwX  
@@ -34,3 +29,43 @@ https://dotnetfiddle.net/c0gxB9
 3. Using lambda expression  
 https://dotnetfiddle.net/zNQv1E  
 
+**Lambda expression makes the code look smaller. We don't have to specify the input parameter type, the return type, access modifier etc. Compiler takes care of all that.**  
+
+A Lambda expression must be assigned to a delegate.  
+This can be done in one of two ways. We can use one of the built-in .NET delegates or provide our own local method.  
+
+1. Make a custom delegate and assigning the Lambda expression to it  
+https://dotnetfiddle.net/TPPsKc  
+
+2. Using Func generic delegate:  
+Func is a generic delegate. It has **zero or more** input parameters and **one** out parameter. The last parameter is considered as an out parameter.  
+Examples: 
+* Func<int, int, int> : Means the method has 2 integer input parameters and int return type  
+* Func<string, string, int> : Means the method has 2 string input parameters and int return type  
+* Func<int, long, string> : Means the method has one int and one long input parameters and string return type  
+* Func<int, int> : Means the method has one int and int return type   
+* Func<int> : Means the method has no input parameters and int return type  
+
+https://dotnetfiddle.net/v2iPy9  
+
+3. Using Func generic delegate:  
+An Action type delegate is the same as Func delegate except that the Action delegate doesn't return a value. In other words, an Action delegate can be used with a method that has a void return type.  
+* Action<int, int> : Means the method has 2 integer input parameters and void return type  
+* Action<string, string> : Means the method has 2 string input parameters and void return type  
+* Action<int, long> : Means the method has one int and one long input parameters and void return type  
+* Action<int> : Means the method has one int and void return type   
+* Action<> : Means the method has no input parameters and void return type  
+
+https://dotnetfiddle.net/TpQFI8  
+
+4. Local delegate method:  
+
+
+
+References:  
+https://www.youtube.com/watch?v=KHNx349xZ1o  
+https://www.geeksforgeeks.org/lambda-expressions-in-c-sharp/  
+https://itnext.io/delegates-anonymous-methods-and-lambda-expressions-5ea4e56bbd05  
+https://www.koderhq.com/tutorial/csharp/lambda/  
+https://www.tutorialsteacher.com/csharp/csharp-func-delegate  
+https://www.tutorialsteacher.com/csharp/csharp-action-delegate  
