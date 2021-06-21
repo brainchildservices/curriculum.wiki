@@ -4,6 +4,7 @@ Anonymous methods are unnamed methods in a code that can be defined using the de
 They only require a body and not a name or a return type.  
 Anonymous methods allow users to write inline codes rather than explicit methods. 
 Anonymous methods are used when the method body is very small and should not be used with unsafe codes.  
+Anonymous methods helps us with not having to look around for the implementation of the code.  
 
 **Example 1:**  
 A normal process to create a delegate for a method and invoking it:  
