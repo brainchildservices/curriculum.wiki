@@ -64,6 +64,9 @@ https://dotnetfiddle.net/1dMgvs
 In this case 
 https://dotnetfiddle.net/PwOl5s  
 
+**Passing a Delegate to a method**  
+https://dotnetfiddle.net/KZDcFZ  
+
 **Uses of Delegates:**  
 1. Type safety during method calls
 2. Helps with encapsulation of methods
