@@ -43,6 +43,7 @@ https://dotnetfiddle.net/TPPsKc
 
 2. Using Func generic delegate:  
 Func is a generic delegate. It has **zero or more** input parameters and **one** out parameter. The last parameter is considered as an out parameter.  
+![image](https://user-images.githubusercontent.com/46965212/122761202-98d7e300-d2b9-11eb-8def-c14d9baa8164.png)  
 Examples: 
 * Func<int, int, int> : Means the method has 2 integer input parameters and int return type  
 * Func<string, string, int> : Means the method has 2 string input parameters and int return type  
@@ -52,9 +53,8 @@ Examples:
 
 https://dotnetfiddle.net/v2iPy9  
 
-3. Using Func generic delegate:  
+3. Using Action generic delegate:  
 An Action type delegate is the same as Func delegate except that the Action delegate doesn't return a value. In other words, an Action delegate can be used with a method that has a void return type.  
-![image](https://user-images.githubusercontent.com/46965212/122761202-98d7e300-d2b9-11eb-8def-c14d9baa8164.png)  
 * Action<int, int> : Means the method has 2 integer input parameters and void return type  
 * Action<string, string> : Means the method has 2 string input parameters and void return type  
 * Action<int, long> : Means the method has one int and one long input parameters and void return type  
