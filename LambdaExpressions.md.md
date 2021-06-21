@@ -72,6 +72,39 @@ https://dotnetfiddle.net/CBncXz
 Example 1:With void return type  
 https://dotnetfiddle.net/wyoByN  
 
+**Exercise:**  
+1. Write a instance(non-static) function that takes 3 input parameters and returns the product of it.  
+Create (i) Call the method directly in the Main method 
+(ii) Call the method using custom delegate in Main method
+(iii) Use the method anonymously in Main Method
+(iv) Use custom delegate and assign to lambda expression
+(v) Use Func delegate and assign to lambda expression
+(vi) Use local delegate
+
+2. Write a static function Square which takes one parameter and returns the square of the parameter  
+Create (i) Call the method directly in the Main method 
+(ii) Call the method using custom delegate in Main method
+(iii) Use the method anonymously in Main Method
+(iv) Use custom delegate and assign to lambda expression
+(v) Use Func delegate and assign to lambda expression
+(vi) Use local delegate
+
+3. Write an instance function Person which takes two parameter, one string(name) and other int(age). The function returns void
+Create (i) Call the method directly in the Main method 
+(ii) Call the method using custom delegate in Main method
+(iii) Use the method anonymously in Main Method
+(iv) Use custom delegate and assign to lambda expression
+(v) Use Action delegate and assign to lambda expression
+(vi) Use local delegate
+
+4. Write an instance function ToUpper which takes 1 string parameter. The function prints the string in UpperCase. The function returns void
+Create (i) Call the method directly in the Main method 
+(ii) Call the method using custom delegate in Main method
+(iii) Use the method anonymously in Main Method
+(iv) Use custom delegate and assign to lambda expression
+(v) Use Action delegate and assign to lambda expression
+(vi) Use local delegate
+
 References:  
 https://www.youtube.com/watch?v=KHNx349xZ1o  
 https://www.geeksforgeeks.org/lambda-expressions-in-c-sharp/  
