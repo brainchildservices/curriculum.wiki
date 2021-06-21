@@ -16,8 +16,8 @@ https://dotnetfiddle.net/OqhxwX
 
 Now if we are using Anonymous method:
 Step1: Create a delegate  
-Step2: Create Delegate instance. Here is where we would see the difference. The instance is created using the **delegate keyword**. The parameter is specified in parenthesis with the **method body inside** curly braces. There is **semicolon **after the curly braces of the method body.
-Step3: Invoke the delegate  
+Step2: Create Delegate instance. Here is where we would see the difference. The instance is created using the **delegate keyword**. The parameter is specified in parenthesis with the **method body inside** curly braces. There is **semicolon **after the curly braces of the method body.  
+Step3: Invoke the delegate   
 https://dotnetfiddle.net/AMKdi1  
 
 **Example2:**  
