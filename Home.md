@@ -397,6 +397,7 @@ We have Following different streams
      - [Dependency injection](DependencyinjectionMVC.md)
      - [Testability](TestabilityMVC.md)
    - [Create ASP.NET MVC Application ](MVCApplication.md)
+   - [Create ASP.NET MVC Application (using Visual Studio)](MVCApplication_visaulstudio.md)
    - [Add a controller](ADDController.md)
    - [Add a view](ADDView.md)
    - [Add a data model class](ADDDataModel.md)
