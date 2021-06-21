@@ -26,10 +26,33 @@ https://dotnetfiddle.net/bzNROk
 Using anonymous method  
 https://dotnetfiddle.net/c0gxB9  
 
+**StopWatch:**  
+Stop watch comes under System.Diagnostics namespace  
+We can use it to count the time for the completion of an operation.  
+Create an instance of Stopwatch, reset the stop watch, start the stop watch and then stop it. We can use the methods of stop watch to find the elapsed times.  
+https://dotnetfiddle.net/Hx6Q0P  
 
+**Analysing the performance of Anonymous methods:**  
+_Case1: Without using Anonymous Method:_   
+We have a Add method which adds two numbers and we have a delegate for it that gets called in the Main method once.  
+https://dotnetfiddle.net/NKzanL  
+Now we are going to loop through creating delegate instance and invoking 5000000 times.  
+https://dotnetfiddle.net/icbLAv  
+We are going to use the stopwatch to find the time elapsed  
+https://dotnetfiddle.net/Uaz2Vj  
+
+_Case2: Using Anonymous Method:_   
+Creating anonuymouse method that adds two numbers and saves it to another variable  
+https://dotnetfiddle.net/IF9bh4  
+Now we are going to loop through creating anonymous method and invoking 5000000 times.  
+https://dotnetfiddle.net/iNngwN  
+We are going to use the stopwatch to find the time elapsed  
+https://dotnetfiddle.net/c9uaXc  
+
+Comparing Case1 and Case2, we could see that time taken with anonymous method is very less than the case where we didn'tuse anonymous method.  
  
 References:  
 https://www.c-sharpcorner.com/article/anonymous-methods-in-c-sharp/  
 https://www.knowledgehut.com/tutorials/csharp/csharp-anonymous-methods  
-
+https://www.youtube.com/watch?v=OxFdbsbY3to  
 
