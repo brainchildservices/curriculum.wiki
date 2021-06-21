@@ -50,6 +50,7 @@ https://dotnetfiddle.net/v2iPy9
 
 3. Using Func generic delegate:  
 An Action type delegate is the same as Func delegate except that the Action delegate doesn't return a value. In other words, an Action delegate can be used with a method that has a void return type.  
+![image](https://user-images.githubusercontent.com/46965212/122761202-98d7e300-d2b9-11eb-8def-c14d9baa8164.png)  
 * Action<int, int> : Means the method has 2 integer input parameters and void return type  
 * Action<string, string> : Means the method has 2 string input parameters and void return type  
 * Action<int, long> : Means the method has one int and one long input parameters and void return type  
@@ -59,8 +60,13 @@ An Action type delegate is the same as Func delegate except that the Action dele
 https://dotnetfiddle.net/TpQFI8  
 
 4. Local delegate method:  
-
-
+In this case, there is no need to declare a custom delegate. But we would need to specify the return type and type of the parameter inputs.  
+It is similar to creating a method, except that there are no curly braces and the start of curly braces is replaced by => operator. And no return  
+Use .NET5 on dotnet fiddle.  
+Example 1:With return type  
+https://dotnetfiddle.net/CBncXz  
+Example 1:With void return type  
+https://dotnetfiddle.net/wyoByN  
 
 References:  
 https://www.youtube.com/watch?v=KHNx349xZ1o  
