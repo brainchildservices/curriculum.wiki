@@ -92,3 +92,6 @@ We will get the following advantages when we use strongly typed view in ASP.NET 
 * If we misspell the property name, then it comes to know at compile time rather than at runtime.
 
 In our example, we are still using `ViewBag` to pass the Header from Controller to the View. Then the question that comes to your mind is how we will pass the Header to a strongly typed view without using `ViewBag`. Well, we can do this by using the View Model in ASP.NET MVC application.
+
+
+Ref:- https://dotnettutorials.net/lesson/strongly-typed-view-asp-net-mvc/
