@@ -7,16 +7,16 @@ Anonymous methods are used when the method body is very small and should not be 
 Anonymous methods helps us with not having to look around for the implementation of the code.  
 
 **Example 1:**  
-A normal process to create a delegate for a method and invoking it:  
+* A normal process to create a delegate for a method and invoking it:  
 Step1: Create a method  
 Step2: Create a delegate  
 Step3: Create Delegate instance  
 Step4: Invoke the delegate  
 https://dotnetfiddle.net/OqhxwX  
 
-Now if we are using Anonymous method:
+* Now if we are using Anonymous method:  
 Step1: Create a delegate  
-Step2: Create Delegate instance. Here is where we would see the difference. The instance is created using the **delegate keyword**. The parameter is specified in parenthesis with the **method body inside** curly braces. There is **semicolon **after the curly braces of the method body.  
+Step2: Create Delegate instance. Here is where we would see the difference. The instance is created using the **delegate keyword**. The parameter is specified in parenthesis with the **method body inside** curly braces. There is **semicolon ;**after the curly braces of the method body.  
 Step3: Invoke the delegate   
 https://dotnetfiddle.net/AMKdi1  
 
