@@ -140,3 +140,5 @@ If view is not found at the desired location, the system will throw an exception
 **Summary**
 
 View Component is an important feature of ASP.NET Core. It is very similar to the Partial View. In this article, we learned how to use View Component in ASP.NET Core.
+
+Ref:- https://www.c-sharpcorner.com/article/working-with-view-components-in-asp-net-core-mvc/
