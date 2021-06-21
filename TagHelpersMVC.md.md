@@ -68,3 +68,5 @@ As mentioned previously, adding the `@addTagHelper` directive to the _Views/_Vie
 ### @removeTagHelper removes Tag Helpers
 
 The `@removeTagHelper` has the same two parameters as `@addTagHelper`, and it removes a Tag Helper that was previously added. For example, `@removeTagHelper` applied to a specific view removes the specified Tag Helper from the view. Using `@removeTagHelper` in a _Views/Folder/_ViewImports.cshtml_ file removes the specified Tag Helper from all of the views in Folder.
+
+Ref:- https://docs.microsoft.com/en-us/aspnet/core/mvc/views/tag-helpers/intro?view=aspnetcore-5.0
