@@ -86,3 +86,4 @@ https://www.geeksforgeeks.org/c-sharp-delegates/
 https://www.tutorialsteacher.com/csharp/csharp-delegates  
 https://www.youtube.com/watch?v=D8PyJyI4kb4  
 https://www.youtube.com/watch?v=ifbYA8hyvjc  
+https://www.codesdope.com/course/c-sharp-delegate/  
