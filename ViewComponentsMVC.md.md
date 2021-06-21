@@ -15,7 +15,7 @@ A View Component class can be created in the following ways.
 * Decorating a class with `ViewComponent` attribute or attribute that derived from `ViewComponent` attribute
 * Creating class with suffix `ViewComponent` (same as Controller class)
 
-**_Note:-A Plain Old CLR Objects (POCO) is a class, which doesn't depend on any framework-specific base class. It is like any other normal .NET class. Due to this, they are called Plain Old CLR Objects._**
+**_Note:-A Plain Old CLR Objects (POCO) is a class, which doesn't depend on any framework-specific base class. It is like any other normal .NET class. Due to this, they are called Plain Old CLR(Common Language Infrastructure) Objects._**
 
 Same as Controller class, View Component class must be non-abstract, public, and non-nested. This class fully supports constructor dependency injection. It does not take part in the Controller lifecycle so that we cannot use filters in the view component.
 
