@@ -36,8 +36,27 @@ With the above changes in place, now run the application and you should get the 
 
 ![image](https://user-images.githubusercontent.com/67912894/122873996-19492300-d350-11eb-884c-476b6d40d825.png)
 
-## In VS Code 
-
-Right click on the `Views` folder then click on new file 
-
 Ref:- https://dotnettutorials.net/lesson/views-asp-net-core-mvc/
+
+## Creating a View in VS Code 
+
+Right click on the `Views` folder then click on new file, as shown below.
+
+![image](https://user-images.githubusercontent.com/67912894/122904486-05141e80-d36e-11eb-8cd8-88a5158bf4eb.png)
+
+Then Enter the FileName  with .cshtml as the file format.
+
+![image](https://user-images.githubusercontent.com/67912894/122905464-df3b4980-d36e-11eb-8b02-49c430a41159.png)
+
+and the copy paste the below code
+
+     @{
+         ViewData["Title"] = "Home Page";
+     }
+
+     <div class="text-center">
+         <h1 class="display-4">Welcome</h1>
+         <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+     </div>
+
+
