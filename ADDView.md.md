@@ -35,3 +35,5 @@ Now open Index.cshtml file and then copy and paste the following code in it.
 With the above changes in place, now run the application and you should get the output as expected as shown in the below image.
 
 ![image](https://user-images.githubusercontent.com/67912894/122873996-19492300-d350-11eb-884c-476b6d40d825.png)
+
+Ref:- https://dotnettutorials.net/lesson/views-asp-net-core-mvc/
