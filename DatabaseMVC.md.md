@@ -1,49 +1,49 @@
 # Working With Database
 
-The `RazorPagesMovieContext` object handles the task of connecting to the database and mapping Movie objects to database records. The database context is registered with the Dependency Injection container in the `ConfigureServices` method in `Startup.cs`:
+Data access is an important part of almost any software application. ASP.NET Core supports a variety of data access options, including Entity Framework Core (and Entity Framework 6 as well), and can work with any .NET data access framework. The choice of which data access framework to use depends on the application's needs. Abstracting these choices from the ApplicationCore and UI projects, and encapsulating implementation details in Infrastructure, helps to produce loosely coupled, testable software.
 
-     public void ConfigureServices(IServiceCollection services)
+## Entity Framework Core (for relational databases)
+
+If you're writing a new ASP.NET Core application that needs to work with relational data, then Entity Framework Core (EF Core) is the recommended way for your application to access its data. EF Core is an object-relational mapper (O/RM) that enables .NET developers to persist objects to and from a data source. It eliminates the need for most of the data access code developers would typically need to write. Like ASP.NET Core, EF Core has been rewritten from the ground up to support modular cross-platform applications. You add it to your application as a NuGet package, configure it in Startup, and request it through dependency injection wherever you need it
+
+To use EF Core with a SQL Server database, run the following dotnet CLI command:
+
+`dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
+
+To add support for an InMemory data source, for testing:
+
+`dotnet add package Microsoft.EntityFrameworkCore.InMemory`
+
+To work with EF Core, you need a subclass of DbContext. This class holds properties representing collections of the entities your application will work with. The eShopOnWeb sample includes a CatalogContext with collections for items, brands, and types:
+
+     public class CatalogContext : DbContext
      {
-         services.AddRazorPages();
+         public CatalogContext(DbContextOptions<CatalogContext> options) : base(options)
+         {
 
-         services.AddDbContext<RazorPagesMovieContext>(options =>
-           options.UseSqlServer(Configuration.GetConnectionString("RazorPagesMovieContext")));
-     }
-
-The ASP.NET Core Configuration system reads the `ConnectionString` key. For local development, configuration gets the connection string from the `appsettings.json` file.
-
-     {
-       "Logging": {
-         "LogLevel": {
-           "Default": "Information",
-           "Microsoft": "Warning",
-           "Microsoft.Hosting.Lifetime": "Information"
          }
-       },
-       "AllowedHosts": "*",
-       "ConnectionStrings": {
-         "RazorPagesMovieContext": "Server=(localdb)\\mssqllocaldb;Database=RazorPagesMovieContext-bc;Trusted_Connection=True;MultipleActiveResultSets=true"
-       }
+
+         public DbSet<CatalogItem> CatalogItems { get; set; }
+
+         public DbSet<CatalogBrand> CatalogBrands { get; set; }
+
+         public DbSet<CatalogType> CatalogTypes { get; set; }
      }
 
-in the connection string update the connection string of your database. 
+Your DbContext must have a constructor that accepts DbContextOptions and pass this argument to the base DbContext constructor. If you have only one DbContext in your application, you can pass an instance of DbContextOptions, but if you have more than one you must use the generic DbContextOptions<T> type, passing in your DbContext type as the generic parameter.
 
-       "ConnectionStrings": {
-         "RazorPagesMovieContext": "Server=(localdb)\\mssqllocaldb;Database=RazorPagesMovieContext-bc;Trusted_Connection=True;MultipleActiveResultSets=true"
+## Configuring EF Core
 
-to get `ConnectionStrings` go to visual studio or SQL or whichever browser you are using, and in the database properties table, you can see the _Connection String_ Property
+In your ASP.NET Core application, you'll typically configure EF Core in your ConfigureServices method. EF Core uses a DbContextOptionsBuilder, which supports several helpful extension methods to streamline its configuration. To configure CatalogContext to use a SQL Server database with a connection string defined in Configuration, you would add the following code to ConfigureServices:
 
-![image](https://user-images.githubusercontent.com/67912894/122909788-2b888880-d373-11eb-936b-7bb8510c34b3.png)
+     services.AddDbContext<CatalogContext>(options => options.UseSqlServer (Configuration.GetConnectionString("DefaultConnection")));
 
-When the app is deployed to a test or production server, an environment variable can be used to set the connection string to a test or production database server.
+To use the in-memory database:
 
+     services.AddDbContext<CatalogContext>(options =>
+         options.UseInMemoryDatabase());
 
+Once you have installed EF Core, created a DbContext child type, and configured it in ConfigureServices, you are ready to use EF Core. 
 
-_Note:- For this tutorial, the Entity Framework Core migrations feature is used where possible. Migrations updates the database schema to match changes in the data model. However, migrations can only do the kinds of changes that the EF Core provider supports, and the SQLite provider's capabilities are limited. For example, adding a column is supported, but removing or changing a column is not supported. If a migration is created to remove or change a column, the `ef migrations add` command succeeds but the `ef database update` command fails. Due to these limitations, this tutorial doesn't use migrations for SQLite schema changes. Instead, when the schema changes, the database is dropped and re-created._
+For More Visit [Working With Data](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/work-with-data-in-asp-net-core-apps#fetching-and-storing-data)
 
-_The workaround for the SQLite limitations is to manually write migrations code to perform a table rebuild when something in the table changes. A table rebuild involves:_
-
-* _Creating a new table._
-* _Copying data from the old table to the new table._
-* _Dropping the old table._
-* _Renaming the new table._
