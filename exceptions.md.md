@@ -51,10 +51,34 @@ https://dotnetfiddle.net/4oj7Vw
 Case4: Adding the finally block. This block is executed even if an exception occurs or not.  
 https://dotnetfiddle.net/zFwZu4  
 
+**throw keyword**  
+Previously we were seeing how to handle exceptions which are automatically raised by CLR.  
+An exception can be raised manually by using the throw keyword. Any type of exceptions which is derived from Exception class can be raised using the throw keyword.  
+Case1: Normal showing the exception message:  
+https://dotnetfiddle.net/AJ7tIe  
+
+Case2: Use throw to specify exception we like  
+https://dotnetfiddle.net/6MHTvg
+OR
+https://dotnetfiddle.net/NAMxoE  
+OR
+https://dotnetfiddle.net/EH4JEW
+
+The catch parameter can be any specific exception that we want to catch.  
+
+**Nested try-catch**
+Case1: The level 1 try block throws an error which is caught by the the level 1 catch block.
+https://dotnetfiddle.net/y6f9G9  
+Case2: Line no: 16 is throwing an error. So we can put that inside a try block and put another catch block. This becomes the level to try-catch block
+https://dotnetfiddle.net/SwJyOz  
+Case3: Now Line 24 is throwing an exception which could be put inside another try-catch block  
+
 **Creating User-Defined Exceptions:**  
 We can also define our own exception. User-defined exception classes are derived from the Exception class.  
 
 _The throw statement allows you to create a custom error._  
+
+
 
 
 
