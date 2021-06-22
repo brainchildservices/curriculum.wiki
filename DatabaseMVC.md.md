@@ -47,3 +47,119 @@ Once you have installed EF Core, created a DbContext child type, and configured 
 
 For More Visit [Working With Data](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/work-with-data-in-asp-net-core-apps#fetching-and-storing-data)
 
+## Migration
+
+I hope the new application is running fine. Therefore, next, we will install some of the required Entity Framework Core packages from the NuGet Package Manager for performing database operations from the code. First, we will install the package like Microsoft.EntityFrameworkCore.SqlServer which will provide classes to connect with SQL Server for CRUD Operation to Entity Framework Core.
+
+![image](https://user-images.githubusercontent.com/67912894/122920135-aefba700-d37e-11eb-8888-6378c0c0aa23.png)
+
+The second required NuGet package is Microsoft.EntityFrameworkCore.Tools, which will help us to work with database related activity like add migration, script migration, get dbcontext, update database etc.
+
+![image](https://user-images.githubusercontent.com/67912894/122920205-c2a70d80-d37e-11eb-8602-fb52897eb441.png)
+
+So far, we have created one Asp.Net Core MVC application and installed some required Entity Framework Core packages which are required for Code First migration or we can say, these will help us to use Entity Framework Core functionality for working with SQL Server.
+
+So, let’s move and create a folder name as ‘Context’ and create a Model class as ‘Movie’ in this with the following properties as follows.
+
+     namespace CodeFirstMigration.Context  
+     {  
+         public class Movie
+         {  
+             public int MovieId { get; set; }  
+             public string MovieName { get; set; }  
+             public string MovieDesciption { get; set; }  
+         }  
+     }
+
+We will create another class inside the Context folder as `MovieDbContext` that will inherit to DbContext class. This class will contain all the model's information which are responsible for creating the tables in the databae. Here we will define our Movie class as DbSet.   
+
+     using Microsoft.EntityFrameworkCore;  
+  
+     namespace CodeFirstMigration.Context  
+     {  
+         public class MovieDbContext : DbContext  
+         {  
+             public MovieDbContext(DbContextOptions options) : base(options)  
+             {  
+             }  
+             DbSet<Movie> Movies { get; set; }  
+         }  
+     } 
+
+As w, all know that in the Code First approach, we first write the code, which means Model classes, and on the basis of these classes our tables are auto-generated inside the database. However, to create these tables in the database we have to define our connection string where we will define our server and database name. For this demonstration, we are not using SQL Windows Authentication but you can use Mixed Authentication and pass the username and password with the connection string. So, you can write connection string inside the appsetting.json file as follows.
+
+     {  
+       "Logging": {  
+         "IncludeScopes": false,  
+         "LogLevel": {  
+           "Default": "Warning"  
+         }  
+       },  
+       "ConnectionStrings": {  
+         "myconn": "server=ABC\\SQLEXPRESS2012; database=MovieDB;Trusted_Connection=True;"  
+       }  
+     } 
+
+To use this connection string, first, we will change the ConfigureServices method in Startup.cs class as follows. 
+
+     public void ConfigureServices(IServiceCollection services)  
+     {  
+         services.AddMvc();  
+         services.AddDbContext<MovieDbContext>(item => item.UseSqlServer(Configuration.GetConnectionString("myconn")));  
+     } 
+
+So far, we have done most of the things, like project creation, installing NuGet packages, creating Model classes and setting connection string. So, let's generate the database using Entity Framework Core Migrations.
+
+Open Package Manager Console from the Tools Menu and select the Default project for which you would like to generate migrations code. For this demonstration, we have only a single project as CodeFirstMigration. Therefore, by default, it is a default project.
+
+For creating the migration code, we use `add-migration MigrationName` command. So, let’s perform this operation and see what happens. Therefore, in the Package Manager Console, just type `add-migration initialMigration` command and press Enter.
+
+![image](https://user-images.githubusercontent.com/67912894/122921189-d56e1200-d37f-11eb-8233-c5981275d90f.png)
+
+Once the add migration command executes successfully, it creates a folder name as ‘Migration’ in the project and creates the class with the same name [MigrationName] as we have provided while executing add migration command with some name. Here you can see the table structure based on your Model (Movie), which is ready to generate the database
+
+     using Microsoft.EntityFrameworkCore.Metadata;  
+     using Microsoft.EntityFrameworkCore.Migrations;  
+  
+     namespace CodeFirstMigration.Migrations  
+     {  
+         public partial class initialmigration : Migration  
+         {  
+             protected override void Up(MigrationBuilder migrationBuilder)  
+             {  
+                 migrationBuilder.CreateTable(  
+                     name: "Movies",  
+                     columns: table => new  
+                     {  
+                         MovieId = table.Column<int>(nullable: false)  
+                             .Annotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn),  
+                         MovieName = table.Column<string>(nullable: true),  
+                         MovieDescription = table.Column<string>(nullable: true),  
+                     },  
+                     constraints: table =>  
+                     {  
+                         table.PrimaryKey("PK_Movies", x => x.MovieId);  
+                     });  
+             }  
+  
+             protected override void Down(MigrationBuilder migrationBuilder)  
+             {  
+                 migrationBuilder.DropTable(  
+                     name: "Movie");  
+             }  
+         }  
+     }  
+
+We have only created the migration script which is responsible for creating the database and its table. But we've not created the actual database and tables. So, let's execute the migration script and generate the database and tables. Therefore, executing the migration scripts we have to execute `update-database` command. So, let's perform it as follows. 
+
+For now, we have only one migration script available that is why we are not providing the name of the migration. If we have multiple migration scripts, then we have to provide the name along with command as follows.
+
+### update-database migrationname
+
+![image](https://user-images.githubusercontent.com/67912894/122921845-a2784e00-d380-11eb-8eeb-8232ef71312d.png)
+
+Once the above command executes successfully, we just need to go to SQL Server Management Studio and login with Windows Authentication and see the Database. You will find the database, table and Entity Framework Migration history table as follows. 
+
+![image](https://user-images.githubusercontent.com/67912894/122922099-e79c8000-d380-11eb-91f2-e1c9809f80d4.png)
+
+Ref :- https://www.c-sharpcorner.com/article/code-first-approach-in-asp-net-core-mvc-with-ef-core-migration/
