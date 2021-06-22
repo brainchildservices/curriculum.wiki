@@ -26,6 +26,14 @@ The ASP.NET Core Configuration system reads the `ConnectionString` key. For loca
        }
      }
 
+in the connection string update the connection string of your database. 
+
+       "ConnectionStrings": {
+         "RazorPagesMovieContext": "Server=(localdb)\\mssqllocaldb;Database=RazorPagesMovieContext-bc;Trusted_Connection=True;MultipleActiveResultSets=true"
+
+to get `ConnectionStrings` go to visual studio or SQL or whichever browser you are using, and in the database properties table, you can see the _Connection String_ Property
+
+![image](https://user-images.githubusercontent.com/67912894/122909788-2b888880-d373-11eb-936b-7bb8510c34b3.png)
 
 When the app is deployed to a test or production server, an environment variable can be used to set the connection string to a test or production database server.
 
