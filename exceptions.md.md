@@ -54,6 +54,10 @@ https://dotnetfiddle.net/zFwZu4
 **Creating User-Defined Exceptions:**  
 We can also define our own exception. User-defined exception classes are derived from the Exception class.  
 
+_The throw statement allows you to create a custom error._  
+
+
+
 
 
 
@@ -61,4 +65,5 @@ References:
 https://www.tutorialspoint.com/csharp/csharp_exception_handling.htm  
 https://www.w3schools.com/cs/cs_exceptions.php  
 https://raygun.com/blog/common-c-sharp-exceptions/  
+https://docs.microsoft.com/en-us/dotnet/standard/exceptions/how-to-create-user-defined-exceptions  
  
