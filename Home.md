@@ -305,6 +305,8 @@ We have Following different streams
     - [What is client side?](Clientside.md)
     - [What is server side?](ServerSide.md)
     - [Create Casestudy on selected websites](aspdotnet_casestudy_task.md)
+    - [Quiz:Introduction to aspdotnetcore](quiz_aspdotnet.md)
+
 - [View(UI) - Layout:](aspdotnet_layout.md)
     - what is Layout
     - uses of layout
