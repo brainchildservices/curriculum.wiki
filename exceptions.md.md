@@ -59,14 +59,16 @@ The throw statement allows you to create a custom error.
 Case1: Normal showing the exception message:  
 https://dotnetfiddle.net/AJ7tIe  
 
-Case2: Use throw to specify exception we like  
-https://dotnetfiddle.net/6MHTvg
-OR
+Case2: Use throw to specify exception we like   
+https://dotnetfiddle.net/6MHTvg  
+OR  
 https://dotnetfiddle.net/NAMxoE  
-OR
-https://dotnetfiddle.net/EH4JEW
-
+OR  
+https://dotnetfiddle.net/EH4JEW  
 The catch parameter can be any specific exception that we want to catch.  
+
+Example program to throw exception if age less than 18:  
+https://dotnetfiddle.net/0KRpe1  
 
 **Nested try-catch**
 Case1: The level 1 try block throws an error which is caught by the the level 1 catch block.
@@ -77,11 +79,15 @@ Case3: Now Line 24 is throwing an exception which could be put inside another tr
 
 **Creating User-Defined Exceptions:**  
 We can also define our own exception. User-defined exception classes are derived from the Exception class.  
+When creating your own exceptions, end the class name of the user-defined exception with the word "Exception", and implement the three common constructors
+1. Exception(), which uses default values.  
+2. Exception(String), which accepts a string message.  
+3. Exception(String, Exception), which accepts a string message and an inner exception.  
+An example of how to create a user defined exception.  
+https://dotnetfiddle.net/YsJbMT  
 
-_The throw statement allows you to create a custom error._  
-
-
-
+And in the Main method, we have an array that has student names. We will throw an exception if some student is not found in the array  
+https://dotnetfiddle.net/bFyOME  
 
 
 
@@ -92,4 +98,5 @@ https://www.tutorialspoint.com/csharp/csharp_exception_handling.htm
 https://www.w3schools.com/cs/cs_exceptions.php  
 https://raygun.com/blog/common-c-sharp-exceptions/  
 https://docs.microsoft.com/en-us/dotnet/standard/exceptions/how-to-create-user-defined-exceptions  
- 
+https://www.tutorialsteacher.com/csharp/throw-csharp  
+https://thedeveloperblog.com/array-exists  
