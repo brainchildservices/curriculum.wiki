@@ -36,4 +36,8 @@ With the above changes in place, now run the application and you should get the 
 
 ![image](https://user-images.githubusercontent.com/67912894/122873996-19492300-d350-11eb-884c-476b6d40d825.png)
 
+## In VS Code 
+
+Right click on the `Views` folder then click on new file 
+
 Ref:- https://dotnettutorials.net/lesson/views-asp-net-core-mvc/
