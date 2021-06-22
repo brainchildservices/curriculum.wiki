@@ -23,3 +23,5 @@ Name the class Movie and add the following properties:
      }
 
 In addition to the properties you’d expect to model a movie, the ID field is required by the DB for the primary key. Build the project. If you don’t build the app, you’ll get an error in the next section. We’ve finally added a Model to our MVC app.
+
+Ref:- https://jakeydocs.readthedocs.io/en/latest/tutorials/first-mvc-app/adding-model.html
