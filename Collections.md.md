@@ -5,6 +5,7 @@ C# collection types are designed to store, manage and manipulate similar data mo
 The following table lists and matches these classes.  
 
 ![image](https://user-images.githubusercontent.com/46965212/123078425-964fc780-d438-11eb-8140-85e3d401808a.png)  
+The System.Collections namespace contains the non-generic collection types and System.Collections.Generic namespace includes generic collection types.  
 
 * **C# ArrayList**  
 > ArrayList class is a collection that can be used for any types or objects. 
@@ -39,14 +40,14 @@ The following table lists and matches these classes.
 > It is used when you need to store the bits but do not know the number of bits in advance.  
 > You can access items from the BitArray collection by using an integer index, which starts from zero.  
 
-* **Dictionary **  
+* **Dictionary**  
 > Dictionary<TKey, TValue> stores key-value pairs.  
 > Keys must be unique and cannot be null.  
 > Values can be null or duplicate.  
 > Values can be accessed by passing associated key in the indexer e.g. myDictionary[key]  
 > Elements are stored as KeyValuePair<TKey, TValue> objects.  
 
-* **List **  
+* **List**  
 > List<T> equivalent of the ArrayList, which implements IList<T>.  
 > List<T> can contain elements of the specified type. It provides compile-time type checking and doesn't perform boxing-unboxing because it is generic.  
 > Elements can be added using the Add(), AddRange() methods or collection-initializer syntax.  
