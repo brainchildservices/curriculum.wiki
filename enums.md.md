@@ -68,7 +68,8 @@ The **Enum.IsDefined()** method tests if a particular value or name is defined w
 The return value is a Boolean that is, true if the value exists and false if it does not.  
 This method requires two parameters.  
 The first one is the type of the enumeration to be checked. This type is usually obtained using a **typeof** expression.  
-The second one is defined as a basic object. It is used to specify either the integer value or a string containing the name of the constant to find. 
+The second one is defined as a basic object. It is used to specify either the integer value or a string containing the name of the constant to find.  
+
 https://dotnetfiddle.net/pzv8cA  
 
 **How to Loop through all enum values**   
