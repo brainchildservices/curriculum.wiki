@@ -308,8 +308,7 @@ We have Following different streams
     - [Quiz:Introduction to aspdotnetcore](quiz_aspdotnet.md)
 
 - [View(UI) - Layout:](aspdotnet_layout.md)
-    - what is Layout
-    - uses of layout
+    - [aspdotnet Layout](aspdotnet_layout_what_use.md)
     - difference between RenderBody and RenderSection?
 - [Project Task:](aspdotnet_task.md)
     - Build a simple asp.net core project.
