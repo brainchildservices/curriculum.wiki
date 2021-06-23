@@ -1,3 +1,10 @@
+## C# collection
+
+The disadvantages of Array:
+1. They are of fixed length even though there is Array.Resize method that infact creates a new array and copys the content from the old array.  
+2. Cannot insert elements into the middle of the array  
+3. We cannot delete or values from the middle  
+
 C# collection types are designed to store, manage and manipulate similar data more efficiently. Data manipulation includes adding, removing, finding, and inserting data in the collection.   
 
 .NET supports two types of collections, generic collections and non-generic collections.  
