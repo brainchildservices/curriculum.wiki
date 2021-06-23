@@ -14,7 +14,7 @@
 The file names to be saved as dbo.Name.sql
 - Inside Database folder create another folder SQLCommands include the create sql query commands that were used on the dummy data.
 
-- Add more contents on ADO.NET  using SQL server:::::
+- Add more contents on **ADO.NET  using SQL server**:::::
 
 - **Create(Add) Records to Facilitator Table in your Database**
    - Records adding in your ADD FACILITATOR UI should be added to your Database(under Facilitator Table).
