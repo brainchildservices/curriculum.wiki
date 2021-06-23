@@ -54,3 +54,7 @@ The System.Collections namespace contains the non-generic collection types and S
 > Elements can be accessed by passing an index e.g. myList[0]. Indexes start from zero.  
 > List<T> performs faster and less error-prone than the ArrayList  
 
+References:  
+https://www.tutorialsteacher.com/csharp/csharp-collection  
+https://www.tutorialspoint.com/csharp/csharp_collections.htm  
+https://www.c-sharpcorner.com/UploadFile/736bf5/collection-in-C-Sharp/  
