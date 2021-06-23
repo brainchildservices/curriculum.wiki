@@ -12,3 +12,43 @@
 ![image](https://user-images.githubusercontent.com/29180114/122751414-5a3c2b80-d2ad-11eb-8f3f-046867a0af67.png)
 
 - https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/adding-controller?view=aspnetcore-5.0&tabs=visual-studio
+
+
+# How to create new Controller Using VS Code.
+
+Go to the Explorer window in VS Code. Right Click the Controllers folder and point to New File, followed by clicking the New File.
+
+![image](https://user-images.githubusercontent.com/67912894/123051390-5e885600-d41f-11eb-9cfe-1a7a2126f547.png)
+
+Now, you can type in controller name as `HelloWorldController.cs` and press the Enter button.
+
+![image](https://user-images.githubusercontent.com/67912894/123051716-adce8680-d41f-11eb-92fa-84ca7ed7bb03.png)
+
+Copy and paste the below code into `HelloWorldController.cs`
+
+     using Microsoft.AspNetCore.Mvc;  
+  
+     namespace SampleMVCApps.Controllers  
+     {  
+         public class HelloWorldController:Controller  
+         {  
+             public IActionResult Index()  
+             {     
+                 ViewData["Message"]="Hello, This is my view";  
+                 return View();  
+             }  
+  
+             public IActionResult Welcome()  
+             {  
+                 ViewData["Message"]="Hello, Welcome to HelloWorld Application";  
+                 return View();  
+             }  
+         }  
+     }  
+
+
+
+
+
+
+
