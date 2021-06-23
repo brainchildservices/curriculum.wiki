@@ -40,23 +40,36 @@ Ref:- https://dotnettutorials.net/lesson/views-asp-net-core-mvc/
 
 ## Creating a View in VS Code 
 
-Right click on the `Views` folder then click on new file, as shown below.
+Go to the Explorer window in VS Code. Right Click the Views folder and point to New Folder, followed by clicking the New Folder. Then, add the new folder named HelloWorld.
 
-![image](https://user-images.githubusercontent.com/67912894/122904486-05141e80-d36e-11eb-8cd8-88a5158bf4eb.png)
+![image](https://user-images.githubusercontent.com/67912894/123052213-36e5bd80-d420-11eb-8aa8-b0015cfff194.png)
 
-Then Enter the FileName  with .cshtml as the file format.
+Right-click the HelloWorld folder and point to New File, followed by clicking the New File.
 
-![image](https://user-images.githubusercontent.com/67912894/122905464-df3b4980-d36e-11eb-8b02-49c430a41159.png)
+![image](https://user-images.githubusercontent.com/67912894/123052326-541a8c00-d420-11eb-9991-8b129f07a6ce.png)
 
-and the copy paste the below code
+Now, you can type in View name as `Index.cshtml` and press the Enter button.
 
-     @{
-         ViewData["Title"] = "Home Page";
-     }
+![image](https://user-images.githubusercontent.com/67912894/123052383-65fc2f00-d420-11eb-8abc-1604f6c6883f.png)
 
-     <div class="text-center">
-         <h1 class="display-4">Welcome</h1>
-         <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-     </div>
+Copy and paste the below code into _Views/HelloWorld/Index.cshtml_.
 
+     @{  
+         ViewData["Title"]="Index";  
+     }  
+  
+     <h2>Index</h2>  
+     <hr>  
+  
+     <p>@ViewData["Welcome"]</p>  
 
+Similarly, you can create a welcome view. Copy and paste the below code into _Views/HelloWorld/Welcome.cshtml_.
+
+     @{  
+         ViewData["Title"]="Welcome";  
+     }  
+  
+     <h2>Welcome</h2>  
+     <hr>  
+  
+     <p>@ViewData["HelloWorld"]</p> 
