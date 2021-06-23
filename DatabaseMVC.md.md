@@ -47,6 +47,8 @@ Once you have installed EF Core, created a DbContext child type, and configured 
 
 For More Visit [Working With Data](https://docs.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/work-with-data-in-asp-net-core-apps#fetching-and-storing-data)
 
+learn about [Database](https://github.com/brainchildservices/curriculum/wiki/DatabaseMVC.md)
+
 ## Migration
 
 I hope the new application is running fine. Therefore, next, we will install some of the required Entity Framework Core packages from the NuGet Package Manager for performing database operations from the code. First, we will install the package like Microsoft.EntityFrameworkCore.SqlServer which will provide classes to connect with SQL Server for CRUD Operation to Entity Framework Core.
