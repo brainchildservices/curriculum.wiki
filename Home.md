@@ -412,9 +412,10 @@ We have Following different streams
    - [Create ASP.NET MVC Application (using Visual Studio)](MVCApplication_visaulstudio.md)
    - [Add a controller](ADDController.md)
    - [Add a view](ADDView.md)
+   - [Controller Methods and Views in ASP.NET Core](ActionMethods.md)
    - [Add a data model class](ADDDataModel.md)
    - [Work with a database](DatabaseMVC.md)
-   - [Controller Methods and Views in ASP.NET Core](ActionMethods.md)
+
 
 * [Internship Project Rework Task List](ProjectReworkTaskList.md)  
     * [BookMyshow Project Specification & Task List](BookMyshowTaskList.md)  
