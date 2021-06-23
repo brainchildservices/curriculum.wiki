@@ -73,3 +73,5 @@ Similarly, you can create a welcome view. Copy and paste the below code into _Vi
      <hr>  
   
      <p>@ViewData["HelloWorld"]</p> 
+
+Ref:- https://www.c-sharpcorner.com/article/getting-started-with-asp-net-core-mvc-apps-using-vs-code/
