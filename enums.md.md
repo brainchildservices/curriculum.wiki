@@ -37,6 +37,57 @@ https://dotnetfiddle.net/aICSZH
 No.
 
 **Enum in a Switch Statement**  
+To use Enum in switch statement, we need to create a variable of the Enum class and assign one of the enum member values to it.
+This enum variable is then used as the expression in the switch statement  
+https://dotnetfiddle.net/6uLsqT  
+
+**Enum underlying type**  
+By default the underlying type of each element in the enum is int. This means that, an enum declaration that does not explicitly declare an underlying type has an underlying type of int.  
+You can specify another integral numeric type by using a colon . You can explicitly declare an underlying type of byte, sbyte, short, ushort, int, uint, long or long.  
+_Example1_: Default underlying type int. So while casting, we use (int)  
+https://dotnetfiddle.net/kg3hr5  
+
+_Example2_: Changed the numeric type of enum elements to byte and casting it using byte  
+https://dotnetfiddle.net/RlOfwV   
+
+_Example3_: Changed the numeric type of enum elements to long and casting it using long  
+https://dotnetfiddle.net/ksuWVd  
+
+**How to cast an Enum directly to int?**  
+Using (int) operation  
+`int enumValue = (int)EnumName.ElementName;`  
+https://dotnetfiddle.net/z5dIVE  
+
+**How to cast int to enum?**  
+EnumName variable = (EnumName)IntgerValue;  
+https://dotnetfiddle.net/W4rcxS  
+
+**How to check If a Enum contain a number?**  
+The **Enum.IsDefined()** method tests if a particular value or name is defined within an enumeration's list of constants.  
+`Enum.IsDefined(Type, Object)`  
+The return value is a Boolean that is, true if the value exists and false if it does not.  
+This method requires two parameters.  
+The first one is the type of the enumeration to be checked. This type is usually obtained using a **typeof** expression.  
+The second one is defined as a basic object. It is used to specify either the integer value or a string containing the name of the constant to find. 
+https://dotnetfiddle.net/pzv8cA  
+
+**How to Loop through all enum values**   
+The Enum.GetValues() method returns an array that contains a value for each member of the enum Type . If more than one members have the same value, it returned array includes duplicate values  
+Case1: Printing the enum elements in string  
+https://dotnetfiddle.net/HV0Ozk  
+Case2: Printing the enum values of the elements  
+https://dotnetfiddle.net/6DHVgK  
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -45,4 +96,4 @@ No.
 https://www.tutorialsteacher.com/csharp/csharp-enum  
 https://www.w3schools.com/cs/cs_enums.php  
 https://docs.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca1069  
-
+http://csharp.net-informations.com/statements/enum.htm  
