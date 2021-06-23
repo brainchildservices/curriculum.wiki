@@ -49,3 +49,8 @@ Ref Link:
 https://www.w3schools.com/tags/ref_httpmethods.asp
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/GET
 https://www.guru99.com/difference-get-post-http.html
+
+
+- CONTENT SUGGESTIONS:
+   - if we can add examples of each Get and Post. will be good for content.
+   - An introductory link to Dev Tools will be helpful in detailed explanation.
