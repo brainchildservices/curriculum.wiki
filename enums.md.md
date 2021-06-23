@@ -33,7 +33,7 @@ https://dotnetfiddle.net/MmvmuX
 * Outside class under namespace  
 https://dotnetfiddle.net/aICSZH  
 
-**Can we define an enums inside a class?**  
+**Can we define an enum inside a method?**  
 No.
 
 **Enum in a Switch Statement**  
