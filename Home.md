@@ -317,6 +317,7 @@ We have Following different streams
 - [View(UI) - Layout:](aspdotnet_layout.md)
     - [aspdotnet Layout](aspdotnet_layout_what_use.md)
     - difference between RenderBody and RenderSection?
+    - [Task on ASP.NET Layout](aspdotnet_layout_task.md)
 - [Project Task:](aspdotnet_task.md)
     - Build a simple asp.net core project.
     - build a resume page in asp.net core.
@@ -392,6 +393,7 @@ We have Following different streams
 
 - [ASP.NET MVC](ASP.NETMVC.md)
    - [What is ASP.net MVC?](MVC.md)
+   - [Introductory Task for 
    - [ASP.NET MVC Architecture](MVCArchitecture.md)
    - [Features of MVC](Features.md)
      - [Routing](RoutingMVC.md)
