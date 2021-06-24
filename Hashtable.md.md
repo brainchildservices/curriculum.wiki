@@ -24,7 +24,7 @@ https://dotnetfiddle.net/ozk9X4
 * Value can be duplicate  
 https://dotnetfiddle.net/nvkhyW  
 
-**How to count the number of elements in a Hashtable?**
+**How to count the number of elements in a Hashtable?**  
 The number of elements in an Hashtablecan be counted using the Hashtable.Count property.
 Count: Gets the number of elements actually contained in the Hashtable.
 https://dotnetfiddle.net/XGk4h3  
