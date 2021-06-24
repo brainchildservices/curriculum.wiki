@@ -11,6 +11,7 @@
 - in Html every values are considering as a string. so first we have to convert a string value as per requirement.
 - First line in OnPost Handler Method represents, getting the value for Length from razor page form and setting value to integer variable 'length'.
 - Request.Form is a function of PageModel to get a form
+
                         this.Result = TotalArea;
 
 
