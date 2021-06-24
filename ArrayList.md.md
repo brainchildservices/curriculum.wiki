@@ -112,10 +112,6 @@ There is a performance penalty in the use of ArrayList, particularly on value ty
 Once created, show all the items stored in the list.  
 Insert one new item in the second place of the list and then show again all the items checking if the insertion was correct.  
 
-2. Create a C# program that uses a ArrayList to store a list of people. First prepare a class called Person.cs with two properties (name and age) and a ToString() method to print the result.  
-Then define a ArrayList and request the information (name and age) of three people from the user.  
-To end the program it prints the data of the people going through the list of data.  
-
 **Adding User-Defined objects to ArrayList**  
 Collection classes are used to store built in objects such as Integer, String, Character etc. But the potential of collection classes isn't just restricted to the storage of built-in objects. Collections classes can store any similar type of objects, be it objects of a built-in class or objects of an user-defined class. This feature of collection class is very userful when we are making an application which requires us to store many objects of user-defined classes and not just objects of built-in classes.  
 In this example, we are going to store a User-Defined class Student to the ArrayList.  
@@ -124,9 +120,57 @@ https://dotnetfiddle.net/WZhsgj
 We create a Constructor for the Student class so that we pass values to the properties at the time of creation of Student objects.  
 https://dotnetfiddle.net/4XUvzK  
 In the Main method we create few instances of the Student class  
-https://dotnetfiddle.net/z5IGLW  
+https://dotnetfiddle.net/z5IGLW    
 Adding namespace System.Collections and creating an ArrayList, studArrList to store Student objects.   
-https://dotnetfiddle.net/B84us4  
+https://dotnetfiddle.net/GnQC8C  
+Next we will add the student objects to the studArrList ArrayList  
+https://dotnetfiddle.net/AGaUzH  
+
+**Option1: By TypeCasting**  
+_Now the question is how can we print/access the objects we have added?_  
+Can we use the [] and then the index to access the object?  
+https://dotnetfiddle.net/ExEPKx  
+But that gives us only the classname.  
+We access the members of the class using the dot operator(objectName.MemberName). Lets try that.  
+To make sure that we are trying to access the object, we would need to put the objectName in brackets.  
+![image](https://user-images.githubusercontent.com/46965212/123249124-45a6a000-d506-11eb-8711-0583f00474c0.png)
+But that gives us only the default methods(ToString, ) that we get only the default methods of an object like dump, equals, ToString() etc.  
+https://dotnetfiddle.net/hmAYOF  
+
+Lets take another example of an array with two integer elements stored to it. And we need to add these elements and store to a variable sum.  
+We get an error: Operator '+' cannot be applied to operands of type 'object' and 'object'.  
+https://dotnetfiddle.net/iDBmeq  
+Now if we need to add these elements we would need to explicitly type cast the elements into integers.  
+https://dotnetfiddle.net/3qvWrf  
+
+In the same way, we type casted the integer numbers to integer,the Student objects in the ArrayList needs to be type casted to Student type.  
+_((ClassName)ArrayList[index]).Memebers_
+https://dotnetfiddle.net/0QWYTg  
+This process of type casting allows us to access the members of the class.  
+
+Now we can make a method GetData in Student Class with string return type in the Student class which uses the properties of the Class Student.  
+https://dotnetfiddle.net/lLMlzK  
+
+Using the typecasting operation we can call the GetData method in Main.  
+https://dotnetfiddle.net/E9Yt3B   
+
+**Option1: Overriding the ToString() Method**  
+When we put the dot operator after the ArrayList object name, we were getting the default ToString() method.  
+So we have another option to override the ToString() and make it return a string that we would like to get.  
+We are currently here:  
+https://dotnetfiddle.net/hmAYOF  
+
+We will write an override method for ToString in Student class.  
+https://dotnetfiddle.net/8UxC9I  
+
+Now without type casting the ArrayList object, we would be able to call the ToString Method in Main method.
+https://dotnetfiddle.net/xcmtTZ
+
+Exercise2:  
+Create a C# program that uses a ArrayList to store a list of people. First prepare a class called Person.cs with two properties (name and age) and a ToString() method to print the result.  
+Then define a ArrayList and request the information (name and age) of three people from the user.  
+To end the program it prints the data of the people going through the list of data. 
+
 
 References:  
 https://www.youtube.com/watch?v=sqKcvVMz5AM  
@@ -139,4 +183,6 @@ https://practiceexercisecsharp.blogspot.com/2017/05/exercise-c-sharp-1105-arrayl
 
 https://www.c-sharpcorner.com/UploadFile/a42a0c/why-how-to-override-tostring-method-in-C-Sharp/  
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-override-the-tostring-method  
+https://www.youtube.com/watch?v=n5s_hgjM7Qc  
+http://www.java2s.com/Tutorial/CSharp/0220__Data-Structure/AdduserdefinedobjecttoanArrayList.htm  
 
