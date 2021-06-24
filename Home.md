@@ -416,6 +416,7 @@ We have Following different streams
    - [Controller Methods and Views in ASP.NET MVC](ActionMethods.md)
    - [Advanced Task for ASP.NET MVC ](aspdotnet_mvc_advanced_task.md)
    - [Add a data model class](ADDDataModel.md)
+   - [ASP.NET MVC Entity Framework](MVCEntityFramework.md)
    - [Work with a database](DatabaseMVC.md)
 
 
