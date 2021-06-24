@@ -39,9 +39,9 @@ https://dotnetfiddle.net/rTBCQK
 https://dotnetfiddle.net/wOQwah  
 
 * We can iterate through the Hashtable using the for each loop.  
-We would use the **.Key and .Value property** for that and using the **DictionaryEntry object**
-Keys: Gets an ICollection containing the keys in the hash table.  
-Values: Gets an ICollection containing the values in the hash table.  
+We would use the **.Key and .Value property** for that and using the **DictionaryEntry object**  
+Key: Gets an ICollection containing the keys in the hash table.  
+Value: Gets an ICollection containing the values in the hash table.  
 https://dotnetfiddle.net/SbCQTz  
 
 
