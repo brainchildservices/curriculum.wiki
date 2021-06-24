@@ -316,7 +316,7 @@ We have Following different streams
 
 - [View(UI) - Layout:](aspdotnet_layout.md)
     - [aspdotnet Layout](aspdotnet_layout_what_use.md)
-    - difference between RenderBody and RenderSection?
+    - [Difference between RenderBody and RenderSection?](Render.md)
     - [Task on ASP.NET Layout](aspdotnet_layout_task.md)
 - [Project Task:](aspdotnet_task.md)
     - Build a simple asp.net core project.
