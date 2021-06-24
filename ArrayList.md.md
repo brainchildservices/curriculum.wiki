@@ -39,15 +39,72 @@ https://dotnetfiddle.net/tYKHZo
 > For ArrayList whose capacity is initialized at the time of creation, the capacity increases in the order of the capacity specified at the stage of creation.  
 https://dotnetfiddle.net/CFpClR  
 
+**How to count the number of elements in an ArrayList?**  
+The number of elements in an array can be counted using the ArrayList.Count property.  
+Count: Gets the number of elements actually contained in the ArrayList.  
+https://dotnetfiddle.net/j4cfeW  
+
 **What elements can be stored to an ArrayList?**  
 ArrayList.Add property allows us to add any object to the ArrayList  
 https://dotnetfiddle.net/wJ5tN8
 
-**How to access elements an ArrayList?**  
+**How to access/read elements in an ArrayList?**   
+* ArrayList items are stored on an index basis. The first item stored is at index 0 whereas the next item stored at the next index, in other words, index 1 so you can also retrieve items from an ArrayList using an index.  
+https://dotnetfiddle.net/VXv71U  
+* We can iterate through the array using the for loop or the for each loop.  
+Using foreach loop:  
+https://dotnetfiddle.net/T12h9F  
+OR if we don't know the exact data type of all the elements, we can iterate through the array using an object reference  
+https://dotnetfiddle.net/NeaTfh  
 
+Using for loop:  
+https://dotnetfiddle.net/ir77yb  
 
+**How to change an element of the ArrayList?**   
+We can change the element at specific index using the [] operator just like we do with arrays.  
+https://dotnetfiddle.net/BmCr5C  
+However, if we try to change the value of an index which we haven't added to the ArrayList before, we would get _System.ArgumentOutOfRangeException: Index was out of range_ exception.  
+https://dotnetfiddle.net/UjOJon  
 
+**How to insert an Item to a C# ArrayList?**   
+The Add method adds an item to the end of the ArrayList whereas Insert adds an item at a specific index position.  
+`ArrayList.Insert(IndexWherethereElementIsToBeInserted, ValueOfTheElementToBeInserted);`  
+https://dotnetfiddle.net/Mqi8GE  
 
+After the insert operation, the index of all the elements to the right of index where we inserted the element gets increased by 1.
+
+**How to remove an item from an ArrayList**  
+You can remove an item or items from an ArrayList. The ArrayList class provides four methods to remove an item or items from it. These methods are:  
+1. Remove  
+2. RemoveAt  
+3. RemoveRange  
+4. Clear  
+1. Remove  
+The Remove() method has one parameter that is of object type. We need an pass that object to the Remove method which should be removed from the ArrayList. 
+Remove(object)  
+https://dotnetfiddle.net/TAJhwy  
+The Remove() method removes only the first matching element that it encounters. So if there are duplicate elements, Remove() remove method removes only the first occurrence of the matching element.  
+https://dotnetfiddle.net/59gFSj  
+
+2. RemoveAt  
+RemoveAt(index)  
+The RemoveAt method takes one parameter which is the index of the element to be removed.  
+https://dotnetfiddle.net/DBAtBa  
+
+3. RemoveRange  
+The Remove() method and the RemoveAt method can remove only one element at a time. If we want to removed more than one element, then we would need to call these more than once.  
+With the RemoveRange we get to select the start index and a count of the number of elements to be removed.  
+_RemoveRange(StartIndex, CountofElementsToBeRemoved)_  
+https://dotnetfiddle.net/OGLkUC  
+
+4. Clear  
+The Clear method of ArrayList removes all the items from the ArrayList but doesn’t reduce the capacity of the ArrayList.  
+https://dotnetfiddle.net/t9l4Rc  
+
+_Removing items from the ArrayList won't bring down the capacity of the ArrayList._  
+
+**Performance of ArrayList**
+There is a performance penalty in the use of ArrayList, particularly on value types. This is because boxing occurs, which is a way the runtime turns a value type into an object. Each element or item is added as an object to an ArrayList.  
 
 References:  
 https://www.youtube.com/watch?v=sqKcvVMz5AM  
@@ -55,4 +112,6 @@ https://www.geeksforgeeks.org/how-to-create-the-arraylist-in-c-sharp/
 https://www.tutorialspoint.com/What-is-the-Capacity-property-of-an-ArrayList-class-in-Chash  
 https://www.geeksforgeeks.org/c-sharp-arraylist-class/  
 https://www.tutorialspoint.com/csharp/csharp_arraylist.htm  
+https://www.c-sharpcorner.com/UploadFile/3d39b4/arraylist-in-C-Sharp/  
+
 
