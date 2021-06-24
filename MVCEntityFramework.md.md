@@ -56,7 +56,9 @@ After installation, make sure that the appropriate version of EntityFramework.dl
 
 ![image](https://user-images.githubusercontent.com/67912894/123250169-691e1a80-d507-11eb-9711-b44cb9309608.png)
 
+Also install another extension called `Microsoft.EntityFrameworkCoree.SqlServer` same as above
 
+![image](https://user-images.githubusercontent.com/67912894/123251073-6a037c00-d508-11eb-8f5c-f36da1bb659a.png)
 
 To install using VS Code Please Visit:- [EF Core CLI Commands](https://github.com/brainchildservices/curriculum/wiki/DatabaseMVC.md)
 
