@@ -26,8 +26,6 @@ As per the above figure, Entity Framework fits between the business entities (do
 * _**Configurations**_: EF allows us to configure the EF model by using data annotation attributes or Fluent API to override default conventions.
 * _**Migrations**_: EF provides a set of migration commands that can be executed on the NuGet Package Manager Console or the Command Line Interface to create or manage underlying database Schema.
 
-Example:-
-
 ## Install Entity Framework 5
 
 You need to install EntityFramework.dll (EF API) in your project in Visual Studio in order to work with the Code-First approach.
