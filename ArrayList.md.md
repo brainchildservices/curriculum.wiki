@@ -116,6 +116,18 @@ Insert one new item in the second place of the list and then show again all the 
 Then define a ArrayList and request the information (name and age) of three people from the user.  
 To end the program it prints the data of the people going through the list of data.  
 
+**Adding User-Defined objects to ArrayList**  
+Collection classes are used to store built in objects such as Integer, String, Character etc. But the potential of collection classes isn't just restricted to the storage of built-in objects. Collections classes can store any similar type of objects, be it objects of a built-in class or objects of an user-defined class. This feature of collection class is very userful when we are making an application which requires us to store many objects of user-defined classes and not just objects of built-in classes.  
+In this example, we are going to store a User-Defined class Student to the ArrayList.  
+The Student class has properties: Name, age and marks.  
+https://dotnetfiddle.net/WZhsgj  
+We create a Constructor for the Student class so that we pass values to the properties at the time of creation of Student objects.  
+https://dotnetfiddle.net/4XUvzK  
+In the Main method we create few instances of the Student class  
+https://dotnetfiddle.net/z5IGLW  
+Adding namespace System.Collections and creating an ArrayList, studArrList to store Student objects.   
+https://dotnetfiddle.net/B84us4  
+
 References:  
 https://www.youtube.com/watch?v=sqKcvVMz5AM  
 https://www.geeksforgeeks.org/how-to-create-the-arraylist-in-c-sharp/  
@@ -125,5 +137,6 @@ https://www.tutorialspoint.com/csharp/csharp_arraylist.htm
 https://www.c-sharpcorner.com/UploadFile/3d39b4/arraylist-in-C-Sharp/  
 https://practiceexercisecsharp.blogspot.com/2017/05/exercise-c-sharp-1105-arraylist.html  
 
-
+https://www.c-sharpcorner.com/UploadFile/a42a0c/why-how-to-override-tostring-method-in-C-Sharp/  
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-override-the-tostring-method  
 
