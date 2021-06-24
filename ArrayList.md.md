@@ -75,10 +75,11 @@ After the insert operation, the index of all the elements to the right of index 
 
 **How to remove an item from an ArrayList**  
 You can remove an item or items from an ArrayList. The ArrayList class provides four methods to remove an item or items from it. These methods are:  
-1. Remove  
-2. RemoveAt  
-3. RemoveRange  
-4. Clear  
+* Remove  
+* RemoveAt  
+* RemoveRange  
+* Clear  
+
 1. Remove  
 The Remove() method has one parameter that is of object type. We need an pass that object to the Remove method which should be removed from the ArrayList. 
 Remove(object)  
@@ -103,8 +104,17 @@ https://dotnetfiddle.net/t9l4Rc
 
 _Removing items from the ArrayList won't bring down the capacity of the ArrayList._  
 
-**Performance of ArrayList**
+**Performance of ArrayList**  
 There is a performance penalty in the use of ArrayList, particularly on value types. This is because boxing occurs, which is a way the runtime turns a value type into an object. Each element or item is added as an object to an ArrayList.  
+
+**Exercise**:  
+1. Create a list of strings, using the class ArrayList which already exists in the DotNet Platform.  
+Once created, show all the items stored in the list.  
+Insert one new item in the second place of the list and then show again all the items checking if the insertion was correct.  
+
+2. Create a C# program that uses a ArrayList to store a list of people. First prepare a class called Person.cs with two properties (name and age) and a ToString() method to print the result.  
+Then define a ArrayList and request the information (name and age) of three people from the user.  
+To end the program it prints the data of the people going through the list of data.  
 
 References:  
 https://www.youtube.com/watch?v=sqKcvVMz5AM  
@@ -113,5 +123,7 @@ https://www.tutorialspoint.com/What-is-the-Capacity-property-of-an-ArrayList-cla
 https://www.geeksforgeeks.org/c-sharp-arraylist-class/  
 https://www.tutorialspoint.com/csharp/csharp_arraylist.htm  
 https://www.c-sharpcorner.com/UploadFile/3d39b4/arraylist-in-C-Sharp/  
+https://practiceexercisecsharp.blogspot.com/2017/05/exercise-c-sharp-1105-arraylist.html  
+
 
 
