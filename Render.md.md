@@ -1,4 +1,4 @@
-@RENDERBODY
+## @RENDERBODY
 
 @RenderBody is used for injecting content from child page into the master page design. If there is no named section in child page, the content will get displayed in RenderBody section.
 
@@ -26,7 +26,7 @@ Output
 ![image](https://user-images.githubusercontent.com/67912894/123234559-a9c26780-d4f8-11eb-80db-264da2ece76d.png)
 
 
-@RENDERSECTION
+# @RENDERSECTION
 
 @RenderSection is used for injecting content in the defined section. It allows you to specify a region in Layout.
 
