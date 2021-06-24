@@ -412,7 +412,8 @@ We have Following different streams
    - [Create ASP.NET MVC Application (using Visual Studio)](MVCApplication_visaulstudio.md)
    - [Add a controller](ADDController.md)
    - [Add a view](ADDView.md)
-   - [Controller Methods and Views in ASP.NET Core](ActionMethods.md)
+   - [Controller Methods and Views in ASP.NET MVC](ActionMethods.md)
+   - [Advanced Task for ASP.NET MVC ](aspdotnet_mvc_advanced_task.md)
    - [Add a data model class](ADDDataModel.md)
    - [Work with a database](DatabaseMVC.md)
 
