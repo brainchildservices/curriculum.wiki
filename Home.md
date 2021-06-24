@@ -408,6 +408,7 @@ We have Following different streams
      - [View Components](ViewComponentsMVC.md)
      - [Dependency injection](DependencyinjectionMVC.md)
      - [Testability](TestabilityMVC.md)
+   - [Task - Features Session](TaskForFeatures.md)
    - [Create ASP.NET MVC Application ](MVCApplication.md)
    - [Create ASP.NET MVC Application (using Visual Studio)](MVCApplication_visaulstudio.md)
    - [Add a controller](ADDController.md)
