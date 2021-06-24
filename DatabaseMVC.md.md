@@ -1,3 +1,85 @@
+## Command Line Interface Commands for Migrations
+
+Use .NET Core Command List Interface to execute entity framework core commands. To use .NET CLI, add 
+`<DotNetCliToolReference Include="Microsoft.EntityFrameworkCore.Tools.DotNet" Version="2.0.0" />` 
+under `<ItemGroup>` node by editing your .NET Core project's `.csproj` file.
+
+Open command prompt and navigate to your project's root folder and enter dotnet ef --help to list EF Core commands, as shown below.
+
+C:> dotnet ef --help
+
+Usage: `dotnet ef [options] [command]`
+
+Options:
+
+       --version          Show version information
+       -h|--help        Show help information
+       -v|--verbose     Show verbose output.
+       --no-color       Don't colorize output.
+       --prefix-output  Prefix output with level.
+
+Commands:
+
+     database    Commands to manage the database.
+     dbcontext   Commands to manage DbContext types.
+     migrations  Commands to manage migrations.
+
+Use "dotnet ef [command] --help" for more information about a command.
+
+As you can see above, there are three main EF commands available: database, dbcontext and migrations. The following table lists all EF commands and sub commands.
+
+![image](https://user-images.githubusercontent.com/67912894/123238204-ec397380-d4fb-11eb-88ec-41a57571e8a8.png)
+
+Let's see available options for each command.
+
+## Database Update
+
+`dotnet ef database update`
+
+Usage: dotnet ef database update [arguments] [options]
+
+Arguments:
+
+`<MIGRATION>` The target migration. If '0', all migrations will be reverted. Defaults to the last migration.
+
+Options:
+
+      -c|--context <DBCONTEXT>               The DbContext to use.
+      -p|--project <PROJECT>                 The project to use.
+      -s|--startup-project <PROJECT>         The startup project to use.
+      --framework <FRAMEWORK>                The target framework.
+      --configuration <CONFIGURATION>        The configuration to use.
+      --runtime <RUNTIME_IDENTIFIER>         The runtime to use.
+      --msbuildprojectextensionspath <PATH>  The MSBuild project extensions path. Defaults to "obj".
+      --no-build                             Don't build the project. Only use this when
+                                         the build is up-to-date.
+## Add Migration
+
+`dotnet ef migrations add`
+
+Usage: dotnet ef migrations add [arguments] [options]
+
+Arguments:
+
+<NAME>  The name of the migration.
+
+Options:
+
+     -o|--output-dir <PATH>                 The directory (and sub-namespace) to use. Paths are relative to the project directory. Defaults to "Migrations".
+       --json                                 Show JSON output.
+       -c|--context <DBCONTEXT>               The DbContext to use.
+       -p|--project <PROJECT>                 The project to use.
+       -s|--startup-project <PROJECT>         The startup project to use.
+       --framework <FRAMEWORK>                The target framework.
+       --configuration <CONFIGURATION>        The configuration to use.
+       --runtime <RUNTIME_IDENTIFIER>         The runtime to use.
+       --msbuildprojectextensionspath <PATH>  The MSBuild project extensions path. Defaults to "obj".
+       --no-build                             Don't build the project. Only use this 
+                                         when the build is up-to-date.
+
+
+For More Visit [CLI Commands For Migration](https://www.entityframeworktutorial.net/efcore/cli-commands-for-ef-core-migration.aspx)
+
 # Working With Database
 
 Data access is an important part of almost any software application. ASP.NET Core supports a variety of data access options, including Entity Framework Core (and Entity Framework 6 as well), and can work with any .NET data access framework. The choice of which data access framework to use depends on the application's needs. Abstracting these choices from the ApplicationCore and UI projects, and encapsulating implementation details in Infrastructure, helps to produce loosely coupled, testable software.
