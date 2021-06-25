@@ -10,3 +10,6 @@ Dictionary is defined under System.Collection.Generic namespace. It is dynamic i
 * In Dictionary, key must be unique. Duplicate keys are not allowed if you try to use duplicate key then compiler will throw an exception.  
 * In Dictionary, you can only store same types of elements.  
 * The capacity of a Dictionary is the number of elements that Dictionary can hold  
+
+![image](https://user-images.githubusercontent.com/46965212/123429724-e53a6000-d5e4-11eb-92bf-aa277b59cc77.png)
+![image](https://user-images.githubusercontent.com/46965212/123429782-fa16f380-d5e4-11eb-8784-e70260aab41f.png)
