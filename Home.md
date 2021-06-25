@@ -276,7 +276,7 @@ We have Following different streams
 * [Collections](Collections.md)
     * [ArrayList](ArrayList.md#ArrayList)
     * [Hashtable](Hashtable.md#Hashtable)
-    * [Generics ](Generics .md#Generics )
+    * [Generics ](Generics.md#Generics)
     * [SortedList](SortedList.md#SortedList)
     * [Stack](Stack.md#Stack)
     * [Queue](Queue.md#Queue)
