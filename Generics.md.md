@@ -1,4 +1,7 @@
-C# | Generics – Introduction
+## C# | Generics – Introduction  
+
+![image](https://user-images.githubusercontent.com/46965212/123426661-4e1fd900-d5e1-11eb-8df1-a715da5b7853.png)  
+
 
 In C#, generic means not specific to a particular data type.  
 C# allows you to define generic classes, interfaces, abstract classes, fields, methods, static methods, properties, events, delegates, and operators using the type parameter and without the specific data type.  
