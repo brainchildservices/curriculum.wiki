@@ -251,3 +251,14 @@ in Visual Studio
 
      * Debug > Start Without Debugging
 
+
+
+## Tasks:-
+
+1. Create A simple Webapp to implement Entityframework.Core
+1. Create a database StudentDB
+1. it should contain 2 tables, `StudentDetails` & `Grades`
+1. Grades Containing:- GradeID, Grade.
+1. StudentDetails Containing:- StudentID, Name, Department, Age & Grade..
+
+add migration using entity framework core
