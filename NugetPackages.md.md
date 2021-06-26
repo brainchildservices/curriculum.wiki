@@ -119,3 +119,9 @@ NuGet packages can be installed into a .NET project of some kind. For this walkt
        }
 
 ## [Related video](https://sec.ch9.ms/ch9/d0e2/e27f282c-f6ba-4a58-8f67-687d2d88d0e2/InstallAndUseANugetPackageWith.NETCLI_high.mp4)
+
+
+# Tasks
+
+1. Try to Install NuGet Package for _**Microsoft.EntityFrameworkCore**_ using manage NuGet packages.
+2. Try to Install NuGet Package for _**Microsoft.EntityFrameworkCore.SqlServer**_ using `install-package` Command.
