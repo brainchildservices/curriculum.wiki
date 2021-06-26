@@ -15,3 +15,14 @@
 - REF Link:
    - https://www.freecodecamp.org/news/a-quick-intro-to-dependency-injection-what-it-is-and-when-to-use-it-7578c84fa88f/
 
+# Task
+
+Suppose your Client class needs to use two service classes, Implement Dependency injection using Constructor Injection. Use IService as Interface name
+
+## Hints:-
+
+1. This is a widely used way to implement DI.
+1. Dependency Injection is done by supplying the DEPENDENCY through the class’s constructor when creating the instance of that class.
+1. Injected component can be used anywhere within the class.
+1. Recommended to use when the injected dependency, you are using across the class methods.
+1. It addresses the most common scenario where a class requires one or more dependencies.
