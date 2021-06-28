@@ -134,8 +134,7 @@ Create a List of employees, Add new employees, View all employess, Insert an Emp
 
 2. Write a program to create a List of class Student.  
 Studentclass has properties: Name(string), age(short), Marks(int) , grade(char)  
-Create a List of Student, Add new Students, View all Students, Insert a Student at index 3, View updated Student List, Remove some Students and View updated Student List, Sort Students by Name,  View updated Student List
-
+Create a List of Student, Add new Students, View all Students, Insert a Student at index 3, View updated Student List, Remove some Students and View updated Student List
 
 References:  
 https://www.c-sharpcorner.com/article/c-sharp-list/  
