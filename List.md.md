@@ -81,8 +81,74 @@ https://dotnetfiddle.net/SQ9a2h
 
 **How to find an element in a C# List?**  
 The IndexOf method finds an item in a List. The IndexOf method returns -1 if there are no items found in the List.  
-* IndexOf to return to search from start to end  
-https://dotnetfiddle.net/htYeUl  
+* IndexOf with one parameter(item to be searched), to search from start to end  
+`ListName.IndexOf(ValueToBeSearched);`  
+https://dotnetfiddle.net/WE1Yfs  
+https://dotnetfiddle.net/eWe6wT  
+
+* IndexOf with two parameters: Item to be searched as well as the index where the search should start.  
+`ListName.IndexOf(ValueToBeSearched, IndexWhereSearchShouldStart);`  
+https://dotnetfiddle.net/UnxiDJ  
+
+* The LastIndexOf method finds an item from the end of List.  
+`ListName.LastIndexOf(ValueToBeSearched);`    
+https://dotnetfiddle.net/vIXDjB  
+
+**How to sort a C# List elements?**  
+The Sort method of List<T> sorts all items of the List using the QuickSort algorithm.  
+`ListName.Sort();`    
+https://dotnetfiddle.net/Nqjkif  
+
+**How to reverse a C# List elements?**  
+The Reverse method of List<T> reverses the order all items in the List.  
+`ListName.Reverse();`      
+https://dotnetfiddle.net/i55sfx  
+
+**Creating a User Defined List of objects**
+* We are going to create a class Author.  
+Author has properties: name(string), age(short), title(string), mvp(bool), pubdate(DateTime):  
+Author has parameterized Constructor to get values for all the properties.  
+https://dotnetfiddle.net/h0DkQ7  
+
+* Adding using System.Collections.Generic; namespace  
+Creating a List of Authors in Main method  
+https://dotnetfiddle.net/I5BZGs  
+
+* Creating object of Author with the arguments for the Constructor Parameter  
+And adding the created object to the List
+https://dotnetfiddle.net/MLntco  
+Instead of creating object and then adding it to the List, this can be done in a single step.  
+The right side of object creation goes inside the Add method.  
+https://dotnetfiddle.net/lYSwih  
+
+Adding other objects to the List.  
+https://dotnetfiddle.net/gufQZ6  
+
+* Iterating through the List to print all the items in the List  
+https://dotnetfiddle.net/CnMUjr  
+
+Exercise:  
+1. Write a program to create a List of class Employee.  
+Employee class has properties: Name(string), age(short), Identity(int) , DOB(DateTime), Designation(string)  
+Create a List of employees, Add new employees, View all employess, Insert an Employee at index 2, View updated Employee List, Remove some Employees and View updated Employee List  
+
+2. Write a program to create a List of class Student.  
+Studentclass has properties: Name(string), age(short), Marks(int) , grade(char)  
+Create a List of Student, Add new Students, View all Students, Insert a Student at index 3, View updated Student List, Remove some Students and View updated Student List  
+
+
+References:  
+https://www.c-sharpcorner.com/article/c-sharp-list/  
+https://www.geeksforgeeks.org/c-sharp-list-class/  
+https://www.tutorialsteacher.com/csharp/csharp-list  
+https://www.c-sharpcorner.com/UploadFile/mahesh/create-a-list-of-objects-in-C-Sharp/  
+
+
+
+
+
+
+
 
 
 
