@@ -47,15 +47,50 @@ https://dotnetfiddle.net/q857ry
 If the datatype of the Key and the value in Add method doesn't match the datatype of Key and Value in Dictionary declaration, error is thrown.  
 https://dotnetfiddle.net/k22wpF  
 
-How to access/read elements in a Dictionary?
+**How to access/read elements in a Dictionary?**  
 
-Elements of the Dictionary can be accessed using the [] and the key value.
+Elements of the Dictionary can be accessed using the [] and the key value.  
 `DictionaryName[key];`  
 https://dotnetfiddle.net/N9MHvT  
 
-We can iterate through the Dictionary using the for each loop.
-We would use the .Key and .Value property for that and using the DictionaryEntry object
-https://dotnetfiddle.net/SbCQTz
+We can iterate through the Dictionary using the for each loop in two ways.  
+1. Lazy way. Generalizing the key and value as var and using it to iterate over the Dictionary.   
+https://dotnetfiddle.net/UgE9At  
+
+2. The Perfect way(statically typed):  Using the KeyValuePair and specifying the the data type of the Key and Value  
+https://dotnetfiddle.net/7knF9q  
+
+**How to change an element in the Dictionary?**  
+The value in a dictionary can be updated by using its key as the key is unique for every value.  
+https://dotnetfiddle.net/rL6VL6  
+
+**How to remove an item from a Dictionary**  
+*Remove  
+The Remove method removes an item with the specified key from the collection.  
+https://dotnetfiddle.net/qZ3E1T  
+
+* Clear  
+The Clear method of Dictionary removes all the Key-Value pairs from the Dictionary.
+https://dotnetfiddle.net/fWFKeh  
+
+**How to check the availability of key/value pair in Dictionary ?**  
+In Dictionary, you can check whether the given pair is present or not using the following methods:  
+
+* ContainsKey: This method is also used to check whether the Dictionary contains a specific key.  
+* ContainsValue: This method is used to check whether the Dictionary contains a specific value.  
+https://dotnetfiddle.net/9o1esO  
+
+**Exercise:**  
+
+Create a Dictionary with int key and string value.  
+Add items to the Dictionary.  
+Show all the keys of the Dictionary.  
+Show all the Values of the Dictionary.  
+Show all the Key-Value pairs of the Dictionary.  
+Delete 2 Key-Value pairs of the Dictionary.  
+Show all the contents of the Dictionary using Lazy way and the Perfect way.  
+Clear all contents of the Hashtable  
+Show all the contents of the Dictionary.  
 
 
 
@@ -70,4 +105,6 @@ https://www.geeksforgeeks.org/c-sharp-dictionary-with-examples/
 https://www.tutorialsteacher.com/csharp/csharp-dictionary  
 https://www.geeksforgeeks.org/difference-between-hashtable-and-dictionary-in-c-sharp/  
 https://www.geeksforgeeks.org/c-sharp-dictionary-add-method/
+https://social.technet.microsoft.com/wiki/contents/articles/48007.c-different-ways-of-iterating-over-a-dictionary-and-their-performance.aspx  
+https://www.tutorialspoint.com/how-to-update-the-value-stored-in-a-dictionary-in-chash  
 
