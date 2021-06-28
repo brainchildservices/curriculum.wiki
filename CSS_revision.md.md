@@ -39,6 +39,7 @@ The CSS rule below will be applied to the HTML element with `id="para1"`:
      }
 
 `<p id="para1">Hello World!</p>`
+
 `<p>This paragraph is not affected by the style.</p>`
 
 OutPut
