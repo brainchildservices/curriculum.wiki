@@ -54,7 +54,7 @@ You can use Jsfiddle.net to Test the above codes.
 
 go to https://jsfiddle.net/ and copy paste the code into js Fiddle.
 
-## Slide 3 Downwards
+## Slide 4
 
 # Is JavaScript a case-sensitive language?
 
