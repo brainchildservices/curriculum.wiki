@@ -1,25 +1,24 @@
 *  **What is internet, websites, browsers**
 
 **[slide-1]**     
-WHAT IS INTERNET
-    - The Internet is a vast network that connects computers all over the world. 
+- WHAT IS INTERNET
+   - The Internet is a vast network that connects computers all over the world. 
      Through the Internet, people can share information and communicate from anywhere with an Internet connection.
-    - Together, all publicly accessible websites constitute the World Wide Web.
+   - Together, all publicly accessible websites constitute the World Wide Web.
 
 **[slide-2]**
-WHAT IS WEBSITE
-    - A website is a collection of linked web pages (plus their associated resources) that share a unique domain name.
-     Each web page of a given website provides explicit links—most of the time 
-     in the form of clickable portion of text—that allow the user to move from one page of the website to another.
-    - The ideas of a web page and a website are especially easy to confuse for a website that contains only one web page. 
+- WHAT IS WEBSITE
+   - ![maxresdefault](https://user-images.githubusercontent.com/29180114/123598081-c0770000-d811-11eb-8b97-61cef24aa735.jpg)
+   - The ideas of a web page and a website are especially easy to confuse for a website that contains only one web page. 
      Such a website is sometimes called a single-page website.
 
+
+
 **[slide-3]**
-WHAT IS WEBPAGE
-    - A web page is a simple document displayable by a browser. 
-      Such documents are written in the HTML language 
-      (which we look into in more detail in other articles). 
-      A web page can embed a variety of different types of resources such as:
+- WHAT IS WEBPAGE
+   - ![image](https://user-images.githubusercontent.com/29180114/123596156-683efe80-d80f-11eb-9b75-398ad13fcbb8.png)
+ 
+   - A web page can embed a variety of different types of resources such as:
 
         - style information — controlling a page's look-and-feel
         - scripts — which add interactivity to the page
@@ -33,16 +32,17 @@ WHAT IS A WEB SERVER
         - 
 
 **[slide-5]**
-WHAT IS A SEARCH ENGINE
-    - Search engines are a common source of confusion on the web.
+- WHAT IS A SEARCH ENGINE
+   - Search engines are a common source of confusion on the web.
       A search engine is a special kind of website that helps users find web pages from other websites.
-        - Browser : is a piece of software that retrieves and displays web pages
-        - Search engine : is a website that helps people find web pages from other websites.
+   - ![image](https://user-images.githubusercontent.com/29180114/123596534-f0bd9f00-d80f-11eb-9e9c-b6de12cbf0a8.png)
+   - Browser : is a piece of software that retrieves and displays web pages
+   - Search engine : is a website that helps people find web pages from other websites.
 
 [slide-6]
-WHAT IS A WEB BROWSER 
-    - "A web browser, or simply 'browser,' is an application used to access and view websites. Common web browsers include Microsoft Edge, Internet     Explorer, Google Chrome, Mozilla Firefox, and Apple Safari. 
-      The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
+- WHAT IS A WEB BROWSER 
+   - "A web browser, or simply 'browser,' is an application used to access and view websites. Common web browsers include Microsoft Edge, Internet     Explorer, Google Chrome, Mozilla Firefox, and Apple Safari. 
+   - The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
 
 **[slide-7]**
 HTML
@@ -51,26 +51,29 @@ HTML
  - Structure of a Web page
  - HTML Elements tell how to display content
 
+**[slide-8]**
 * **UI/UX**
 
-**[slide-8]**
-UI DESIGN 
-    - User interface design is a purely digital practice. It considers all the visual,
-        interactive elements of a product interface—including buttons, icons, spacing, 
-        typography, color schemes, and responsive design.
-    - The goal of UI design is to visually guide the user through a product’s interface.
-        It’s all about creating an intuitive experience that doesn’t require the user to think too much!
+- ![image](https://user-images.githubusercontent.com/29180114/123597500-0a131b00-d811-11eb-8d69-bfeecfbc4565.png)
 
 **[slide-9]**
-UX DESIGN 
-    - User experience design is the process of developing and improving the quality of interaction
-        between a user and all facets of a company.
-    - UX design is NOT about visuals; it focuses on the overall feel of the experience.
+- UI DESIGN 
+   - User interface design is a purely digital practice. It considers all the visual,
+        interactive elements of a product interface—including buttons, icons, spacing, 
+        typography, color schemes, and responsive design.
+   - The goal of UI design is to visually guide the user through a product’s interface.
+        It’s all about creating an intuitive experience that doesn’t require the user to think too much!
 
 **[slide-10]**
-* **sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. )**
+- UX DESIGN 
+   - User experience design is the process of developing and improving the quality of interaction
+        between a user and all facets of a company.
+   - UX design is NOT about visuals; it focuses on the overall feel of the experience.
 
-These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
+**[slide-11]**
+* **Websites developed by our students(  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. )**
+
+- These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
 Sure you can add colors to the milestones in our path.
 
     - https://jeriebentoadvocates.com/
@@ -78,8 +81,8 @@ Sure you can add colors to the milestones in our path.
     - brainchildservices.com
     - planshub.in
 
-**[slide-11&12]**
-* **market opportunity ( Salary rate project, Scope, Future)** 
+**[slide-12&13]**
+* **Market opportunity ( Salary rate project, Scope, Future)** 
 
     - Full-stack development is one of the milestones in the field of advanced technology. 
       It’s also the most demanding professions around the world. 
@@ -97,3 +100,6 @@ Sure you can add colors to the milestones in our path.
 
 - Ref Link:
    - https://www.crampete.com/blogs/future-of-a-full-stack-developer-in-india/
+   - https://www.geeksforgeeks.org/difference-between-search-engine-and-web-browser/
+   - https://aufaitux.com/blog/how-become-ui-ux-designer/
+   - https://www.facebook.com/teamvega2018/photos/what-is-webpage/1379961935483410/
