@@ -19,3 +19,5 @@ Creating a website with float
  * Use float to create a homepage with a navbar, header, footer, left content and main content. as shown below
 
 ![image](https://user-images.githubusercontent.com/67912894/123608481-69c2f380-d81c-11eb-879a-4c357b3e2177.png)
+
+Ref:- https://www.w3schools.com/css/css_float.asp
