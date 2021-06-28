@@ -82,3 +82,7 @@ Sure you can add colors to the milestones in our path.
       This is primarily because of its demand and the lack of skilled professionals in this domain. On average, 
       a full-stack developer in India earns INR 9.24 LPA. The pay varies depending on experience, job location, 
       company size, etc. An experienced full-stack developer can earn INR 16 LPA, and a fresher can expect minimum INR 5–6 LPA to start with.
+
+
+- Ref Link:
+   - https://www.crampete.com/blogs/future-of-a-full-stack-developer-in-india/
