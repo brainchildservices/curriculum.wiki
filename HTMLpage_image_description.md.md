@@ -6,6 +6,7 @@
 
 1. Your photo should be professional. It should not exceed a size of 100 mb 
        in passport size( photo should not have to be passport photo but only size)
+2. Photo can be added in the way , adding image in wiki.(for tutors)
 
 **slide-3**
 
