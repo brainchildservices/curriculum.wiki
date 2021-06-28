@@ -63,7 +63,7 @@ You can remove an item or items from a Hashtable. The Hashtable class provides 2
 2. Clear  
 
 * Remove  
-The Remove() method has one parameter that is of object type. We need an pass that key to the Remove method which should be removed from the Hashtable. Remove(object)  
+The Remove() method has one parameter that is of object type. We need to pass a key to the Remove method which should be removed from the Hashtable. Remove(object)  
 https://dotnetfiddle.net/SCmqse  
 
 * Clear  
