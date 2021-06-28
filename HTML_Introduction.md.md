@@ -8,7 +8,9 @@
 
 **[slide-2]**
 - WHAT IS WEBSITE
-   - ![maxresdefault](https://user-images.githubusercontent.com/29180114/123598081-c0770000-d811-11eb-8b97-61cef24aa735.jpg)
+   - A website is a collection of linked web pages (plus their associated resources) that share a unique domain name. Each web page of a given website provides explicit links—most of the time in the form of clickable portion of text—that allow the user to move from one page of the website to another.
+   - To access a website, type its domain name in your browser address bar, and the browser will display the website's main web page, or homepage (casually referred as "the home")
+![image](https://user-images.githubusercontent.com/29180114/123600734-93781c80-d814-11eb-86d4-6a5904bf9f48.png)
    - The ideas of a web page and a website are especially easy to confuse for a website that contains only one web page. 
      Such a website is sometimes called a single-page website.
 
