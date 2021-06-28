@@ -6,7 +6,7 @@ WHAT IS INTERNET
      Through the Internet, people can share information and communicate from anywhere with an Internet connection.
     - Together, all publicly accessible websites constitute the World Wide Web.
 
-**[slide-1]**
+**[slide-2]**
 WHAT IS WEBSITE
     - A website is a collection of linked web pages (plus their associated resources) that share a unique domain name.
      Each web page of a given website provides explicit links—most of the time 
@@ -14,7 +14,7 @@ WHAT IS WEBSITE
     - The ideas of a web page and a website are especially easy to confuse for a website that contains only one web page. 
      Such a website is sometimes called a single-page website.
 
-**[slide-1]**
+**[slide-3]**
 WHAT IS WEBPAGE
     - A web page is a simple document displayable by a browser. 
       Such documents are written in the HTML language 
@@ -25,26 +25,26 @@ WHAT IS WEBPAGE
         - scripts — which add interactivity to the page
         - media — images, sounds, and videos.
 
-**[slide-1]**
+**[slide-4]**
 WHAT IS A WEB SERVER
     - A web server is a computer hosting one or more websites. "Hosting" means that 
       all the web pages and their supporting files are available on that computer. 
       The web server will send any web page from the website it is hosting to any user's browser, per user request.
         - 
 
-**[slide-1]**
+**[slide-5]**
 WHAT IS A SEARCH ENGINE
     - Search engines are a common source of confusion on the web.
       A search engine is a special kind of website that helps users find web pages from other websites.
         - Browser : is a piece of software that retrieves and displays web pages
         - Search engine : is a website that helps people find web pages from other websites.
 
-[slide-1]
+[slide-6]
 WHAT IS A WEB BROWSER 
     - "A web browser, or simply 'browser,' is an application used to access and view websites. Common web browsers include Microsoft Edge, Internet     Explorer, Google Chrome, Mozilla Firefox, and Apple Safari. 
       The primary function of a web browser is to render HTML, the code used to design or 'mark up' webpages".
 
-**[slide-1]**
+**[slide-7]**
 HTML
  - Hyper Text Markup Language
  - Standard Markup Language for creating webpages
@@ -53,7 +53,7 @@ HTML
 
 * **UI/UX**
 
-**[slide-1]**
+**[slide-8]**
 UI DESIGN 
     - User interface design is a purely digital practice. It considers all the visual,
         interactive elements of a product interface—including buttons, icons, spacing, 
@@ -61,13 +61,13 @@ UI DESIGN
     - The goal of UI design is to visually guide the user through a product’s interface.
         It’s all about creating an intuitive experience that doesn’t require the user to think too much!
 
-**[slide-1]**
+**[slide-9]**
 UX DESIGN 
     - User experience design is the process of developing and improving the quality of interaction
         between a user and all facets of a company.
     - UX design is NOT about visuals; it focuses on the overall feel of the experience.
 
-**[slide-1]**
+**[slide-10]**
 * **sample websites students developed (  brainchildschool.com, brainchildservices.com, planshub.in, jerriebento etc. )**
 
 These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
@@ -78,7 +78,7 @@ Sure you can add colors to the milestones in our path.
     - brainchildservices.com
     - planshub.in
 
-**[slide-1]**
+**[slide-11&12]**
 * **market opportunity ( Salary rate project, Scope, Future)** 
 
     - Full-stack development is one of the milestones in the field of advanced technology. 
