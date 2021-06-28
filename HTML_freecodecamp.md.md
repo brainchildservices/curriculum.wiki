@@ -1,14 +1,18 @@
-- explain insutrcutions on how student should do html/css task on freecodecamp.
-
-1. create a login
-2. which tasks to complete
-3. Allowed time etc
-
+**[slide-1]**
 FREECODECAMP
    - freeCodeCamp.org is a friendly community where you can learn to code for free.
+   - Start your HTML learning from freecodecamp.
 
-LOGIN TO CODE
-   - https://www.freecodecamp.org/
+**[slide-2]**
+1. create a login.
 
-START YOUR CODING WITH HTML(1 DAY)
+- https://www.freecodecamp.org/
+- Or you can use any of the options shown below to login.
+![image](https://user-images.githubusercontent.com/29180114/123608031-0769f300-d81c-11eb-99df-97c6a856891f.png)
+
+**[slide-3]**
+2. Which tasks to be complete.
    - https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
+
+3. Allowed time etc
+   - 1 day could be enough to finish.
