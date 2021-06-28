@@ -78,7 +78,7 @@ HTML
 - These are proud results what we achieved by our coding skills we learned from BrainchildSchool. 
 Sure you can add colors to the milestones in our path.
 
-    - https://jeriebentoadvocates.com/
+    - jeriebentoadvocates
     - brainchildschool.com
     - brainchildservices.com
     - planshub.in
