@@ -8,11 +8,42 @@ CSS selectors are used to "find" (or select) the HTML elements you want to style
 
  The element selector selects HTML elements based on the element name.
 
+Example 
+
+Here, all `<p>` elements on the page will be center-aligned, with a `red` text color: 
+
+     p {
+       text-align: center;
+       color: red;
+     }
+
+Output
+
+![image](https://user-images.githubusercontent.com/67912894/123595814-fa92d280-d80e-11eb-91b5-77d77516b6d5.png)
+
+### Slide-1 - Downwards
+
 ## CSS ID SELECTOR
 
 * The id selector uses the id attribute of an HTML element to select a specific element.
 * The id of an element is unique within a page, so the id selector is used to select one unique element!
 * To select an element with a specific id, write a hash (#) character, followed by the id of the element.
+
+Example
+
+The CSS rule below will be applied to the HTML element with `id="para1"`: 
+
+     #para1 {
+       text-align: center;
+       color: red;
+     }
+
+`<p id="para1">Hello World!</p>`
+`<p>This paragraph is not affected by the style.</p>`
+
+OutPut
+
+![image](https://user-images.githubusercontent.com/67912894/123596192-75f48400-d80f-11eb-9e71-2c663951d548.png)
 
 ### Slide 2
 
