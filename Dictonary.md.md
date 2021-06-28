@@ -82,7 +82,7 @@ https://dotnetfiddle.net/9o1esO
 
 **Exercise:**  
 
-Create a Dictionary with int key and string value.  
+1. Create a Dictionary with int key and string value.  
 Add items to the Dictionary.  
 Show all the keys of the Dictionary.  
 Show all the Values of the Dictionary.  
@@ -91,6 +91,11 @@ Delete 2 Key-Value pairs of the Dictionary.
 Show all the contents of the Dictionary using Lazy way and the Perfect way.  
 Clear all contents of the Hashtable  
 Show all the contents of the Dictionary.  
+
+2. Exercise2:
+Create a C# program that uses a Dictionary to store a list of Employees. First prepare a class called Employees.cs with two properties (name and salary) and a ToString() method to print the result.
+Then define a Dictionary and request the information (name and age) of three people from the user.
+To end the program it prints the data of the Employees going through the list of data.  
 
 
 
