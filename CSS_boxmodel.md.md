@@ -1,10 +1,12 @@
-Slide 1
+## Slide 1
 
 # CSS BOX MODEL 
 
 * CSS box model is a container which contains multiple properties including borders, margin, padding and the content itself. 
 * It is used to create the design and layout of web pages. It can be used as a toolkit for customizing the layout of different elements. 
 * The web browser renders every element as a rectangular box according to the CSS box model.
+
+## Slide 2
 
 ## Border Area
 
@@ -18,6 +20,8 @@ Slide 1
 
 ![image](https://user-images.githubusercontent.com/67912894/123610092-e6a29d00-d81d-11eb-8065-b04484f6f94f.png)
 
+## Slide 3
+
 ## Margin Area
 
 * This area consists of space between border and margin. 
@@ -25,10 +29,12 @@ Slide 1
 * Margins are used to create space around elements, outside of any defined borders.
 * CSS has properties for specifying the margin for each side of an element:
             
-  * margin-top
-  * margin-right
-  * margin-bottom
-  * margin-left
+  * margin-top :- Sets the top margin of an element
+  * margin-right :- Sets the right margin of an element
+  * margin-bottom :- Sets the bottom margin of an element
+  * margin-left :- Sets the left margin of an element
+
+## Slide 3 Downwards
 
 ### Example
 
@@ -42,6 +48,8 @@ Set different margins for all four sides of a `<p>` element:
       }
 
 ![image](https://user-images.githubusercontent.com/67912894/123610397-2ec1bf80-d81e-11eb-8925-8442f49132d0.png)
+
+## Slide 4
 
 ## Padding Area
 
@@ -57,6 +65,8 @@ Set different margins for all four sides of a `<p>` element:
 ![image](https://user-images.githubusercontent.com/29180114/118644938-f03aed00-b7fb-11eb-9453-5254d60dae08.png)
 
 #
+
+## Slide 5
 
 ## Tasks
 
