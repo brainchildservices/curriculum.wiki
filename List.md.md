@@ -59,17 +59,17 @@ https://dotnetfiddle.net/SKMlXk
 https://dotnetfiddle.net/JwDs7w  
 
 **How to remove an item from a List**  
-*Remove  
+* Remove  
 The Remove method removes the first occurrence of the given item in the List.  
 `ListName.Remove(SomeValue);`  
 https://dotnetfiddle.net/Ogkld9  
 
-*RemoveAt  
+* RemoveAt  
 The RemoveAt method removes an item at the given position  
 `ListName.Remove(SomeIndex);`  
 https://dotnetfiddle.net/ESmqb1  
 
-*RemoveRange  
+* RemoveRange  
 The RemoveRange method removes a list of items from the starting index to the number of items  
 `ListName.RemoveAt(SomeIndex, Count);`  
 https://dotnetfiddle.net/NZ9xme  
@@ -79,9 +79,10 @@ The Clear method of List removes all elements from the List.
 `ListName.Clear();`  
 https://dotnetfiddle.net/SQ9a2h  
 
-
-
-
+**How to find an element in a C# List?**  
+The IndexOf method finds an item in a List. The IndexOf method returns -1 if there are no items found in the List.  
+* IndexOf to return to search from start to end  
+https://dotnetfiddle.net/htYeUl  
 
 
 
