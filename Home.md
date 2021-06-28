@@ -278,6 +278,7 @@ We have Following different streams
     * [Hashtable](Hashtable.md#Hashtable)
     * [Generics ](Generics.md#Generics)
     * [Dictonary](Dictonary.md#Dictonary)
+    * [List](List.md#List)
     * [SortedList](SortedList.md#SortedList)
     * [Stack](Stack.md#Stack)
     * [Queue](Queue.md#Queue)
