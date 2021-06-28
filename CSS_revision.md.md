@@ -106,6 +106,20 @@ A color can be defined in any of the following ways:
 * The HSL color model defines a given color according to its hue, saturation, and lightness components. An optional alpha component represents the color's transparency.
 * Many designers find HSL more intuitive than RGB, since it allows hue, saturation, and lightness to each be adjusted independently. HSL can also make it easier to create a set of matching colors (such as when you want multiple shades of a single hue).
 
+### Slide 3 Downwards 2
+
+Examples
+
+`<h1 style="color:Tomato;">Hello World</h1>`
+
+`<p style="color:DodgerBlue;">Lorem ipsum...</p>`
+
+`<p style="color:MediumSeaGreen;">Ut wisi enim...</p>`
+
+Output
+
+![image](https://user-images.githubusercontent.com/67912894/123596735-2a8ea580-d810-11eb-8029-9f413c490653.png)
+
 ### Slide 4
 
 # CSS POSITION
@@ -124,6 +138,31 @@ There are six values for the position property:
 * sticky (experimental): the element is treated like a relative value until the scroll location of the viewport reaches a specified threshold, at which point the element takes a fixed position where it is told to stick.
 * inherit: the position value doesn’t cascade, so this can be used to specifically force it to, and inherit the positioning value from its parent.
 
+Example:-
+
+     div.static {
+       position: static;
+       border: 3px solid #73AD21;
+     }
+
+Output
+
+![image](https://user-images.githubusercontent.com/67912894/123597037-77727c00-d810-11eb-8ed6-48c42708ff4b.png)
+
+### Slide 4 Downwards 2 
+
+Example:-
+
+     div.relative {
+       position: relative;
+       left: 30px;
+       border: 3px solid #73AD21;
+     }
+
+Output
+
+![image](https://user-images.githubusercontent.com/67912894/123597210-a983de00-d810-11eb-911d-514785145b48.png)
+
 ### Slide 5
 
 # CSS FONT
@@ -137,6 +176,30 @@ Start with the font you want, and end with a generic family
 The font names should be separated with comma.
 
 Font-size, Font-style etc. can be used for styling your text element.
+
+### Slide 5 Downwards
+
+Examples:-
+
+     .p1 {
+       font-family: "Times New Roman", Times, serif;
+     }
+
+     .p2 {
+       font-family: Arial, Helvetica, sans-serif;
+     }
+
+     .p3 {
+       font-family: "Lucida Console", "Courier New", monospace;
+     }
+
+     <p class="p1">This is a paragraph, shown in the Times New Roman font.</p>
+     <p class="p2">This is a paragraph, shown in the Arial font.</p>
+     <p class="p3">This is a paragraph, shown in the Lucida Console font.</p>
+
+Output
+
+![image](https://user-images.githubusercontent.com/67912894/123597565-1eefae80-d811-11eb-9ce5-27f205fdbed8.png)
 
 ### Slide 6
 
@@ -167,4 +230,3 @@ The vertical-align property sets the vertical alignment of an element.
        text-align: Center;
        vertical-align : Middle;
        }
-
