@@ -4,6 +4,7 @@ FREECODECAMP
    - Start your HTML learning from freecodecamp.
 
 **[slide-2]**
+
 1. create a login.
 
 - https://www.freecodecamp.org/
@@ -11,6 +12,7 @@ FREECODECAMP
 ![image](https://user-images.githubusercontent.com/29180114/123608031-0769f300-d81c-11eb-99df-97c6a856891f.png)
 
 **[slide-3]**
+
 2. Which tasks to be complete.
    - https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
 
