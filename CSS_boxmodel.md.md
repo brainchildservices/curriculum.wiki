@@ -60,7 +60,7 @@ Set different margins for all four sides of a `<p>` element:
 
 ## Tasks
 
-Exercise:
+Exercise: Set the left margin of <h1> to "20px".
 
      <!DOCTYPE html>
      <html>
