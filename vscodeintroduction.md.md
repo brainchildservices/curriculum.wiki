@@ -59,6 +59,10 @@ GET STARTED WITH VS CODE
     - Source Control
       - VS Code ships with a Git source control manager (SCM) extension.
     - The Debugger
+      - One of the key features of Visual Studio Code is its great debugging support. 
+      - VS Code's built-in debugger helps accelerate your edit, compile and debug loop.
+      - ![image](https://user-images.githubusercontent.com/29180114/123745493-fa0d4100-d8cd-11eb-877c-54698acdc4f4.png)
+
     - The Extensions
       - An extension is a small package you can load into VS Code that makes working with various resources easier.
       - You can manage extensions via the extension icon in the Activity Bar. Once you click on the icon, you should immediately see a list of the most popular extensions in the Extension Marketplace.
@@ -73,3 +77,5 @@ GET STARTED WITH VS CODE
     - You can use the integrated terminal just like you would a typical console by typing commands, getting output, etc.
 
 - REF Link: 
+   - https://code.visualstudio.com/docs/setup/windows
+   - https://code.visualstudio.com/docs/editor/debugging
