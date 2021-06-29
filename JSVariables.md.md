@@ -40,3 +40,6 @@ Another special thing about variables is that they can contain just about anythi
 **_Note: We say variables contain values. This is an important distinction to make. Variables aren't the values themselves; they are containers for values. You can think of them being like little cardboard boxes that you can store things in._**
 
 ![image](https://user-images.githubusercontent.com/67912894/123752234-3c3a8080-d8d6-11eb-917e-d12d0a48cf4b.png)
+
+
+Ref:- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Variables
