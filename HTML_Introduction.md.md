@@ -18,7 +18,7 @@
 
 **[slide-3]**
 - WHAT IS WEBPAGE
-   - ![image](https://user-images.githubusercontent.com/29180114/123596156-683efe80-d80f-11eb-9b75-398ad13fcbb8.png)
+   - FIND A BETTER IMAGE.
  
    - A web page can embed a variety of different types of resources such as:
 
