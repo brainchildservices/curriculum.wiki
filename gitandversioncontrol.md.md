@@ -7,7 +7,7 @@
    - it is a version control system that you download onto your computer.
    - In order to check if you already have Git installed on your computer you can type the command git --version in the terminal.
 
-**SLIDE- 1**
+**SLIDE- 2**
 
 - VERSION CONTROL
  
@@ -23,7 +23,7 @@
     - You can also ask certain users to review your code. 
     - For personal projects, version control allows you to keep track of your work and easily navigate among the many versions of the files you create, whilst also maintaining an online backup.
 
-**SLIDE- 1**
+**SLIDE- 3**
 
 - GITHUB
    - GitHub is a company founded in 2008 that makes tools which integrate with git.
@@ -32,23 +32,26 @@
    - It lets you and others work together on projects from anywhere.
    - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
 
-**SLIDE- 1**
+**SLIDE- 4**
 
    - Github Branches
        - Branching is the way to work on different versions of a repository at one time.
        - By default your repository has one branch named main which is considered to be the definitive branch. 
          We use branches to experiment and make edits before committing them to main.
        - Here at GitHub, our developers, writers, and designers use branches for keeping bug fixes and feature work separate from our main (production) branch. 
-         When a change is ready, they merge their branch into main.
+       - When a change is ready, they merge their branch into main.
+       - You can View/access your github repository branches from Github like,
+![image](https://user-images.githubusercontent.com/29180114/123749279-de586980-d8d2-11eb-80c8-b2ea03ea1b8b.png)
 
-**SLIDE- 1**
+
+**SLIDE- 5**
 
     - Commit changes
        - On GitHub, saved changes are called commits. 
        - Each commit has an associated commit message, which is a description explaining why a particular change was made. 
        - Commit messages capture the history of your changes, so other contributors can understand what you’ve done and why.
 
-**SLIDE- 1**
+**SLIDE- 6**
 
     - Pull Request
        - Pull Requests are the heart of collaboration on GitHub. 
@@ -60,32 +63,32 @@
     - Merge your Pull Request
        - In this final step, it’s time to bring your changes together – merging your created branch into the main branch.
 
-**SLIDE- 1**
+**SLIDE- 7**
 
 - GIT INSTALLATION
    - Get 'git' intalled using -> (https://git-scm.com/) 
    - Below are some recommended installation instructions, to keep things simple. However, if you know what these options do, and want to change them to suit you, go ahead:
-    
-    1. For “Select Components”, check:
+    1. ![image](https://user-images.githubusercontent.com/29180114/123748383-c207fd00-d8d1-11eb-8de4-dddc9a4b1c66.png)
+    2. For “Select Components”, check:
         - “Git Bash Here”
         - “Git GUI Here”
         - “Git LFS (Large File Support)”
         - “Associate .git* …”
         - “Associate .sh …”
-    2. When prompted to choose the default editor, pick Notepad or if available, Notepad++ (a free graphical text editor designed for coding you can download here).
-    3. For “Adjusting the name of the initial branch in new repositories”, select: “Override the default…” and write in “main”.
-    4. For “Adjust your PATH environment”, select: “Git from the command line and also…”
-    5. For “Choose HTTPS transport backend”, select: “Use the OpenSSL library”
-    6. For “Configuring the line ending conversions”, select: “Checkout Windows-style,…”
-    7. For “Choose the default behavior of git pull”, select: “Default (fast-forward or merge)”
-    8. For “Choose a credential helper”, select: “Git Credential Manager Core”
-    9. For “Configure the terminal emulator …”, select: “Use MinTTY …”
-    10. For “Configure extra options”, select:
+    3. When prompted to choose the default editor, pick Notepad or if available, Notepad++ (a free graphical text editor designed for coding you can download here).
+    4. For “Adjusting the name of the initial branch in new repositories”, select: “Override the default…” and write in “main”.
+    5. For “Adjust your PATH environment”, select: “Git from the command line and also…”
+    6. For “Choose HTTPS transport backend”, select: “Use the OpenSSL library”
+    7. For “Configuring the line ending conversions”, select: “Checkout Windows-style,…”
+    8. For “Choose the default behavior of git pull”, select: “Default (fast-forward or merge)”
+    9. For “Choose a credential helper”, select: “Git Credential Manager Core”
+    10. For “Configure the terminal emulator …”, select: “Use MinTTY …”
+    11. For “Configure extra options”, select:
         - “Enable file system caching”
 
         For any configurations not listed here, select the default option.
 
-**SLIDE- 1**
+**SLIDE- 8**
 
 GETTING STARTED WITH GIT
    - You need to do this step the first time you use git on a computer.
@@ -96,7 +99,7 @@ GETTING STARTED WITH GIT
             git config --global user.name "yourGitHubUserName"
             git config --global user.email "yourGitHubEmail"
 
-**SLIDE- 1**
+**SLIDE- 9**
 - WHAT IS A GIT REPOSITORY
    - The repository is the .git folder inside our project folder. It will track all the changes made to the files in our project and record that history over time.
    - The repository that we have on our computer is referred to as the local repository.
@@ -104,6 +107,8 @@ GETTING STARTED WITH GIT
    - It is important to use a remote repository in order to be able to collaborate with other people as well as to backup our projects in case something happens to our laptop or computer.
 
    - ![repo](https://user-images.githubusercontent.com/29180114/118806491-c7325f00-b8c4-11eb-9987-ea2530dc0b6a.png)
+
+**SLIDE- 10**
 
 - THE COMMIT,PULL,PUSH MANTRA
    - Will help you in git workflow.
@@ -115,8 +120,11 @@ GETTING STARTED WITH GIT
     - **Push**(git push)
         - Once you are up to date, you can push your changes - at this point in time your local copy and the online copy of the files will be the same.
 
+**SLIDE- 11**
+
 - REF Link:
    - https://ourcodingclub.github.io/tutorials/git/
    - https://www.earthdatascience.org/workshops/intro-version-control-git/basic-git-commands/
+   - https://www.javatpoint.com/how-to-install-git-on-windows (refer for git gui installation process images)
 
 
