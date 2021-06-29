@@ -37,6 +37,7 @@ IComparer interface has **method Compare**. This method compares two objects and
 2. Implement the method Compare in the created class to return an int value  
 3. Create object of the class 
 4. The overloads of the Method Sort can take  IComparer. So pass the created object as parameter to the Sort method.  
+https://dotnetfiddle.net/p3u668  
 
 Exercises:  
 1. Write a program to create a List of class Employee.  
