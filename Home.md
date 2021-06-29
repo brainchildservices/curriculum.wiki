@@ -284,6 +284,7 @@ We have Following different streams
     * [SortedList](SortedList.md#SortedList)
     * [Stack](Stack.md#Stack)
     * [Queue](Queue.md#Queue)
+* [IDisposable Interface in C#](IDisposable.md)
 * [Enums](enums.md)
     * [Enum declarations](enums.md#enum-declarations)
     * [Enum modifiers](enums.md#enum-modifiers)
