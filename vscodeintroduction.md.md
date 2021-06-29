@@ -8,6 +8,8 @@ GET STARTED WITH VS CODE
     - VS Code is the open SOurce Editor from microsoft
     - This editor builds on top of decades of editor experience from Microsoft
     - The code of the editor is completely Open Source, and there’s no payment required to use it.
+    - ![image](https://user-images.githubusercontent.com/29180114/123744584-9afafc80-d8cc-11eb-8c59-8e433abfcf35.png)
+
 
 **SLIDE- 3**
 
