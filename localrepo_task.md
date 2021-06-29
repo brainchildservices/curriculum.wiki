@@ -1,5 +1,13 @@
+**SLIDE-1**
+
+- Create a repository locally and push to Github repo.
+
+**SLIDE-2**
+
 - Create a new repository on GitHub. **To avoid errors, do not initialize the new repository with README, license, or gitignore files. You can add these files after your project has been pushed to GitHub.**
- 
+
+**SLIDE-3** 
+
 - Create a local git repository
  
    1. When creating a new project on your local machine using git, you'll first create a new repository (or often, 'repo', for short).
@@ -11,6 +19,8 @@
    2. To initialize a git repository in the root of the folder, run the git init command:
  
             $ git init -b main
+
+**SLIDE-4**
 
    3. Add a new file to the repo
     - Go ahead and add a new file to the project, using any text editor you like or running a touch command.
@@ -30,6 +40,8 @@
             $ git commit -m "First commit"
             # Commits the tracked changes and prepares them to be pushed to a remote repository. To remove this commit and modify the file, use 'git reset --soft HEAD~1' and commit and add the file again.
 
+**SLIDE-5**
+
    5. At the top of your GitHub repository's Quick Setup page, click to copy the remote repository URL. 
      - ![copy-remote-repository-url-quick-setup](https://user-images.githubusercontent.com/29180114/118916291-47e86e00-b94c-11eb-85ae-78fd528fb1ab.png)
 
@@ -45,3 +57,6 @@
             $ git push origin main
             # Pushes the changes in your local repository up to the remote repository you specified as the origin
 
+
+- REF Link:
+   - https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
