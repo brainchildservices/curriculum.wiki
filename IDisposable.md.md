@@ -6,3 +6,4 @@ IDisposable is an interface that contains a single method, Dispose(), for releas
 References:  
 https://www.c-sharpcorner.com/UploadFile/b08196/idisposable-interface-in-C-Sharp/  
 https://www.youtube.com/watch?v=nQCoy9csNk4  
+https://www.webtrainingroom.com/csharp/idisposable-implementation-example  
