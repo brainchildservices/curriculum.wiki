@@ -72,7 +72,7 @@ We have Following different streams
     * [Syntax (Right & Wrong Syntax with Explanation).](jsvariablesSyntax.md#html)
     * [Naming Variables.](Namingjsvariables.md#html)
     * [Default Value?](Defaultjsvariables.md#html)
-    * JS030AIT [Complicated Exercise.](jsvariables.md#html)
+    * JS030AIT [Complicated Exercise.](jsTasks.md#html)
         
 * JS031AID [JSConstant](constant.md)
     * [What is Constant?](jsconstant.md#html)
