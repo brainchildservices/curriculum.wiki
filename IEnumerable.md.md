@@ -26,8 +26,22 @@ The enumerator is an object that can return each item in a collection, one by on
 Right-click and go to IEnumerator and click on "Go to Defintion".  
 ![image](https://user-images.githubusercontent.com/46965212/123796237-89cce280-d902-11eb-8206-c692ddcb820e.png)  
 It has two methods called MoveNext and Reset. It has a property called Current.  
+* Current returns the item at the current position in the sequence.  
+− It is a read-only property.  
+− It returns a reference of type object, so an object of any type can be returned.  
 
+* MoveNext is a method that advances the enumerator’s position to the next item in the collection. It also returns a Boolean value, indicating whether the new position is a valid position or is beyond the end of the sequence.  
+− If the new position is valid, the method returns true.  
+− If the new position isn’t valid (that is, the current position is beyond the end),the method returns false.  
 
+* Reset is a method that resets the position to the initial state.  
+
+**IEnumerable vs IEnumerator interface**  
+ 
+* IEnumerable and IEnumerator are both interfaces.  
+* IEnumerable has just one method called GetEnumerator. This method returns another type which is an interface that interface is IEnumerator.  
+* If we want to implement enumerator logic in any collection class, it needs to implement IEnumerable interface (either generic or non-generic)  .
+* IEnumerable has just one method whereas IEnumerator has two methods (MoveNext and Reset) and a property Current.  
 
 References:  
 https://www.youtube.com/watch?v=zyhGO4GXTQI  
