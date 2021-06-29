@@ -18,7 +18,7 @@ As there can be many different data members for the object, comparison of two ob
 **IComparable**  
 We can see from the error that it is asking to implement IComparable.  
 IComparable interface is used to sort elements and compare the current instance with another object of the same type.  
-The CompareTo method of the IComparable interface returns an int value that shows how two elements are related.  
+The **CompareTo **method of the IComparable interface returns an int value that shows how two elements are related.  
 * Sorting the List objects by ID:  
 https://dotnetfiddle.net/ymdYZO  
 
@@ -31,10 +31,25 @@ https://dotnetfiddle.net/rProTh
 **IComparer Interface:**  
 IComparable is going to help until you have complete control of user-defined class, but let's say you want to apply sorting on a class on which you don't have control.  Meaning you can't change the implementation of a class; e.g., when you access some class from DLL, you can use them but you can't change their implementation.  
 
-In order to achieve sorting on such classes, the IComparer interface is used.  
-This method compare two objects and returns a value indicating whether one is less than, equal to or greater than other  
+In order to achieve sorting on such classes, the IComparer interface is used.   
+IComparer interface has **method Compare**. This method compares two objects and returns a value indicating whether one is less than, equal to or greater than other.  
+1. Create a class that inherits IComparer interface  
+2. Implement the method Compare in the created class to return an int value  
+3. Create object of the class 
+4. The overloads of the Method Sort can take  IComparer. So pass the created object as parameter to the Sort method.  
 
+Exercises:  
+1. Write a program to create a List of class Employee.  
+Employee class has properties: Name(string), age(short), Identity(int) , DOB(DateTime), Designation(string)  
+Create a List of employees, Add new employees.  
+Use IComparable interface to Sort by Name, Age, Identity, DOB and Designation.  
+Print results to show result of sorting by each field.
 
+2. Write a program to create a List of class Student.
+Studentclass has properties: Name(string), age(short), Marks(int) , grade(char)
+Create a List of Student, Add new Students.  
+Use IComparer interface to Sort by Name, age, Marks, grade
+Print results to show result of sorting by each field.
 
 
 
