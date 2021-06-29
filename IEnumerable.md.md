@@ -44,6 +44,10 @@ It has two methods called MoveNext and Reset. It has a property called Current.
 * IEnumerable has just one method whereas IEnumerator has two methods (MoveNext and Reset) and a property Current.  
 
 References:  
-https://www.youtube.com/watch?v=zyhGO4GXTQI  
+https://www.youtube.com/watch?v=zyhGO4GXTQI   
+http://www.differencebetween.net/technology/difference-between-ienumerable-and-ienumerator/  
+https://www.csharpstar.com/difference-between-ienumerator-and-ienumerable-interface-csharp/  
+https://www.c-sharpcorner.com/UploadFile/0c1bb2/ienumerable-interface-in-C-Sharp/  
+
 
 
