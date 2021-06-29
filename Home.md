@@ -279,6 +279,7 @@ We have Following different streams
     * [Generics ](Generics.md#Generics)
     * [Dictonary](Dictonary.md#Dictonary)
     * [List](List.md#List)
+    * [IComparable Vs IComparer Interface In C#](IComparableVsICompareInterface.md#List)
     * [SortedList](SortedList.md#SortedList)
     * [Stack](Stack.md#Stack)
     * [Queue](Queue.md#Queue)
