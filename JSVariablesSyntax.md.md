@@ -1,4 +1,6 @@
-*  **VARIABLES SYNTAX**
+### Slide 1
+
+# VARIABLES SYNTAX
 
 1. **var**
      * var variableName = "Varable-Value;" // Right Syntax
@@ -19,6 +21,8 @@
 
             var placeName = Brainchild; // Quotation mark ( " " ) is missing.
 
+### Slide 2
+
 2.  **let**
 
      * let variableName = "Varable-Value;" // Right Syntax
@@ -34,6 +38,8 @@
       
 
             var placeName = Brainchild; // Quotation mark ( " " ) is missing.
+
+### Slide 3
 
 3.  **const** 
 
