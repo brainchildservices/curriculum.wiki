@@ -1,92 +1,104 @@
-*  **WHAT IS JAVASCRIPT VARIABLES?**
+### Slide 1
 
-   * **Variables** are used to store information to be referenced & manipulated in a computer program.
+# WHAT IS JAVASCRIPT VARIABLES?
+
+   *  `Variables` are used to store information to be referenced & manipulated in a computer program.
    *  In programming, a variable is a value that can be changed depending on the conditions or information being passed to the program.
-   *  Before you use a variable in a JavaScript program, you must declare it. Variables are declared with the **var** keyword
+   *  Before you use a variable in a JavaScript program, you must declare it. Variables are declared with the `var` keyword
    *  Variables can be thought of as named containers.
    *  You can place data into these containers and then refer to the data simply by naming the container.
-   *  You can also declare multiple variables with the same var keyword
+   *  You can also declare multiple variables with the same `var` keyword
 
+### Slide 2
 
-*  **Declaring Variables?**
+## Declaring Variables?
 
 In JavaScript, we can declare a variable in different ways by using different keywords. Each keyword holds some specific reason or feature in JavaScript. Basically we can declare variables in three different ways by using **var, let** and **const** keyword. Each keyword is used in some specific conditions.
 
-   * **var** : This keyword is used to declare variable globally. If you used this keyword to declare variable then the variable can accessible globally and changeable also. It is good for a short length of codes, if the codes get huge then you will get confused.
+   * `var` : This keyword is used to declare variable globally. If you used this keyword to declare variable then the variable can accessible globally and changeable also. It is good for a short length of codes, if the codes get huge then you will get confused.
 
-   * **let** : This keyword is used to declare variable locally. If you used this keyword to declare variable then the variable can accessible locally and it is changeable as well. It is good if the code gets huge.
+   * `let` : This keyword is used to declare variable locally. If you used this keyword to declare variable then the variable can accessible locally and it is changeable as well. It is good if the code gets huge.
 
-   *  **const** : This keyword is used to declare variable globally. If you used this keyword to declare variable then the variable can accessible globally and it is not changeable.
+   *  `const` : This keyword is used to declare variable globally. If you used this keyword to declare variable then the variable can accessible globally and it is not changeable.
 
+### Slide 3
 
+## VARIABLES SYNTAX
 
-*  **VARIABLES SYNTAX**
+### var
 
-1. **var**
-     * var variableName = "Varable-Value;" // Right Syntax
+* `var variableName = "Varable-Value;" // Right Syntax`
 
-        Eg: 
+Example: 
 
-            var name = "Brainchild";
+      var name = "Brainchild";
 
-            var age= 20;
+      var age= 20;
 
-            var placeName = "Brainchild";
+      var placeName = "Brainchild";
 
-     * var variableName = "Varable-Value" // Wrong Syntax
+* `var variableName = "Varable-Value" // Wrong Syntax`
 
-        Eg:       
+Example:        
       
-             var name = "Brainchild" // Semicolon ( ; ) is missing.
+      var name = "Brainchild" // Semicolon ( ; ) is missing.
 
-            var placeName = Brainchild; // Quotation mark ( " " ) is missing.
+      var placeName = Brainchild; // Quotation mark ( " " ) is missing.
 
-2.  **let**
+### Slide 3 DownWards
 
-     * let variableName = "Varable-Value;" // Right Syntax
+### let
 
-       Eg: 
+* `let variableName = "Varable-Value;" // Right Syntax`
 
-            var placeName = "Cochin";
+Example: 
+
+      var placeName = "Cochin";
 
 
-     * var variableName = "Varable-Value"; // Wrong Syntax
+* `var variableName = "Varable-Value"; // Wrong Syntax`
 
-       Eg:       
+Example:        
       
-
-            var placeName = Brainchild; // Quotation mark ( " " ) is missing.
-
-3.  **const** 
-
-     * const variableName = "Varable-Value;" // Right Syntax
-
-       Eg: 
-
-            const placeName = "Cochin";
+      var placeName = Brainchild; // Quotation mark ( " " ) is missing.
 
 
-     * var variableName = Varable-Value; // Wrong Syntax
+### Slide 3 DownWards
 
-       Eg:       
+### const
+
+* `const variableName = "Varable-Value;" // Right Syntax`
+
+Example:
+
+      const placeName = "Cochin";
+
+* `var variableName = Varable-Value; // Wrong Syntax`
+
+Example:   
       
+      var placeName = Cochin; // Quotation mark ( " " ) is missing.
+      var placeName = "Cochin"; // not a Constant variable.
 
-            var placeName = Cochin; // Quotation mark ( " " ) is missing.
-            var placeName = "Cochin"; // not a Constant variable.
-
-            Const placeName = "Cochin"; 
-            placeName = "Brainchild"; //cannot change the value of a constant.
+      Const placeName = "Cochin"; 
+      placeName = "Brainchild"; //cannot change the value of a constant.
 
 
-*  **NAMING VARIABLES?**
-      * Though you can name the variables as you like, it is a good programming practice to give descriptive and meaningful names to the variables. Moreover, variable names should start with a letter and they are case sensitive. Hence the variables **studentname** and **studentName** are different because the letter n in a name is different (n and N).
+### Slide 4
 
-*  **RULES FOR NAMING A VARIABLE?**
-     1. var cannot be a variable name, var is a Reserved Keyword
-     2. A variable name Should not Start with Numbers
+## NAMING VARIABLES
+
+* Though you can name the variables as you like, it is a good programming practice to give descriptive and meaningful names to the variables. Moreover, variable names should start with a letter and they are case sensitive. Hence the variables `studentname` and `studentName` are different because the letter n in a name is different (n and N).
+
+*  RULES FOR NAMING A VARIABLE?
+
+     1. `var` cannot be a variable name, `var` is a Reserved Keyword
+     2. A variable name _Should not Start_ with Numbers
      3. Special Characters are not allowed.
 
-*  **JAVASCRIPT IDENTIFIERS?**
+### Slide 5
+
+## JAVASCRIPT IDENTIFIERS?
 
 All JavaScript variables must be identified with unique names.
 
@@ -96,14 +108,16 @@ Identifiers can be short names (like x and y) or more descriptive names (age, su
 
 The general rules for constructing names for variables (unique identifiers) are:
 
-   * Names can contain letters, digits, underscores, and dollar signs.
-   * Names must begin with a letter
-   * Names can also begin with $ and _ (but we will not use it in this tutorial)
-   * Names are case sensitive (y and Y are different variables)
-   * Reserved words (like JavaScript keywords) cannot be used as names
+* Names can contain letters, digits, underscores, and dollar signs.
+* Names must begin with a letter
+* Names can also begin with $ and _ (but we will not use it in this tutorial)
+* Names are case sensitive (y and Y are different variables)
+* Reserved words (like JavaScript keywords) cannot be used as names
 
+### Slide 6
 
-*  **COMPLICATED EXERCISE?**
+## COMPLICATED EXERCISE?
+
  1. In one word, if it is enclosed in quotation marks, what is it?
  2. What is the keyword that declares a variable?
  3. This statement...userName = "buddy5000";...is correct only if the variable has already been ______.
