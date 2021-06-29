@@ -66,11 +66,11 @@ We have Following different streams
     * [How to use JavaScript](jshowto.md#html)
 * JS029AID [JSVariables](variables.md)
     * [What is Values & Variables?](jsvariables.md#html)
-    * [How to Use Variables?](Declarejsvariables.md#html)
+    * [Declaring a Variables?](Declarejsvariables.md#html)
+    * [Initializing variables.](DIjsvariables.md#html)
     * [Different ways to Use Variables?](Usejsvariables.md#html)
     * [Syntax (Right & Wrong Syntax with Explanation).](jsvariablesSyntax.md#html)
     * [Naming Variables.](Namingjsvariables.md#html)
-    * [Declaring and initializing variables.](DIjsvariables.md#html)
     * [Default Value?](Defaultjsvariables.md#html)
     * JS030AIT [Complicated Exercise.](jsvariables.md#html)
         
