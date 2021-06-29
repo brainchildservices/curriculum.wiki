@@ -1,15 +1,20 @@
-* **What is Operators?**
+## Slide 1
 
-   In JavaScript, an operator is a special symbol used to perform operations on operands (values and variables).
+# What is Operators?**
+
+In JavaScript, an operator is a special symbol used to perform operations on operands (values and variables).
 
 For example,
 
-       2 + 3; // 5
-   Here `+` is an operator that performs addition, and `2` and `3` are operands.
+    2 + 3; // 5
+
+Here `+` is an operator that performs addition, and `2` and `3` are operands.
 
 ***
 
-*  **Different Types of JavaScript Operator**
+## Slide 2
+
+## Different Types of JavaScript Operator
 
    1. Assignment Operators
    1. Arithmetic Operators
@@ -18,7 +23,10 @@ For example,
    1. Bitwise Operators
    1. String Operators
    1. Other Operators
+
 ***
+
+## Slide 3
 
 1. JavaScript Assignment Operators
 
@@ -36,6 +44,8 @@ Here's a list of commonly used assignment operators:
            once we learn arithmetic operators.
 
 ***
+
+## Slide 4
 
 2. JavaScript Arithmetic Operators
 
@@ -80,6 +90,8 @@ Here's a list of commonly used assignment operators:
    
 ***
 
+## Slide 4
+
 3. JavaScript Comparison Operators
 
       Comparison operators **compare** two values and return a boolean value, either `true` or `false`. For example,
@@ -92,6 +104,8 @@ Here's a list of commonly used assignment operators:
   Here's a list of Comparison Operators:
 
 ![image](https://user-images.githubusercontent.com/67912894/118794971-bc250200-b8b7-11eb-8853-b70a1c264f76.png)
+
+## Slide 4 DownWards
 
 Example 2: Comparison operators in JavaScript
 
@@ -112,6 +126,7 @@ Example 2: Comparison operators in JavaScript
     console.log(2 !== 2); // false
 
 ***
+## Slide 5
 
 4. JavaScript Logical Operators
 
@@ -142,6 +157,8 @@ Example 2: Comparison operators in JavaScript
 
 ***
 
+## Slide 6
+
 5. JavaScript Bitwise Operators
 
   Bitwise operators perform operations on binary representations of numbers.
@@ -151,6 +168,8 @@ Example 2: Comparison operators in JavaScript
   Bitwise operators are rarely used in everyday programming.
 
 ***
+
+## Slide 7
 
 6. **JavaScript String Operators**
 
@@ -172,6 +191,8 @@ Example 2: Comparison operators in JavaScript
        JavaScript tutorial
 
 ***
+
+## Slide 8
 
 7. Other JavaScript Operators
 
