@@ -1,4 +1,8 @@
+**SLIDE-1**
+
 **Validate your HTML code**
+
+**SLIDE-2**
 
   Please Clone the [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting) to your Local Storage, to Continue
 
@@ -6,8 +10,11 @@
 
   once you open the index page, you can see a window like this.
 
+**SLIDE-2(DOWNWARDS)**
+
   ![image](https://user-images.githubusercontent.com/67912894/118978760-53ac5280-b995-11eb-8451-9623624dcc80.png)
 
+**SLIDE-3**
 
   _**Tasks**_
 
@@ -23,13 +30,17 @@
 
           2. Click on the Raw button, then You'll get the URL for your HTML file.
 
+**SLIDE-4**
+
     * Check By File Upload:- You can upload a file from your Local Drive and check
 
-       ![image](https://user-images.githubusercontent.com/67912894/118983810-742adb80-b99a-11eb-85b4-885d429d3d41.png)
+![image](https://user-images.githubusercontent.com/67912894/118983810-742adb80-b99a-11eb-85b4-885d429d3d41.png)
+
+**SLIDE-5**
 
     * Check By Text Input:- You can copy paste your codes as text and check.
 
-       ![image](https://user-images.githubusercontent.com/67912894/119094557-d7fee400-ba2e-11eb-88b9-7f810f41c804.png)
+![image](https://user-images.githubusercontent.com/67912894/119094557-d7fee400-ba2e-11eb-88b9-7f810f41c804.png)
 
 ***
 
