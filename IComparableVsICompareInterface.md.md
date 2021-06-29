@@ -28,6 +28,14 @@ https://dotnetfiddle.net/HMpl9X
 Sorting the List objects by Name  
 https://dotnetfiddle.net/rProTh  
 
+**IComparer Interface:**  
+IComparable is going to help until you have complete control of user-defined class, but let's say you want to apply sorting on a class on which you don't have control.  Meaning you can't change the implementation of a class; e.g., when you access some class from DLL, you can use them but you can't change their implementation.  
+
+In order to achieve sorting on such classes, the IComparer interface is used.  
+This method compare two objects and returns a value indicating whether one is less than, equal to or greater than other  
+
+
+
 
 
 
@@ -36,3 +44,4 @@ https://www.c-sharpcorner.com/article/icomparable-vs-icomparer-interface-in-c-sh
 https://www.csharpstar.com/difference-between-icomparable-and-icomparer-interface-csharp/   
 https://www.youtube.com/watch?v=aBXoqJRMToQ&t=809s  
 https://stackoverflow.com/questions/10160770/how-to-print-list-as-table-in-console-application  
+https://www.c-sharpcorner.com/UploadFile/mahesh/compare-strings-in-C-Sharp/   
