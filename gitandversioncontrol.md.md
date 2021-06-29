@@ -1,9 +1,14 @@
+**SLIDE- 1**
+
 - GIT
    - Git is an open-source, version control tool created in 2005 by developers working on the Linux operating system;
    - Git is a version control system that developers use all over the world. 
    - It helps you track different versions of your code and collaborate with other developers.
    - it is a version control system that you download onto your computer.
    - In order to check if you already have Git installed on your computer you can type the command git --version in the terminal.
+
+**SLIDE- 1**
+
 - VERSION CONTROL
  
     - Version control allows you to keep track of your work and helps you to easily explore the changes you have made, be it data, coding scripts, notes, etc.
@@ -18,6 +23,7 @@
     - You can also ask certain users to review your code. 
     - For personal projects, version control allows you to keep track of your work and easily navigate among the many versions of the files you create, whilst also maintaining an online backup.
 
+**SLIDE- 1**
 
 - GITHUB
    - GitHub is a company founded in 2008 that makes tools which integrate with git.
@@ -26,16 +32,24 @@
    - It lets you and others work together on projects from anywhere.
    - Register yourself to github -> (https://github.com/) .. connect to the world of developers.
 
+**SLIDE- 1**
+
    - Github Branches
        - Branching is the way to work on different versions of a repository at one time.
        - By default your repository has one branch named main which is considered to be the definitive branch. 
          We use branches to experiment and make edits before committing them to main.
        - Here at GitHub, our developers, writers, and designers use branches for keeping bug fixes and feature work separate from our main (production) branch. 
          When a change is ready, they merge their branch into main.
+
+**SLIDE- 1**
+
     - Commit changes
        - On GitHub, saved changes are called commits. 
        - Each commit has an associated commit message, which is a description explaining why a particular change was made. 
        - Commit messages capture the history of your changes, so other contributors can understand what you’ve done and why.
+
+**SLIDE- 1**
+
     - Pull Request
        - Pull Requests are the heart of collaboration on GitHub. 
        - When you open a pull request, you’re proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch.
@@ -46,6 +60,7 @@
     - Merge your Pull Request
        - In this final step, it’s time to bring your changes together – merging your created branch into the main branch.
 
+**SLIDE- 1**
 
 - GIT INSTALLATION
    - Get 'git' intalled using -> (https://git-scm.com/) 
@@ -70,6 +85,8 @@
 
         For any configurations not listed here, select the default option.
 
+**SLIDE- 1**
+
 GETTING STARTED WITH GIT
    - You need to do this step the first time you use git on a computer.
     - Setup your profile:
@@ -79,6 +96,7 @@ GETTING STARTED WITH GIT
             git config --global user.name "yourGitHubUserName"
             git config --global user.email "yourGitHubEmail"
 
+**SLIDE- 1**
 - WHAT IS A GIT REPOSITORY
    - The repository is the .git folder inside our project folder. It will track all the changes made to the files in our project and record that history over time.
    - The repository that we have on our computer is referred to as the local repository.
