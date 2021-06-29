@@ -76,6 +76,8 @@ GET STARTED WITH VS CODE
     - By default, the terminal is a legacy command prompt (cmd.exe) on Windows or Bash on Linux and macOS.
     - You can use the integrated terminal just like you would a typical console by typing commands, getting output, etc.
 
+**SLIDE- 10**
+
 - REF Link: 
    - https://code.visualstudio.com/docs/setup/windows
    - https://code.visualstudio.com/docs/editor/debugging
