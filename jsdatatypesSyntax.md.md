@@ -65,9 +65,74 @@ A number type can also be `+Infinity`, `-Infinity`, and `NaN` (not a number). Fo
      const x1 = "34.00";// In quotes, represents as strings, not a number
      const x2 = "34";//In quotes, represents as strings, not a number
 
+## Slide 5
 
+# JavaScript BigInt
 
+In JavaScript, `Number` type can only represent numbers less than **(253 - 1)** and more than **-(253 - 1)**. However, if you need to use a larger number than that, you can use the `BigInt `data type.
 
+A `BigInt` number is created by appending n to the end of an integer. For example,
 
+     // BigInt value
+     const value1 = 900719925124740998n;
 
+     // Adding two big integers
+     const result1 = value1 + 1n;
+     console.log(result1); // "900719925124740999n"
 
+     const value2 = 900719925124740998n;
+
+     // Error! BitInt and number cannot be added
+     const result2 = value2 + 1; 
+     console.log(result2); // BigInt value
+     const value1 = 900719925124740998n;
+
+## Slide 6
+
+     // Adding two big integers
+     const result1 = value1 + 1n;
+     console.log(result1); // "900719925124740999n"
+
+     const value2 = 900719925124740998n;
+
+  `Wrong Syntax Example`
+
+     // Error! BitInt and number cannot be added
+     const result2 = value2 + 1; 
+     console.log(result2); 
+
+_**Output**_
+
+     900719925124740999n
+     Uncaught TypeError: Cannot mix BigInt and other types
+
+_Note: BigInt was introduced in the newer version of JavaScript and is not supported by many browsers including Safari_
+
+## Slide 7
+
+# JavaScript Boolean
+
+This data type represents logical entities. `Boolean` represents one of two values: `true` or `false`. This type is usually used to check if something is correct or incorrect.
+
+For example,
+
+    const dataChecked = true;
+    const valueCounted  = false;
+
+Example 
+
+    var x = 5;
+    var y = 5;
+    var z = 6;
+    (x == y)       // Returns true
+    (x == z)       // Returns false
+
+`Wrong Syntax Example`
+
+     var x = 5;
+     var y = 5;
+     var z = 6;var x = 5;
+     var y = 5;
+     var z = 6;
+     (x == y)       // Returns true
+     (x == z)       // Returns false
