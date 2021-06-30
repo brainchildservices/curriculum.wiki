@@ -1,4 +1,5 @@
   * **Do your CSS validation**
+
 **SLIDE- 1**
     - Basically, it is a matter of checking whether your CSS code is well formed and doesn't contain any syntax errors.
 
