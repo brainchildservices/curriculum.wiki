@@ -25,5 +25,5 @@ Choose the correct comparison operator to alert `true`, when `x` is equal to `y`
 # Task 4
 
      var age = n;
-     var voteable = (age ? 18)  "Too young"  "Old enough";
+     var voteable = (age ? 18) ? "Too young" ? "Old enough";
      alert(voteable);
