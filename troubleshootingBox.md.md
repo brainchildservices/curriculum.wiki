@@ -29,9 +29,13 @@ The image
 
 **SLIDE-5**
 
-  Youtube Link:- https://www.youtube.com/watch?v=rIO5326FgPE&t=53s
+  Please Clone the [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting) to your Local Storage, to Continue
 
 **SLIDE-6**
+
+  Youtube Link:- https://www.youtube.com/watch?v=rIO5326FgPE&t=53s
+
+**SLIDE-7**
 
   To Learn More, Visit :
 
@@ -42,5 +46,3 @@ The image
 
 
 ***
-
-  Please Clone the [Troubleshooting Reposittory](https://github.com/brainchildservices/Troubleshooting) to your Local Storage, to Continue
