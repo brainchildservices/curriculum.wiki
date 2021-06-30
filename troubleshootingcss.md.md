@@ -1,9 +1,10 @@
   * **Do your CSS validation**
 
 **SLIDE- 1**
-    - Basically, it is a matter of checking whether your CSS code is well formed and doesn't contain any syntax errors.
 
-    - A good strategy is to validate your code regularly. One service that can do this is the W3C Markup Validation Service, which allows 
+- Basically, it is a matter of checking whether your CSS code is well formed and doesn't contain any syntax errors.
+
+- A good strategy is to validate your code regularly. One service that can do this is the W3C Markup Validation Service, which allows 
     you to point to your code, and returns a list of errors:
 
     ![validator](https://user-images.githubusercontent.com/67912894/119087821-5ce50000-ba25-11eb-899e-abdc6f7c90e5.png)
