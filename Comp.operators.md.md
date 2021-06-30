@@ -1,3 +1,5 @@
+## Slide 1
+
 # Comparison Operators
 
 Comparison operators are used in logical statements to determine equality or difference between variables or values.
