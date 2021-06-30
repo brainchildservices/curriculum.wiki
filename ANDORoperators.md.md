@@ -1,3 +1,5 @@
+# Slide 1
+
 # Logical AND (&&)
 
 The logical AND (&&) operator (logical conjunction) for a set of operands is true if and only if all of its operands are true. It is typically used with Boolean (logical) values. When it is, it returns a Boolean value. However, the && operator actually returns the value of one of the specified operands, so if this operator is used with non-Boolean values, it will return a non-Boolean value.
@@ -11,6 +13,8 @@ The logical AND (&&) operator (logical conjunction) for a set of operands is tru
 ## Syntax
 
       expr1 && expr2
+
+# Slide 2
 
 ### Examples
 
@@ -27,6 +31,8 @@ The following code shows examples of the && (logical AND) operator.
      a7 = 'Cat' && false      // t && f returns false
      a8 = ''    && false      // f && f returns ""
      a9 = false && ''         // f && f returns false
+
+# Slide 3
 
 ## Conversion rules for booleans
 
