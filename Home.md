@@ -100,7 +100,7 @@ We have Following different streams
     * [What is Datatypes?](jsdatatypes.md#html)
     * [How to Use Datatypes?](jsHowToDatatypes.md#html)
     * [Different ways/types to Use Datatypes?](Waystojsdatatypes.md#html)
-    * [Syntax (Right & Wrong Syntax with Explanation).](Syntaxjsdatatypes.md#html)
+    * [Syntax (Right & Wrong Syntax with Explanation).](jsdatatypesSyntax.md#html)
     * [Naming Datatypes.](Namingjsdatatypes.md#html)
     * [Declaring and initializing Datatypes.](Declaringjsdatatypes.md#html)
     * [Default Value?](Defaultjsdatatypes.md#html)
