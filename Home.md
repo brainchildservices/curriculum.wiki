@@ -99,7 +99,6 @@ We have Following different streams
 * JS035AID [JSDatatypes](datatypes.md)
     * [What is Datatypes?](jsdatatypes.md#html)
     * [How to Use Datatypes?](jsHowToDatatypes.md#html)
-    * [Different ways/types to Use Datatypes?](Waystojsdatatypes.md#html)
     * [Syntax (Right & Wrong Syntax with Explanation).](jsdatatypesSyntax.md#html)
     * [Naming Datatypes.](Namingjsdatatypes.md#html)
     * [Declaring and initializing Datatypes.](Declaringjsdatatypes.md#html)
