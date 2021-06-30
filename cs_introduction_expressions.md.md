@@ -1,8 +1,15 @@
+
+
 - Csharp expressions
+
+**SLIDE-1**
+
     - Expressions are constructed from operands and operators.
     - The operators of an expression indicate which operations to apply to the operands.
     - Examples of operators include +, -, *, /, and new. 
     - Examples of operands include literals, fields, local variables, and expressions.
+
+**SLIDE-2**
 
     - An expression containing multiple operators 
         - the precedence of the operators controls the order in which the individual operators are evaluated
