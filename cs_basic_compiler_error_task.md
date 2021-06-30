@@ -27,7 +27,7 @@ Get to Know a compiler...
                           output: 30
 
 
-**SLIDE-1**
+**SLIDE-3**
 
 - Task-2
    - solve the error and get the number as number type output.
@@ -45,7 +45,8 @@ Get to Know a compiler...
 
                             output=12.34
 
-**SLIDE-1**
+**SLIDE-4**
+
 - Task-3
 
                               using System;
