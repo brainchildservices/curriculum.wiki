@@ -1,3 +1,5 @@
+# Slide 1
+
 # JavaScript Data Types
   
   Data types are a particular type of data item that determines what operations can be applied to them. Once a variable is assigned a data type it can be 
