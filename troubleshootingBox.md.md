@@ -23,6 +23,7 @@ The image
   2. Padding Area - Clears an area around the content. The padding is transparent.
 
 **SLIDE-4(DOWNWARDS)**
+
   3. Border Area - A border that goes around the padding and content
   4. Margin Area - Clears an area outside the border. Extends the border area to include an empty area used to separate the element from its neighbors.
 
@@ -30,7 +31,7 @@ The image
 
   Youtube Link:- https://www.youtube.com/watch?v=rIO5326FgPE&t=53s
 
-**SLIDE-5**
+**SLIDE-6**
 
   To Learn More, Visit :- [Basics of CSS Box Model 1](https://www.w3schools.com/css/css_boxmodel.asp), [Basics of CSS Box Model 2](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model)
 
