@@ -1,3 +1,5 @@
+# Slide 1
+
 # Default Value
 
 The `undefined` data type represents value that is not assigned. If a variable is declared but the value is not assigned, then the value of that variable will be `undefined`. An undefined value is very similar to null value as it also makes a type of its own. The meaning of undefined is “value is not assigned”. For example,
