@@ -1,3 +1,5 @@
+**SLIDE-1&2**
+
 - **Csharp Variables**
 
     - Variables are containers for storing data values.
@@ -33,6 +35,7 @@
                         myNum = 15;
                         Console.WriteLine(myNum);
 
+**SLIDE-3,4&5**
 
 **Csharp Datatypes**
 
@@ -79,6 +82,7 @@
             - When you pass a reference type variable from one method to another, it doesn't create a new copy; instead, it passes the variable's address.
             - So, If we change the value of a variable in a method, it will also be reflected in the calling method.
 
+**SLIDE-6&7**
 
 - **C# Null**
     - The default value of a reference type variable is null when they are not initialized. Null means not refering to any object. 
