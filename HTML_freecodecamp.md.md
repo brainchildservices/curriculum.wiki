@@ -16,5 +16,5 @@ FREECODECAMP
 2. Which tasks to be complete.
    - https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
 
-3. Allowed time etc
+3. Allowed time.
    - 1 day could be enough to finish.
