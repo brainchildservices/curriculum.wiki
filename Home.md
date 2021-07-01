@@ -107,14 +107,14 @@ We have Following different streams
 
 * JS037AID [JSObjects](datatypes.md)
     * [What is Objects?](jsobjects.md#html)
-    * [Properties of Objects?](jsobjects.md#html)
-    * [Accessing an Object?](jsobjects.md#html)
-    * [Syntax (Right & Wrong Syntax with Explanation).](jsobjects.md#html)
-    * [Object Methods.](jsobjects.md#html)
-    * [Accessing Object Methods.](jsobjects.md#html)
-    * [Do Not Declare Strings, Numbers and Booleans as Objects, Why?](jsobjects.md#html)
+    * [Properties of Objects?](Propertiesobjects.md#html)
+    * [Accessing an Object?](Accessobjects.md#html)
+    * [Syntax (Right & Wrong Syntax with Explanation).](SyntaxObjects.md#html)
+    * [Object Methods.](MethodsObjects.md#html)
+    * [Accessing Object Methods.](AccessObjectsMethods.md#html)
+    * [Do Not Declare Strings, Numbers and Booleans as Objects, Why?](Dontjsobjects.md#html)
     * [Default Value?](jsobjects.md#html)
-    * JS038AIT [Complicated Exercise.](jsobjects.md#html)
+    * JS038AIT [Complicated Exercise.](Tasksjsobjects.md#html)
 
 * JS039AID [JSMethods](js_method.md) ()
 
