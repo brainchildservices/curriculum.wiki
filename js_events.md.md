@@ -7,8 +7,7 @@
     
 
 ## WHY
-    - The JavaScript onclick event is one of the most frequently utilized event types. 
-    It's a common practice to enhance websites by adding some functionality such as JavaScript button click or other elements. 
+    - The JavaScript onclick event is one of the most frequently utilized event types. It's a common practice to enhance websites by adding some functionality such as JavaScript button click or other elements. 
     - This event can be used for validating a form, warning messages and many more.
     
 ## SYNTAX - JS ONCLICK
