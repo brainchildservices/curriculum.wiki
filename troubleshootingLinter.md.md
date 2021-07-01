@@ -1,6 +1,8 @@
-* Linters
+**Linting - Analyze and format given code for syntax errors**
 
 **SLIDE-1**
+
+* Linters
 
 - Another good option to choose is a so-called Linter application, which not only points out errors, but can also flag up warnings about bad practices in 
     your CSS, and other points besides. Linters can generally be customized to be stricter or more relaxed in their error/warning reporting
