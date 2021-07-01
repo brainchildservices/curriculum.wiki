@@ -44,7 +44,7 @@
     
    - Comments are ignored by C# compiler. 
 
-**SLIDE-2**
+**SLIDE-3**
 
 - C# white space
    - White space in C# is used to separate tokens in the source file. 
@@ -53,7 +53,7 @@
    - In other places, white spaces are forbidden. 
    - The amount of space put between tokens is irrelevant for the C# compiler.
 
-**SLIDE-2**
+**SLIDE-4**
 
 - C# variables
    - A variable is an identifier which holds a value. 
@@ -63,7 +63,7 @@
    - An identifier may begin with a character or an underscore. It may not begin with a number.
    - Variable names are case sensitive. This means that Name, name, and NAME refer to three different variables.(Advantage of C# language)  
 
-**SLIDE-2(DOWNWARDS)**
+**SLIDE-4(DOWNWARDS)**
                     string name23;
                     int _col;
                     Date birth_date;
@@ -77,20 +77,20 @@
 
                     These are invalid C# identifiers. 
 
-**SLIDE-2**
+**SLIDE-5**
 
 - C# literals
    - A literal is a textual representation of a particular value of a type. 
    - Literal types include boolean, integer, floating point, string, character, and date. 
    - Technically, a literal will be assigned a value at compile time, while a variable will be assigned at runtime.  
 
-**SLIDE-2**
+**SLIDE-6**
 
 - C# operators
    - An operator is a symbol used to perform an action on some value. 
    - Operators are used in expressions to describe operations involving one or more operands. 
 
-**SLIDE-2**
+**SLIDE-7**
 
 - C# separators
    - A separator is a sequence of one or more characters used to specify the boundary between separate, independent regions in plain text or other data stream.
@@ -109,7 +109,8 @@
      - Curly brackets are also used in variable interpolation or to enclose the body of a method or a class.
      - The comma character can be used to use multiple declarations on the same line of code. 
 
-**SLIDE-2**
+**SLIDE-8**
+
 - C# keywords
 
    - A keyword is a reserved word in the C# language. 
