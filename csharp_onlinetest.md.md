@@ -1,5 +1,6 @@
 ONLINE TEST 
 
+**SLIDE-1**
 
 1. Which of the following keyword is used for including the namespaces in the program in C#?
 
@@ -8,6 +9,7 @@ ONLINE TEST
    1. exports
    1. None of the above.
 
+**SLIDE-2**
 
 2. How many Bytes are stored by ‘Long’ Data type in C# .net?
 
@@ -16,6 +18,7 @@ ONLINE TEST
    1. 2
    1. 1
 
+**SLIDE-3**
 
 3. Correct Declaration of Values to variables ‘a’ and ‘b’?
 
@@ -24,6 +27,7 @@ ONLINE TEST
    1. int a = 32; int b = 40;
    1. int a = b = 42;
 
+**SLIDE-4**
 
 4. What will be the error in the following C# code?
 
@@ -48,6 +52,7 @@ ONLINE TEST
    1. Expression (m * k) is invalid
    1. ‘m ‘ is declared in invalid format
 
+**SLIDE-5**
 
 5. Arrange the following data type in order of increasing magnitude sbyte, short, long, int.
 
@@ -56,6 +61,7 @@ ONLINE TEST
    1. short < sbyte < int < long
    1. short < int < sbyte < long
 
+**SLIDE-6**
 
 6. Which data type should be more preferred for storing a simple number like 35 to improve execution speed of a program?
 
@@ -64,6 +70,7 @@ ONLINE TEST
    1. int
    1. long
 
+**SLIDE-7**
 
 7. Correct way to define a value 6.28 in a variable ‘pi’ where value cannot be modified?
 
@@ -73,6 +80,7 @@ ONLINE TEST
    1. const float pi;
       pi = 6.28F
 
+**SLIDE-8**
 
 8. What will be the output of the following C# code?
 
@@ -93,6 +101,7 @@ ONLINE TEST
    1. NaN
    1. 0
 
+**SLIDE-9**
 
 9. What will be the output of the following C# code?
 
@@ -115,6 +124,7 @@ ONLINE TEST
    1. Delhi
    1. DelhiJaipur
 
+**SLIDE-10**
 
 10. What will be the output of the following C# code?
 
@@ -131,6 +141,7 @@ ONLINE TEST
    - BEST
    - I AM
 
+**SLIDE-11**
 
 11. Correct statement about strings are?
 
@@ -139,6 +150,7 @@ ONLINE TEST
    - a string created on heap
    - created of string on a stack or on a heap depends on the length of the string
 
+**SLIDE-12**
 
 12. Storage location used by computer memory to store data for usage by an application is?
 
@@ -147,6 +159,7 @@ ONLINE TEST
    - Variable
    - none of above
 
+**SLIDE-13**
 
 13. What will be the output of the following C# code?
 
@@ -165,6 +178,7 @@ ONLINE TEST
    - Good Morning Dr.Strange
    - Good Morning name
 
+**SLIDE-14**
 
 14. Default Type of number without decimal is?
 
@@ -173,6 +187,7 @@ ONLINE TEST
    - Int
    - Unsigned Int
 
+**SLIDE-15**
 
 15. What is the actual type of string in C#?
 
