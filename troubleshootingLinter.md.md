@@ -10,7 +10,7 @@
   JavaScript), and 
    - [CSS Lint](http://csslint.net/) (CSS only). 
 
-**SLIDE-1**
+**SLIDE-2**
 
 - These allows you to paste your code into a window, and it will flag up any errors with 
   crosses, which can then be hovered to get an error message informing you what the problem is. Dirty Markup also allows you to make fixes to your markup 
@@ -18,13 +18,16 @@
 
   ![image](https://user-images.githubusercontent.com/67912894/119098704-bb18df80-ba33-11eb-90b2-ef807045269e.png)
 
-**SLIDE-1**
+**SLIDE-3**
+
   However, it is not very convenient to have to copy and paste your code over to a web page to check its validity several times. What you really want is 
   a linter that will fit into your standard workflow with the minimum of hassle. Click to [Learn More](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS#linters)
 
 
 
 ***
+
+**SLIDE-4**
 
   Tasks:- 
 
