@@ -35,7 +35,7 @@ Try updating the code below to recreate the finished example:
      ReferenceError: catName is not defined
              <script>
 
-## Slide 1
+## Slide 2
 
 # Object basics 1
 
