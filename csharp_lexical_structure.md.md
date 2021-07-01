@@ -2,6 +2,8 @@
 
 - C# lexical structure
 
+   - ![image](https://user-images.githubusercontent.com/29180114/124079868-4dff5d80-da67-11eb-907e-383e7911b050.png)
+
    - Computer languages, like human languages, have a lexical structure. A source code of a C# program consists of tokens. Tokens are atomic code elements. In C#, we have comments, variables, literals, white spaces, operators, delimiters, and keywords.
    - C# programs are composed of characters from the Unicode character set. 
 
