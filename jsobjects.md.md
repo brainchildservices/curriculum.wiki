@@ -1,4 +1,6 @@
-* JavaScript Objects
+## Slide 1
+
+# JavaScript Objects
 
   An object is a collection of related data and/or functionality (which usually consists of several variables and functions — which are called properties 
   and methods when they are inside objects.) Let's work through an example to understand what they look like.
@@ -6,6 +8,8 @@
   To begin with, make a local copy of our html code below and save it as oojs.html. This contains very little — a <script> element for us to write our 
   source code into. We'll use this as a basis for exploring basic object syntax. While working with this example you should have your developer tools 
   JavaScript console (Press F12 or Right Click on the browser and click on inspect, then switch to Console Tab) open and ready to type in some commands.
+
+## Slide 2
 
        <!DOCTYPE html>
        <html>
@@ -27,6 +31,7 @@
            </script>
        </html>
 
+## Slide 3
 
   As with many things in JavaScript, creating an object often begins with defining and initializing a variable. Try entering the following line below the 
   JavaScript code that's already in your file, then saving and refreshing:
@@ -36,7 +41,9 @@
   Now open your browser's JavaScript console, enter person into it, and press `Enter` / `Return`. You should get a result similar to one of the 
   below lines:
 
-    ![image](https://user-images.githubusercontent.com/67912894/118820148-a02f5980-b8d3-11eb-8345-dd3fb3ef747e.png)
+![image](https://user-images.githubusercontent.com/67912894/118820148-a02f5980-b8d3-11eb-8345-dd3fb3ef747e.png)
+
+## Slide 4
 
   Congratulations, you've just created your first object. Job done! But this is an empty object, so we can't really do much with it. Let's update the 
   JavaScript object in our file to look like this:
@@ -63,13 +70,23 @@
         person.bio()
         person.greeting()
 
+## Slide 5
+
   You should be able to see below changes in your console
 
   ![image](https://user-images.githubusercontent.com/67912894/118822423-c655f900-b8d5-11eb-9cc7-f1103139a88a.png)
+
+## Slide 5 Downwards
+
   ![image](https://user-images.githubusercontent.com/67912894/118822678-fd2c0f00-b8d5-11eb-9571-d826ec09f815.png)
+
+## Slide 5 Downwards
+
   ![image](https://user-images.githubusercontent.com/67912894/118822809-1765ed00-b8d6-11eb-87ff-49c7def761c6.png)
 
   You have now got some data and functionality inside your object, and are now able to access them with some nice simple syntax!
+
+
 
   So what is going on here? Well, an object is made up of multiple members, each of which has a name (e.g. `name` and age `above`), and a value (e.g. 
   `['Bob', 'Smith']` and `32`). Each name/value pair must be separated by a comma, and the name and value in each case are separated by a colon. The 
@@ -92,116 +109,6 @@
   example sending a request to the server to be put into a database. Sending a single object is much more efficient than sending several items 
   individually, and it is easier to work with than an array, when you want to identify individual items by name.
 
-* Dot notation
-
-  Above, you accessed the object's properties and methods using **dot notation**. The object name (person) acts as the **namespace** — it must be entered 
-  first to access anything **encapsulated** inside the object. Next you write a dot, then the item you want to access — this can be the name of a simple 
-  property, an item of an array property, or a call to one of the object's methods, for example:
-
-        person.age
-        person.interests[1]
-        person.bio()
-
-   **1. Sub-namespaces**
-
-     It is even possible to make the value of an object member another object. For example, try changing the name member from
-
-            name: ['Bob', 'Smith'],
-
-     to
-
-            name : {
-              first: 'Bob',
-              last: 'Smith'
-            },
-
-      Here we are effectively creating a sub-namespace. This sounds complex, but really it's not — to access these items you just need to chain the extra 
-      step onto the end with another dot. Try these in the JS console:
-
-           person.name.first
-           person.name.last
-
-       **Important:** At this point you'll also need to go through your method code and change any instances of
-
-          name[0]
-          name[1]
-
-       to
-
-          name.first
-          name.last
-
-       Otherwise your methods will no longer work.
-
-***
-
-   2. **Bracket notation**
-
-      There is another way to access object properties — using bracket notation. Instead of using these:
-
-          person.age
-          person.name.first
-
-      You can use
-
-          person['age']
-          person['name']['first']
-
-      This looks very similar to how you access the items in an array, and it is basically the same thing — instead of using an index number to select an 
-      item, you are using the name associated with each member's value. It is no wonder that objects are sometimes called associative arrays — they map 
-      strings to values in the same way that arrays map numbers to values.
-
-***
-
-   3. **Setting object members**
-
-      So far we've only looked at retrieving (or getting) object members — you can also set (update) the value of object members by declaring the member 
-      you want to set (using dot or bracket notation), like this:
-
-           person.age = 45;
-           person['name']['last'] = 'Cratchit';
-
-
-      Try entering the above lines, and then getting the members again to see how they've changed, like so:
-
-
-           person.age
-           person['name']['last']
-
-      Setting members doesn't just stop at updating the values of existing properties and methods; you can also create completely new members. Try these 
-      in the JS console:
-
-           person['eyes'] = 'hazel';
-           person.farewell = function() { alert("Bye everybody!"); }
-
-      You can now test out your new members:
-
-           person['eyes']
-           person.farewell()
-
-      One useful aspect of bracket notation is that it can be used to set not only member values dynamically, but member names too. Let's say we wanted 
-      users to be able to store custom value types in their people data, by typing the member name and value into two text inputs. We could get those 
-      values like this:
-
-           let myDataName = nameInput.value;
-           let myDataValue = nameValue.value;
-
-      We could then add this new member name and value to the `person` object like this:
-
-           person[myDataName] = myDataValue;
-
-      To test this, try adding the following lines into your code, just below the closing curly brace of the person object:
-
-           let myDataName = 'height';
-           let myDataValue = '1.75m';
-           person[myDataName] = myDataValue;
-
-      Now try saving and refreshing, and entering the following into your text input:
-
-           person.height
-
-      Adding a property to an object using the method above isn't possible with dot notation, which can only accept a literal member name, not a variable 
-      value pointing to a name.
 
 ***
 
