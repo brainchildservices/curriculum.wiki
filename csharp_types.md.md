@@ -1,3 +1,5 @@
+**SLIDE-1**
+
 - DATATYPES
    - C# is a strongly-typed language. It means we must declare the type of a variable that indicates the kind of values it is going to store
    - C# mainly categorized data types in two types: 
@@ -5,8 +7,11 @@
      - Value types include simple types (such as int, float, bool, and char), enum types, struct types, and Nullable value types. 
      - Reference types include class types, interface types, delegate types, and array types. 
 
+**SLIDE-1**
+
 ![datatypes](https://user-images.githubusercontent.com/29180114/119493039-618b1a80-bd7d-11eb-86b6-697741af7229.png)
 
+**SLIDE-1**
 - **Value Type**
    - A data type is a value type if it holds a data value within its own memory space. It means the variables of these data types directly contain values.
    - For example, consider integer variable int i = 100;
