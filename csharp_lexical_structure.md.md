@@ -64,6 +64,7 @@
    - Variable names are case sensitive. This means that Name, name, and NAME refer to three different variables.(Advantage of C# language)  
 
 **SLIDE-4(DOWNWARDS)**
+
                     string name23;
                     int _col;
                     Date birth_date;
