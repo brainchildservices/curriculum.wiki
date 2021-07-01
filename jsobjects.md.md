@@ -86,7 +86,7 @@
 
   You have now got some data and functionality inside your object, and are now able to access them with some nice simple syntax!
 
-
+## Slide 6
 
   So what is going on here? Well, an object is made up of multiple members, each of which has a name (e.g. `name` and age `above`), and a value (e.g. 
   `['Bob', 'Smith']` and `32`). Each name/value pair must be separated by a comma, and the name and value in each case are separated by a colon. The 
@@ -98,12 +98,16 @@
           member3Name: member3Value
        };
 
+## Slide 7
+
   The value of an object member can be pretty much anything — in our person object we've got a string, a number, two arrays, and two functions. The first 
   four items are data items, and are referred to as the object's **properties**. The last two items are functions that allow the object to do something 
   with that data, and are referred to as the object's `methods`.
 
   An object like this is referred to as an `object literal` — we've literally written out the object contents as we've come to create it. This is in 
   contrast to objects instantiated from classes, which we'll look at later on.
+
+## Slide 8
 
   It is very common to create an object using an object literal when you want to transfer a series of structured, related data items in some manner, for 
   example sending a request to the server to be put into a database. Sending a single object is much more efficient than sending several items 
