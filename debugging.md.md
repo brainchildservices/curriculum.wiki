@@ -1,47 +1,52 @@
-* Debug JavaScript
+## Slide 1
+
+# Debug JavaScript
   
-  **Step 1: Reproduce the bug**
+## Step 1: Reproduce the bug
      
-    Finding a series of actions that consistently reproduces a bug is always the first step to debugging.
+ Finding a series of actions that consistently reproduces a bug is always the first step to debugging.
 
-     1. Save the Demo file to your local drive [Demo.html](https://github.com/VishnuKulakkattu/VishnuKulakkattu/blob/main/jsdebug.html) and run it.
+ 1. Save the Demo file to your local drive [Demo.html](https://github.com/VishnuKulakkattu/VishnuKulakkattu/blob/main/jsdebug.html) and run it.
 
-     1. Enter 5 in the Number 1 text box.
+ 1. Enter 5 in the Number 1 text box.
 
-     1. Enter 1 in the Number 2 text box.
+ 1. Enter 1 in the Number 2 text box.
 
-     1. Click Add Number `1` and Number `2`. The label below the button says `5 + 1 = 51`. The result should be `6`. This is the bug you're going to fix.
+ 1. Click Add Number `1` and Number `2`. The label below the button says `5 + 1 = 51`. The result should be `6`. This is the bug you're going to fix.
 
-        ![image](https://user-images.githubusercontent.com/67912894/118928715-3eb5cc00-b961-11eb-9fdf-5003854af63a.png)
+![image](https://user-images.githubusercontent.com/67912894/118928715-3eb5cc00-b961-11eb-9fdf-5003854af63a.png)
 
-         Figure 1. The result of 5 + 1 is 51. It should be 6.
+Figure 1. The result of 5 + 1 is 51. It should be 6.
 
 ***
 
-  **Step 2: Get familiar with the Sources panel UI**
+## Slide 2
 
+**Step 2: Get familiar with the Sources panel UI**
 
-  DevTools provides a lot of different tools for different tasks, such as changing CSS, profiling page load performance, and monitoring network 
-  requests. The Sources panel is where you debug JavaScript.
+DevTools provides a lot of different tools for different tasks, such as changing CSS, profiling page load performance, and monitoring network requests. The Sources panel is where you debug JavaScript.
 
+ * Open DevTools by pressing F12 or Control+Shift+I (Windows, Linux). This shortcut opens the Console panel. Command+Option+I on Mac
 
-   1. Open DevTools by pressing F12 or Control+Shift+I (Windows, Linux). This shortcut opens the Console panel. Command+Option+I on Mac
+![image](https://user-images.githubusercontent.com/67912894/118929048-a1a76300-b961-11eb-9e9a-5f23a3647074.png)
 
-      ![image](https://user-images.githubusercontent.com/67912894/118929048-a1a76300-b961-11eb-9e9a-5f23a3647074.png)
+ Figure 2. The Console panel
 
-       Figure 2. The Console panel
+## Slide 3
 
-  2. Click the Sources tab.
+ * Click the Sources tab.
 
-      ![image](https://user-images.githubusercontent.com/67912894/118929348-06fb5400-b962-11eb-8e25-bfe0758494c2.png)
+![image](https://user-images.githubusercontent.com/67912894/118929348-06fb5400-b962-11eb-8e25-bfe0758494c2.png)
 
-      Figure 3. The Sources panel
+Figure 3. The Sources panel
 
-      The Sources panel UI has 3 parts:
+## Slide 3 Downwards
 
-      ![image](https://user-images.githubusercontent.com/67912894/118929815-a02a6a80-b962-11eb-9c1d-3bbf740a98d6.png)
+ The Sources panel UI has 3 parts:
 
-      Figure 4. The 3 parts of the Sources panel UI
+ ![image](https://user-images.githubusercontent.com/67912894/118929815-a02a6a80-b962-11eb-9c1d-3bbf740a98d6.png)
+
+  Figure 4. The 3 parts of the Sources panel UI
 
       * The File Navigator pane. Every file that the page requests is listed here.
       * The Code Editor pane. After selecting a file in the File Navigator pane, the contents of that file are displayed here.
@@ -49,6 +54,8 @@
       right of the Code Editor pane.
 
 ***
+
+## Slide 4
 
   **Step 3: Pause the code with a breakpoint**
 
@@ -66,6 +73,7 @@
         label.textContent = addend1 + ' + ' + addend2 + ' = ' + sum;
       }
 
+## Slide 4 DownWards
 
   The `console.log()` method may get the job done, but breakpoints can get it done faster. A breakpoint lets you pause your code in the middle of its 
   execution, and examine all values at that moment in time. Breakpoints have a few advantages over the `console.log()` method:
@@ -75,6 +83,8 @@
     structured.
   * In your `console.log()` statements you need to explicitly specify each value that you want to inspect. With breakpoints, DevTools shows you the 
     values of all variables at that moment in time. Sometimes there are variables affecting your code that you're not even aware of.
+
+## Slide 4 DownWards
 
   In short, breakpoints can help you find and fix bugs faster than the `console.log()` method.
 
@@ -102,6 +112,8 @@
 
 ***
 
+## Slide 5
+
   **Step 4: Step through the code**
 
   One common cause of bugs is when a script executes in the wrong order. Stepping through your code enables you to walk through your code's execution, 
@@ -117,6 +129,8 @@
     evaluated to false, so the if statement's block of code didn't execute.
 
 ***
+
+## Slide 6
 
   **Step 5: Set a line-of-code breakpoint**
 
