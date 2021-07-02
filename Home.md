@@ -166,7 +166,7 @@ We have Following different streams
 
 * CS058AID [Variables](csharp_variables.md)
     * [Variable categories](variables.md#variable-categories)
-    * [Default values](variables.md#default-values)
+    * [Default values](defaultvariables.md)
     * [Definite assignment](Defenitevariables.md)
     * [Variable references](Refvariables.md#variable-references)
     * [Atomicity of variable references](Atomvariables.md#atomicity-of-variable-references)
