@@ -175,16 +175,18 @@ We have Following different streams
 * CS060AID [Expressions](csharp_expressions.md)
     * [Expression classifications(includedinfirstfile)](expressions.md#expression-classification)
     * [Primary expressions(includedinfirstfile)](expressions.md#primary-expressions)
-    * [Constant expressions(includedinfirstfile)](expressions.md#constant-expressions)    
-    * [Operators](expressions.md#operators)    
+    * [Constant expressions(includedinfirstfile)](expressions.md#constant-expressions) 
+    * [Boolean expressions(includedinfirstfile)](expressions.md#boolean-expressions)   
+    
+* [Operators](csharp_operators_expressions.md#operators)    
     * [Unary operators](expressions.md#unary-operators)
     * [Arithmetic operators](expressions.md#arithmetic-operators)
     * [Logical operators](expressions.md#logical-operators)
     * [Conditional logical operators](expressions.md#conditional-logical-operators)
     * [Conditional operator](expressions.md#conditional-operator)
     * [Assignment operators](expressions.md#assignment-operators)
-    * [Boolean expressions](expressions.md#boolean-expressions)
     * [Content](csharp_expressions_contents.md)
+
 * CS061AIT [Expressions Task](csharp_expressions_task.md)
 
 * CS062AID [Statements](csharp_statements.md)
