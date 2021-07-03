@@ -184,6 +184,7 @@ We have Following different streams
     * [Assignment operators](expressions.md#assignment-operators)
     * [Constant expressions](expressions.md#constant-expressions)
     * [Boolean expressions](expressions.md#boolean-expressions)
+    * [Content](csharp_expressions_contents.md)
 * CS061AIT [Expressions Task](csharp_expressions_task.md)
 
 * CS062AID [Statements](csharp_statements.md)
