@@ -141,3 +141,144 @@ Modulo (Remainder) : 16 % 3 evaluates to 1
                             		Console.WriteLine("The value of q2 is"+ q2);
                             	}
                             }
+
+
+**SLIDE-5**
+
+**Assignment Operators**
+
+- https://dotnetfiddle.net/Nhops1
+
+							using System;
+
+							public class Program
+							{
+								public static void Main()
+								{
+									//Assignment Operators
+									int a=10;
+									a+=1;   //a=a+1 or ++a
+									Console.WriteLine("Using Addition assignment operator, Value of a is:"+a);
+
+									int z=10;
+									z+=2;   //z=z+2
+									Console.WriteLine("Using Addition assignment operator, Value of z is:"+z);
+
+									int b=10;
+									b-=2;	//b=b-2;
+									Console.WriteLine("Using Subtraction assignment operator, Value of b is:"+b);
+
+									int c=20;
+									c*=2;	//c=c*2;
+									Console.WriteLine("Using Multiplication assignment operator, Value of c is:"+c);
+
+									int d=20;
+									d/=2;	//d=d/2;
+									Console.WriteLine("Using Division assignment operator, Value of d is:"+d);
+
+									int e=20;
+									e%=3;	//e=e/2;
+									Console.WriteLine("Using Modulus assignment operator, Value of e is:"+e);
+								}
+							}
+
+
+**SLIDE-6**
+
+**Comparison Operators**
+
+- https://dotnetfiddle.net/kISXsB
+
+							using System;
+
+							public class Program
+							{
+								public static void Main()
+								{
+									// Comparison Operators : The result is a boolean value
+									int p=25;
+									bool result=p>5;
+									Console.WriteLine("The value of result is:"+result);
+
+									int a=7; 
+									Console.Write("Check if a is greated than 3:");
+									Console.WriteLine(a>3);
+
+									int b=30;
+									Console.Write("Check if b is less than 20:");
+									Console.WriteLine(b<20);
+
+									int c=35;
+									Console.Write("Check if c is less than or equal to 35:");
+									Console.WriteLine(c<=35);
+
+									int d=35;
+									Console.Write("Check if d is equal to 50:");
+									Console.WriteLine(d==35);
+								}
+							}
+
+
+**SLIDE-7**
+
+**What are Logical operators?**
+
+- Logical operators are used to perform logical operation such as and, or. Logical operators operates on boolean expressions (true and false) and returns boolean values. Logical operators are used in decision making and loops. 
+
+**SLIDE-8**
+
+- **C# Logical operators**
+
++────────────+────────────+──────────+───────────+  
+| Operand 1  | Operand 2  | OR (||)  | AND (&&)  |  
++────────────+────────────+──────────+───────────+  
+| True       | True       | True     | True      |  
+| True       | False      | True     | False     |  
+| False      | True       | True     | False     |  
+| False      | False      | False    | False     |  
++────────────+────────────+──────────+───────────+  
+
+
+| Operand 1 | Operand 2 | OR (||) | AND (&&) |  
+|:---------:|:---------:|:-------:|:--------:|   
+| True      | True      | True    | True     |  
+| True      | False     | True    | False    |  
+| False     | True      | True    | False    |  
+| False     | False     | False   | False    |  
+
+
+**SLIDE-8(DOWNWARDS)**
+
+- **Logical Operators**
+
+   - https://dotnetfiddle.net/ANhzwJ
+
+							using System;
+
+							public class Program
+							{
+								public static void Main()
+								{
+									// Logical Operators
+									// Logical operators are used to determine the logic between variables or values:
+
+									int a=1;
+									int b=10;
+									bool resultAnd=a>0 && b<10;   // Will be true if both conditions are true - Logical AND Operator- &&
+									Console.WriteLine("Checking if a is greater 1 and b is less than 10: "+resultAnd);
+
+									int c=1;
+									int d=10;
+									bool resultOR=c>0 || d<10;   // Will be true if any of the one condition is true - Logical OR Operator-||
+									Console.WriteLine("Checking if c is greater 1 or d is les than 10: "+resultOR);
+
+									bool myValue= true;
+									bool newValue=!myValue;		//The Not Operator will reverse the bool value
+									Console.WriteLine("Revered value of myValue is : "+newValue);
+
+									int p=1;
+									int q=10;
+									Console.Write("Checking if p is greater 1 and q is less than 10:");
+									Console.WriteLine(p>0 && q<10);
+								}
+							}
