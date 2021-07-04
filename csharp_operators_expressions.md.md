@@ -29,6 +29,7 @@ For example, in 2+3, + is an operator that is used to carry out addition operati
 **SLIDE-2**
 
 **What are Arithmetic operators?**
+
 Arithmetic operators are used to perform arithmetic operations such as addition, subtraction, multiplication, division, Modulo.
 Addition : 6 + 3 evaluates to 9
 subtraction : 10 - 6 evaluates to 4
