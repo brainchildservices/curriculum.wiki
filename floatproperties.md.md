@@ -1,4 +1,5 @@
 **TITLE-SLIDE**
+
 INTRODUCE YOURSELF TO FLOAT, FLEXBOX AND CSS GRID.
 
 **SLIDE-1**
@@ -14,7 +15,7 @@ Add an image with border and margins that floats to the right in a paragraph
  * Let an image float to the right in a paragraph. 
  * Add border and margins to the image.
 
-**SLIDE-2**
+**SLIDE-3**
 
 ### Task
 
@@ -22,7 +23,7 @@ Let the first letter of a paragraph float to the left
 
  * Let the first letter of a paragraph float to the left and style the letter.
 
-**SLIDE-3**
+**SLIDE-4**
 
 ### Task
 
