@@ -1,3 +1,5 @@
+**SLIDE-1**
+
 **C# NAMESPACE**
 
    - A namespace is designed for providing a way to keep one set of names separate from another. 
@@ -7,6 +9,8 @@
                             namespace namespace_name {
                                // code declarations
                             }
+
+**SLIDE-1(DOWNWARD)**
 
    - The following program demonstrates use of namespaces:
 
@@ -40,6 +44,7 @@
                                         Inside first_space
                                         Inside second_space
 
+**SLIDE-2**
 
 **THE USING KEYWORD**
 
@@ -55,6 +60,9 @@
 
    - You can also avoid prepending of namespaces with the using namespace directive. 
    - This directive tells the compiler that the subsequent code is making use of names in the specified namespace.
+
+**SLIDE-2(DOWNWARD)**
+
    - Let us rewrite our preceding example, with using directive :
 
                             using System;
@@ -88,6 +96,7 @@
                             Inside first_space
                             Inside second_space
 
+**SLIDE-3**
 
 **NESTED NAMESPACE**
 
@@ -100,6 +109,8 @@
                                   // code declarations
                                }
                             }
+
+**SLIDE-3(DOWNWARDS)**
 
    - You can access members of nested namespace by using the dot (.) operator as follows:
 
