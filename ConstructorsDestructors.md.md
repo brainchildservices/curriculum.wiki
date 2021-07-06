@@ -1,4 +1,6 @@
-### Constructors and Destructors   
+## Slide 1
+
+# Constructors and Destructors   
 
 **C# Constructors:**  
 A constructor is a special method of the class that gets automatically invoked whenever an instance of the class is created.  
@@ -8,6 +10,8 @@ Constructor helps with saving time as we don't have to initialize fields separat
 Example:  
 _**Case1:**_ We are creating a class Car without constructor and initializing the fields one by one after creating the object   
 https://dotnetfiddle.net/Ip33bM  
+
+## Slide 2
    
 _**Case1:**_ In the second case, we will call the constructor and pass the value to fields so that we don't need to take the pain to initialize fields one by one.  
 https://dotnetfiddle.net/frgY6B  
@@ -19,7 +23,9 @@ Even if we don't explicitly create a constructor for a class,  the compiler will
 Case1: Compiler created default constructor  
 Eg: https://dotnetfiddle.net/SnZzOX  
 Case2: Manually created default constructor   
-Eg: https://dotnetfiddle.net/Hm6hW4  
+Eg: https://dotnetfiddle.net/Hm6hW4
+
+## Slide 3  
 
 **Default Constructor in C#**  
 A constructor which has no argument is known as the default constructor. It is invoked at the time of creating object.  
@@ -31,6 +37,9 @@ https://dotnetfiddle.net/Hm6hW4
 A constructor with at least one parameter is called a parameterized constructor. The advantage of a parameterized constructor is that you can initialize each instance of the class with a different value.  
 Eg: Case where there is only constructor  
 https://dotnetfiddle.net/JEIMeX  
+
+
+## Slide 4
 
 Eg: Case where more than one constructor exists. The constructors differ in the parameter list.  
 https://dotnetfiddle.net/t7tUwM
@@ -50,6 +59,8 @@ We can overload constructors in different ways as follows:
 
 https://dotnetfiddle.net/CHREsq 
 
+## Slide 5
+
 *  Q1 When a class constructor gets called?  
 When we create an object of the class.  
 
@@ -62,6 +73,8 @@ No need to write a return type in a constructor declaration.
 * Q4 Why do you use constructor?  
 Constructor is used to initialize the class fields (class member variables) with default values / initial values.  
 
+## Slide 6
+
 Exercise:
 * Q1: Write a constructor in the Car class given below that initializes the brand field with the string “Ford”.  
 Call the getBrand() method in the Main method of the Program class and store the value of the brand in a variable, and print the variable.  
@@ -69,6 +82,8 @@ https://dotnetfiddle.net/9HDqr6
 
 * Q2: Add a constructor to your Animal class. Your constructor should pass in two string parameters named "name" and "sound". Call the Speak method in Main method.  
 https://dotnetfiddle.net/1j9iae  
+
+## Slide 7
 
 **C# Destructors:**  
 The Destructor is also a special type of method present in a class, just like a constructor, having the same name as the class name but prefix with ~ tilde.
@@ -82,6 +97,8 @@ The object of a class in C# will be destroyed by the garbage collector in any of
 * Case 3: The Explicit calling of the garbage collector can be done in the middle of program execution with the help of the “GC.Collect()” statement so that if there are any unused objects associated with the program will be destroyed in the middle of the program execution.  
 
 https://dotnetfiddle.net/NhoXo3  
+
+## Slide 8
 
 What is Garbage Collection?  
 Automatic memory management is made possible by Garbage Collection in .NET Framework. When a class object is created at runtime, certain memory space is allocated to it in the heap memory. However, after all the actions related to the object are completed in the program, the memory space allocated to it is a waste as it cannot be used. In this case, garbage collection is very useful as it automatically releases the memory space after it is no longer required.
