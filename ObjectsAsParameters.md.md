@@ -1,4 +1,6 @@
-### Using Objects as Parameters in C#  
+## Slide 1
+
+# Using Objects as Parameters in C#  
 
 Q1: Write a class Employee that has a method that takes employee details like, first name, last name, middle name, age, address, weight and height as parameters and makes a meaningful sentence using the parameters which gets printed.  Use the method to print the details of 4 employees in the Main method.  
 https://dotnetfiddle.net/8fYYjb
@@ -10,6 +12,8 @@ No of changes required for this are:
 2. Update the Console.WriteLine in the Print method.  
 3. Update every individual method call in Main Method.  
 
+## Slide 2
+
 Another approach of doing this is to create a class with all the parameters as fields or properties. So we define a class with properties for first name, last name, middle name, age, address, weight and height. And then instead of passing each detail separately to the method Print, we pass an object of the class Person. The object of Person has access to the all public members. This makes the code more readable.  
 https://dotnetfiddle.net/xTqneJ  
 
@@ -19,13 +23,17 @@ Now if we are asked to enter the salary details:
 3. Pass the value of salary to all the Person object.  
 https://dotnetfiddle.net/qSf1CU  
 
+## Slide 3
+
 ### Method returning an object  
 Similar to the way we return int, string and array as return from methods we can return objects as well. Instead of int,string etc in the return type, the name of the class is provided. And the return will be an object of the class.  
-`AccessModifier ClassName MethodName(parameters)`  
-`{`  
-`Method body;`  
-`return objectofClassName;`  
-`}`  
+
+      AccessModifier ClassName MethodName(parameters)  
+      {  
+      Method body;  
+      return objectofClassName;  
+      }
+  
 Eg: We first create a class Rectange which has two properties leght and breadth. There is a method Area which calculates and returns an integer value.  
 https://dotnetfiddle.net/Q3tEEW  
 
@@ -38,6 +46,8 @@ In the main method we call the Enlarge method and pass the previously created re
 And after that we try to print the Area of the rectangle and we could see that the area has increased.  
 https://dotnetfiddle.net/S1ixy0  
 
+## Slide 4
+
 Exercise:  
 * Q: Create a class Time. It has two fields hour and minute.  
 Create a method GetTime that when called prompts the user to enter the hour and minute and the values read and saved to the fields hour and minute.  
@@ -49,6 +59,8 @@ For that create a new class TimeChanger. In that create a method AddTime. The Ad
 Create an object of class Time inside the method.
 Inside the method add the individual hours of both objects and save to hour field of the created Time object, add the individual minutes of both objects and save to hour filed of the created Time object. And return the Time object.  
 https://dotnetfiddle.net/28pcdh  
+
+
 
 References:  
 https://www.codeguru.com/columns/dotnet/using-objects-as-parameters-in-c.htm  
