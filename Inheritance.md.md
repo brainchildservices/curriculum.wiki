@@ -1,6 +1,10 @@
-### C# Inheritance  
+## Slide 1
+
+# C# Inheritance  
 
 ![image](https://user-images.githubusercontent.com/46965212/119343181-b8c4b880-bcb3-11eb-9666-19ad11782fe3.png)
+
+## Slide 2
 
 _What is Inheritance?_  
 
@@ -11,6 +15,8 @@ _To inherit from a class, use the **:** symbol._
 
 The inheritance means to receive the properties of an already existing class. 
 
+## Slide 3
+
 Eg1: https://dotnetfiddle.net/DmroUg
 Here we are creating a class of Person and then using inheritance to derive class Employee from Person. Employee gets all the members of class Person.
 Employee class has additional details like employee Id.  
@@ -20,10 +26,13 @@ Eg2: https://dotnetfiddle.net/pFDdn5
 We are doing the same program without using inheritance:
 In this case, for the same person, we will have to assign his values both in Person object as well as Employee object. So we would need to create two separate objects for both Employee as well as Person
 
+## Slide 4
 
 _What are derived-class : base-class?_  
 **Derived Class (child)** - the class that inherits from another class  
 **Base Class (parent)** - the class being inherited from  
+
+## Slide 5
 
 **Exercise:**  
 > Q1. Design and implement class Vehicle and inherit class Car from it.  
@@ -35,6 +44,7 @@ Use the same object to call the method in class Vehicle.
 >> In Main method, create another object of class Car. Assign value to fields of class Vehicle and class. Call the method in Car.
 Use the same object to call the method in class Vehicle
 
+## Slide 5 Downwards
 
 > Q2. Design and implement class Tree and inherit class AppleTree from it  
 > The class Tree should have 2 fields that are unique to all trees. Create a method that is unique to all trees and use the fields declared earlier.  
@@ -45,6 +55,8 @@ Use the same object to call the method in class Vehicle
 >> In Main method, create another object of class AppleTree. Assign a value to fields of class Tree and class AppleTree. Call the method in AppleTree  
 >> Use the same object to call the method in class Tree.
 
+## Slide 6
+
 _What are the types of inheritance?_  
 
 The C# and .NET support only single inheritance. However based on how different classes derive from their base class, we can categories them as:
@@ -52,6 +64,8 @@ The C# and .NET support only single inheritance. However based on how different 
 * Hierarchical Inheritance
 * Multilevel Inheritance
 * Multiple Inheritance (achievable using the Interface)
+
+## Slide 7
 
 **Single Inheritance**  
 In single inheritance, subclasses inherit the features of one superclass.  
@@ -62,6 +76,8 @@ https://dotnetfiddle.net/LUH8Rg
 In this type of inheritance, the multiple classes derives from one base class. It's like having multiple kids, all inheriting traits from parent, but in their own different ways.  
 ![image](https://user-images.githubusercontent.com/46965212/119335949-a003d500-bcaa-11eb-8068-2dbf7598789f.png)  
 https://dotnetfiddle.net/8qRziQ
+
+## Slide 8
 
 **Multilevel Inheritance**  
 In Multilevel Inheritance, a derived class will be inheriting a base class and as well as the derived class also act as the base class to other class.   
@@ -78,6 +94,8 @@ What is the use of Inheritance?
 * The code is easy to manage as it divided into classes of the base class and child class.
 * It helps in dividing the large code into small pieces.
 
+## Slide 9
+
 _What is a sealed class?_  
 Sealed class is used to stop a class to be inherited. You cannot derive or extend any class from it.  
 https://dotnetfiddle.net/BikdcR  
@@ -90,6 +108,8 @@ https://dotnetfiddle.net/BikdcR
  All the laptop should have different name, price, processor, ram and hard drive  
 ![image](https://user-images.githubusercontent.com/46965212/119438572-2b7a7600-bd3e-11eb-8580-6a4f29266c4b.png)
 
+## Slide 9 Downwards
+
 2. Develop a project based on the following design:  
 ![image](https://user-images.githubusercontent.com/46965212/119447744-f7a74c80-bd4d-11eb-889a-4b98bbd44775.png)  
 Animal is the base class: Eagle, Tiger, Wolf are the classes derived from class Animal
@@ -97,6 +117,7 @@ Animal is the base class: Eagle, Tiger, Wolf are the classes derived from class 
 3. Define a class Human with properties "first name" and "last name". Define the class Student inheriting Human, which has the property "mark". Define
 the class Worker inheriting Human with the property "wage" and "hours worked". Implement a "calculate hourly wage" method, which calculates a worker’s hourly pay rate based on wage and hours worked.  
 
+## Slide 9 Downwards
 
 The use of new keyword  
 Creating object of child class with parent type Vs Creating object of child class with child type  
