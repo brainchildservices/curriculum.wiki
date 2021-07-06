@@ -1,4 +1,6 @@
-### C# Method Overloading  
+## Slide 1
+
+# C# Method Overloading  
 
 **What is polymorphism?**  
 
@@ -9,6 +11,7 @@ Method Signature includes parameters list i.e. the number of the parameters, ord
 So whatever comes inside the method parenthesis would define the signature of the method.
 ![image](https://user-images.githubusercontent.com/46965212/119122647-5ae26780-ba4c-11eb-85a1-11fbbb56e636.png)
 
+## Slide 2
 
 **What is method overloading?**  
 Two or more than two methods having the same name but different parameters is what we call method overloading in C#. The program would decide which method it would call based on the arguments it has.  
@@ -21,6 +24,8 @@ Method overloading can be achieved by the following:
 * By changing the order of parameters in a method  
 * By using different data types for parameters  
 
+## Slide 3
+
 **Why do we need Method Overloading?**   
 The advantage of method overloading is that it increases the readability of the program because you don't need to use different names for same action.  
 Eg: We use the same seive to coarser particles from wheat flour and rice flour. wheat flour and rice flour are the parameters and the sieve is our method.
@@ -30,6 +35,8 @@ Ans: No. return type of a method is not part of the signature of the method. So 
 So we basically cannot have 2 methods that have the same name unless their parameter list varies.
 Eg: Wrong syntax:  
 https://dotnetfiddle.net/J0U4e0
+
+## Slide 4
 
 Exercise using method overloading.  
 
@@ -42,6 +49,8 @@ Q2> Create class Calculator. Create overload for method Product that returns the
 * With 2 double and 1 integer parameter in the order double, double, integer parameter  
 * With 2 double and 1 integer parameter in the order double, integer, double parameter  
 Call all the methods in Main and print the result.
+
+
 
 References: 
 https://www.w3schools.com/cs/cs_method_overloading.asp  
