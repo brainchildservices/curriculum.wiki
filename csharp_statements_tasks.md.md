@@ -1,8 +1,16 @@
-Statement Qs
+**SLIDE-1**
+
+CSHARP STATRMENT TASKS
+
+**SLIDE-2**
 
 1. A statement with a blank body and is used when not needed to perform an operation where a statement is needed, is known as ?
 
+**SLIDE-3**
+
 2. Which statement is used to terminating the current flow of the program and transfer controls to the next execution ?
+
+**SLIDE-4**
 
 3. Try to access the variable outside of the code block in which it was defined.
 
