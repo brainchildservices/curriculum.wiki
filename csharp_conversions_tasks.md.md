@@ -11,5 +11,8 @@ Conversion Qs:
                             int myNum = Convert.________(Console._______);
                             Console.WriteLine("Your number is: " + myNum);
 
-3. slides already contain some tasks:
+3. Create a program to convert from celsius degrees to Fahrenheit and Kelvin.
+   - For ref: https://dotnetfiddle.net/3Q96Vy
+
+4. slides already contain some tasks:
    - https://github.com/brainchildservices/LearnCsharp/blob/main/004typecasting.html
