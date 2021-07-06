@@ -1,7 +1,11 @@
+**SLIDE-1**
+
 - **Csharp Statements**
 
     - The actions of a program are expressed using statements. C# supports several different kinds of statements,
       a number of which are defined in terms of embedded statements.
+
+**SLIDE-2**
 
 - End points and reachability
    - Every statement has an end point. 
@@ -13,6 +17,7 @@
    - To determine whether a particular statement or end point is reachable, the compiler performs flow analysis according to the reachability rules defined for each statement.
    - The flow analysis takes into account the values of constant expressions (https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/expressions#constant-expressions) that control the behavior of statements, but the possible values of non-constant expressions are not considered.
 
+**SLIDE-3**
 
 - C# Blocks
    - A block is a combination of zero or more statements that is enclosed inside curly brackets { }.
@@ -36,6 +41,8 @@
                             	}
                             }
 
+**SLIDE-3(DOWNWARDS)**
+
     - Here, the two statements inside { }:
 
                             Console.WriteLine("Current temperature = {0}", temperature);
@@ -46,6 +53,7 @@
 
       forms a block.
 
+**SLIDE-4**
 
 - EMPTY STATEMENT 
    - An empty_statement does nothing.
@@ -54,6 +62,9 @@
    - Execution of an empty statement simply transfers control to the end point of the statement. 
      Thus, the end point of an empty statement is reachable if the empty statement is reachable. 
    - It is also very useful with a while loop with the blank body and label statements.
+
+**SLIDE-4(DOWNWARDS)**
+
    - Example:
 
                     while(DoSomething())
@@ -69,11 +80,15 @@
                               exit: ;
                               }
 
+**SLIDE-5**
+
 - LABELED STATEMENT
    - Labels are used to transfer program control directly to the specified statement.
    - The scope of a label is the entire function in which it is declared.
    - Generally, in c#, the defined labeled statement must always exist in the goto statement's scope.
    - A labeled_statement permits a statement to be prefixed by a label.
+
+**SLIDE-6**
 
 - DECLARATION STATEMENT 
    - A declaration_statement declares a local variable or constant. 
@@ -86,12 +101,16 @@
                           Console.WriteLine("{0} {1} {2}", a, b, c);      //Declaration statement
 	                  }
 
+**SLIDE-7**
+
 - EXPRESSION STATEMENT
    - An expression_statement evaluates a given expression. 
    - The value computed by the expression, if any, is discarded.
    - Not all expressions are permitted as statements. In particular, expressions such as x + y and x == 1 that merely compute a value (which will be discarded), are not permitted as statements.
    - Execution of an expression_statement evaluates the contained expression and then transfers control to the end point of the expression_statement.
    - The end point of an expression_statement is reachable if that expression_statement is reachable.
+
+**SLIDE-8**
 
 - Csharp STATEMENT CONTAINS
 
@@ -105,6 +124,9 @@
           based on the value of some expression. This group contains the if and switch statements.
         - Iteration statements are used to execute repeatedly an embedded statement. 
           This group contains the while, do, for, and foreach statements.
+
+**SLIDE-8(DOWNWARDS)**
+
         - Jump statements are used to transfer control. This group contains the break, continue, goto, throw, return, and yield statements.
         - The try...catch statement is used to catch exceptions that occur during execution of a block, 
           and the try...finally statement is used to specify finalization code that is always executed, 
@@ -112,6 +134,8 @@
         - The checked and unchecked statements are used to control the overflow-checking context for integral-type arithmetic operations and conversions.
         - The lock statement is used to obtain the mutual-exclusion lock for a given object, execute a statement, and then release the lock.
         - The using statement is used to obtain a resource, execute a statement, and then dispose of that resource.
+
+**SLIDE-9**
 
     - The following lists the kinds of statements that can be used:
 
