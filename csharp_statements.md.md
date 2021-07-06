@@ -54,6 +54,20 @@
    - Execution of an empty statement simply transfers control to the end point of the statement. 
      Thus, the end point of an empty statement is reachable if the empty statement is reachable. 
    - It is also very useful with a while loop with the blank body and label statements.
+   - Example:
+
+                    while(DoSomething())
+                    { 
+                      ;
+                    } 
+
+                    and 
+
+                    void M() {
+                              if(someCondition) goto exit;
+                              // ...
+                              exit: ;
+                              }
 
 - LABELED STATEMENT
    - Labels are used to transfer program control directly to the specified statement.
@@ -64,6 +78,13 @@
 - DECLARATION STATEMENT 
    - A declaration_statement declares a local variable or constant. 
    - Declaration statements are permitted in blocks, but are not permitted as embedded statements.
+   - Example: (https://dotnetfiddle.net/e6yCBs)
+
+	                  public static void Main()
+	                  {
+	                  	int a = 1, b = 2, c = 5;     //Declaration statement
+                          Console.WriteLine("{0} {1} {2}", a, b, c);      //Declaration statement
+	                  }
 
 - EXPRESSION STATEMENT
    - An expression_statement evaluates a given expression. 
