@@ -1,4 +1,6 @@
-### C# Method Overriding
+## Slide 1
+
+# C# Method Overriding
 
 **_Case 1_**
 : Base class has Method1 and Derived class Method2
@@ -8,6 +10,8 @@ Base class and Derived class has two different methods and we try to access each
 2. Derived class object of type derived class can access members of both base class and derived class(also depends on access modifiers)
 3. Derived class object of type base class can access only the members of the base class.  
 4. **Derived class object of type base class points to the Method1 of the base class**
+
+## Slide 2
 
 _**Case2**_: Base class has Method1 and Derived class has Method1 and Method2  
 https://dotnetfiddle.net/peUY0S  
@@ -19,6 +23,8 @@ Following are the points we can notice.
 5. **Derived class object of type derived class points to the Method1 of the derived class.**
 6. Derived class object of type base class points to the Method1 of the base class
 
+## Slide 3
+
 _**Case3**_: Base class has Method1 and Derived class has Method1 and Method2  with new keyword to Method1 of derived class(Method Hiding)  
 https://dotnetfiddle.net/1riUAF  
 Following are the points we can notice.  
@@ -29,6 +35,8 @@ Following are the points we can notice.
 5. Derived class object of type base class points to the Method1 of the base class
 6. The only change we can notice is that the warning message is gone from case 2. **So it means that in case 2, the system was automatically hiding the Method1 of Base class.**
 
+## Slide 4
+
 _**Case4**_: Base class has Method1 and Derived class has Method1 and Method2  with virtual keyword to Method1 of base class and override keyword to Method1 of Derived class.(Method Overriding)  
 https://dotnetfiddle.net/9F3sU3  
 Following are the points we can notice.  
@@ -37,6 +45,8 @@ Following are the points we can notice.
 3. **Derived class object of type base class can access the overridden member of the base class.**  
 4. Derived class object of type derived class points to the Method1 of the base class.
 5. **Derived class object of type base class points to the Method1 of the derived class**
+
+## Slide 5
 
 _**Using var to initialize a class:**_  
 var can be used to initialize an object that would let the compiler decide what type to be assigned for the object.
@@ -47,6 +57,8 @@ When we are creating an object of type var for a derived class, the object will 
 * If there is a method that is overridden, the object would point to the method in the derived class.  
 https://dotnetfiddle.net/qwJjIQ
 
+## Slide 6
+
 _A practical example of method overloading:_  
 We have a base class Animal. Almost all animals walk on four lege. So we create a method walk that prints. "I walk on four legs."  
 We create a derived class Tiger which inherits class Animal. It has some methods of its own.  
@@ -55,6 +67,8 @@ We create an object of Kangaroo which references Animal type. We call the method
 But Kangaroos don't walk on four legs. So we need to override the method. 
 So we make the Walk method in Animal virtual and create a Walk method with override in Kangaroo that prints. "I walk on four legs."  
 https://dotnetfiddle.net/pSFYlJ
+
+## Slide 7
 
 * Q1. What is method overriding?  
 The process of re-implementing a base class **non-static method** in the derived class with the **same signature** as defined in the superclass is called Function Overriding or Method Overriding in C#.
@@ -68,6 +82,8 @@ In order to override a method:
 2. You need to add override keyword to the same method in the derived class.
 3. Create an object of derived class with reference to the base class.
 
+## Slide 7 Downwards
+
 * Q4. What is runtime polymorphism?  
 Method Overriding is a type of polymorphism. It has several names like “Run Time Polymorphism” or “Dynamic Polymorphism” and sometimes it is called “Late Binding”. 
 When you compile your program the reference variable of the base class gets memory and the compiler checks all the methods in that class. So it checks all the base class methods but not the child class methods. Now at runtime when the object is created, only checked methods can run. In case a method is overridden in the child class that function runs. Child class other functions aren't run because the compiler hasn't recognized them at the compile time.
@@ -79,6 +95,8 @@ When the object is created as Child C=new Child(); it is called Child object whi
 When the object is created as Parent C=new Child(); it is called Child object which references the Parent class.In this case:  
 ** Object C has access to members of the parents class and only the overridden members of the Child class.  
 
+## Slide 7 Downwards
+
 * Q6. What happens when the derived class and base class has the same member name?  
 ** You get a warning message that the derived class members override the base class members.  
 
@@ -87,6 +105,8 @@ When the base class and derived class both have the same method name and signatu
 
 * Q9. What does the base keyword do?
 Base keyword is used to access the members of the base class in the derived class that have been overridden or hidden.
+
+## Slide 7 Downwards
 
 * Q10. What is the difference between method overloading and method overriding?
 ![image](https://user-images.githubusercontent.com/46965212/119983418-c17ffc00-bfdd-11eb-9602-f928b3c52b1c.png)
@@ -99,6 +119,7 @@ https://dotnetfiddle.net/gWeADH
 Putting base.Method1 will make the compiler call the Method1 in the base class rather than the derived class.  
 https://dotnetfiddle.net/gWeADH  
 
+## Slide 8
 
 **Exercises:**  
 Q1. Implement the following classes: Dog, Frog, Cat, Kitten and Tomcat. All of them are animals (Animal). Animals are characterized by age, name and gender. Each animal makes a sound (use a virtual method in the Animal class). Create an array of different animals and print on the console their name, age and the corresponding sound each one makes
@@ -112,6 +133,8 @@ MCQ Exercises:
 https://www.sanfoundry.com/csharp-mcqs-method-overloading/
 
 When do we use Parent C=new Child()?  
+
+## Slide 9
 
 What is Upcasting?
 
