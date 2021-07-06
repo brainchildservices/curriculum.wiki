@@ -93,12 +93,12 @@
 - DECLARATION STATEMENT 
    - A declaration_statement declares a local variable or constant. 
    - Declaration statements are permitted in blocks, but are not permitted as embedded statements.
-   - Example: (https://dotnetfiddle.net/e6yCBs)
+   - Example: (https://dotnetfiddle.net/LVhGgx)
 
 	                  public static void Main()
 	                  {
 	                  	int a = 1, b = 2, c = 5;     //Declaration statement
-                          Console.WriteLine("{0} {1} {2}", a, b, c);      //Declaration statement
+                          Console.WriteLine("{0} {1} {2}", a, b, c);      
 	                  }
 
 **SLIDE-7**
