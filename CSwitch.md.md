@@ -10,8 +10,8 @@ In C#, Switch statement is a multiway branch statement. It provides an efficient
 
 - We use a switch statement instead of if-else statements because if-else statement only works for a small number of logical evaluations of a value. If you use if-else statement for a larger number of possible conditions then, it takes more time to write and also become difficult to read.  
 
-- break statement is used to exit from the switch statement.
-- goto statement can be used to go to a different case of the switch statement.
+- **break** statement is used to exit from the switch statement.
+- **goto** statement can be used to go to a different case of the switch statement.
 
 ![image](https://user-images.githubusercontent.com/46965212/118484444-daaec000-b734-11eb-8999-c4b5b3e27af4.png)
 
