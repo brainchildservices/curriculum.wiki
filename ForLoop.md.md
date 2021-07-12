@@ -50,7 +50,7 @@ _F0 = 1_
 _F1 = 1_  
 _Fn = Fn-1 + Fn-2_  
 
-**SLIDE-3**
+**SLIDE-4**
 
 Q13. Write a C# program to check if a number input by the user is prime or not  
 Test Data :   
@@ -68,7 +68,7 @@ Enter first number : 4
 Enter first number : 3  
 Expected Output : 4 raise to 3 is 64  
 
-**SLIDE-3**
+**SLIDE-5**
 
 Q16. Write a C# program to swap first and last digits of a number entered by the user.  
 Test Data :   
@@ -89,7 +89,7 @@ Expected Output :
 13231 is palindrome 
 Hint:   A palindrome is a word, phrase, number or sequence of words that reads the same backward as forward. 
 
-**SLIDE-3**
+**SLIDE-6**
 
 Q19. Write a C# program to print all prime numbers between 1 to N. Where N is a number input by the user.  
 Test Data :   
@@ -112,7 +112,7 @@ Expected Output :
 
 Q22. Write a C# program to print out all Armstrong numbers between 1 and 500. 
 
-**SLIDE-3**
+**SLIDE-7**
 
 Q23. Write a C# program to input number from user and check whether number is Strong number or not.  
 Hint: Strong number is a special number whose sum of factorial of digits is equal to the original number.  
@@ -136,7 +136,7 @@ Guess the opposite face : 3
 Expected Output :  
 Your guess is not correct.  
 
-**SLIDE-3**
+**SLIDE-8**
 
 Q25: Given a number N, find if it is Disarium or not. A number is called Disarium if sum of its digits powered with their respective positions is equal to the number itself. Eg:"89 because 8^1+9^2=89  
 Test Data :   
