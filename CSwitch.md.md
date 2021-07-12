@@ -13,6 +13,8 @@ In C#, Switch statement is a multiway branch statement. It provides an efficient
 - **break** statement is used to exit from the switch statement.
 - **goto** statement can be used to go to a different case of the switch statement.
 
+**SLIDE-2(downwards)**
+
 ![image](https://user-images.githubusercontent.com/46965212/118484444-daaec000-b734-11eb-8999-c4b5b3e27af4.png)
 
 
@@ -112,13 +114,13 @@ https://dotnetfiddle.net/8yLXIw
                             }
 
 
-**SLIDE-5**
+**SLIDE-6**
 
 Exercise To Do:
 
 Q> Redo Q8 to Q12 from section(Except Q11) [C# Conditions and If Statements](https://github.com/brainchildservices/curriculum/wiki/Cif.md) using switch statement  
 
-**SLIDE-5**
+**SLIDE-7**
 
 Q1: Write a program to take a weekday number from the user and accordingly print the day of the week.  
 Test Data :  
@@ -132,7 +134,7 @@ Enter a month number: 3
 Expected Output :  
 Its March.  
 
-**SLIDE-5**
+**SLIDE-8**
 
 Q3: Write a program to create calculator using switch Statement  
 Test Data:  
