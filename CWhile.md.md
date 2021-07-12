@@ -1,25 +1,94 @@
+**SLIDE-1**
+
 ### C# While Loop  
 The while statement executes a statement or a block of statements while a specified Boolean expression evaluates to true  
 ![image](https://user-images.githubusercontent.com/46965212/118585542-bf849480-b7b6-11eb-9b65-08279574fd3c.png)  
+
+**SLIDE-2**
 
 ![image](https://user-images.githubusercontent.com/46965212/118585621-e773f800-b7b6-11eb-844b-0c843b029eb6.png)  
 
 When using the while loop, initialization should be done before the loop starts, and increment or decrement steps should be inside the loop. The condition should be made such that it never goes into an infinite loop.
 
-https://dotnetfiddle.net/zQzzyd  
-https://dotnetfiddle.net/ITB0As
+**SLIDE-3**
 
+Example-1 (https://dotnetfiddle.net/zQzzyd)
+
+ 
+
+                            using System;
+
+                            public class Program
+                            {
+                            	public static void Main()
+                            	{
+                            		int i = 0;  					//Initialization
+                            		while (i < 10) 					//(i<10) is the condition
+                            		{
+                            			Console.WriteLine(i);
+                            			i++; 						//Incrementing the i value
+                            		}
+                            	}
+                            }
+
+**SLIDE-3(DOWNWARDS)**
+
+Example-2 (https://dotnetfiddle.net/ITB0As)
+
+                            using System;
+
+                            public class Program
+                            {
+                            	public static void Main()
+                            	{
+                            		int i=1;
+                            		int sum=0;
+                            		while(i<=10)
+                            		{
+                            			Console.WriteLine(i);
+                            			sum=sum+i;
+                            			i++;
+                            		}
+                            		Console.WriteLine(sum);
+                            	}
+                            }
+
+**SLIDE-4**
 
 ### C# - do while Loop  
 The do while loop is the same as while loop except that it executes the code block at least once.  
 ![image](https://user-images.githubusercontent.com/46965212/118590120-738a1d80-b7bf-11eb-8f22-d2b53ea9d93d.png)  
 
+**SLIDE-5**
+
 ![image](https://user-images.githubusercontent.com/46965212/118590255-b21fd800-b7bf-11eb-83f2-665b36b203e0.png)
 
-https://dotnetfiddle.net/6SiXfu
-Exercise Simple:
+**SLIDE-6**
 
-Write a program in C# Sharp to display the first 100 natural numbers.  
+Example-1 (https://dotnetfiddle.net/6SiXfu)
+
+                            using System;
+
+                            public class Program
+                            {
+                            	public static void Main()
+                            	{
+                            		int i = 0;  					//Initialization
+                            		do
+                            		{
+                            			Console.WriteLine(i);
+                            			i++; 						//Incrementing the i value
+                            		}
+                            		while (i < 0); 					//(i<0) is the condition
+                            	}
+                            }
+
+
+**SLIDE-7**
+
+Simple Exercises :
+
+1. Write a program in C# Sharp to display the first 100 natural numbers.  
 Expected Output : 1 2 3 4 5 6 7 8 9 10 . .. . . 99 100  
 2. Write a program in C# Sharp to display the even numbers in the first 100 natural numbers.  
 Expected Output : 2 4 6 8 10 ... ..... 98 100  
@@ -28,18 +97,23 @@ Expected Output : 1 3 4 6 7 ........97 99
 4. Write a program in C# Sharp to display Hello World 25 times.  
 5. Write a program in C# Sharp to display numbers from 100 to 1  
 Expected Output : 100 99 98 .. .......2 1  
+
+**SLIDE-7(downwards)**
+
 6. Write a program in C# Sharp to display even numbers from 100 to 1  
 Expected Output : 100 98 .. .......4 2  
-6. Write a program in C# Sharp to display odd numbers from 100 to 1  
+7. Write a program in C# Sharp to display odd numbers from 100 to 1  
 Expected Output : 99 97 95 .. .......3 1  
-7. Write a program in C# Sharp to display numbers from 25 to 50  
+8. Write a program in C# Sharp to display numbers from 25 to 50  
 Expected Output : 25 26 27 .......  49 50  
-8. Write a program in C# Sharp to display numbers multiples of 3 between 25 and 50  
+9. Write a program in C# Sharp to display numbers multiples of 3 between 25 and 50  
 Expected Output : 27 30 33 .... 45 48  
-9. Write a program in C# Sharp to display numbers multiples of 5 from 200 to 120  
+10. Write a program in C# Sharp to display numbers multiples of 5 from 200 to 120  
 Expected Output : 200 195 190 ....... 125 120  
 
-**Exercise:**  
+**SLIDE-8**
+
+**Exercises:**  
 Q1. Write a program in C# Sharp to display the first 10 natural numbers.  
 Expected Output :
 1 2 3 4 5 6 7 8 9 10
@@ -58,6 +132,8 @@ Number-4 :2
 Number-5 :2  
 Sum of numbers entered is 10  
 Average of numbers entered is 2  
+
+**SLIDE-9**
 
 Q4: Write a program to show the multiplication table of a given integer.  
 Test Data :  
@@ -78,6 +154,8 @@ Expected output:
 Q5.2 Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118651496-3f385080-b803-11eb-9981-c6b89a46f3bd.png)
 
+**SLIDE-10**
+
 Q6: Write a program to print a right angled triangle like one below using asterisk *  
 ![image](https://user-images.githubusercontent.com/46965212/118596242-0aa7a300-b7c9-11eb-8774-66be227e658f.png)  
 
@@ -92,6 +170,8 @@ Q8. Write a program to print following pattern.
 2 3  
 4 5 6  
 7 8 9 10   
+
+**SLIDE-11**
 
 Q9. Write a C# Sharp program to calculate the factorial of a given number.  
 Test Data :  
