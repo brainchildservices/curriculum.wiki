@@ -13,6 +13,8 @@ In C#, Switch statement is a multiway branch statement. It provides an efficient
 - **break** statement is used to exit from the switch statement.
 - **goto** statement can be used to go to a different case of the switch statement.
 
+**SLIDE-2(downwards)**
+
 ![image](https://user-images.githubusercontent.com/46965212/118484444-daaec000-b734-11eb-8999-c4b5b3e27af4.png)
 
 
