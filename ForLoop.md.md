@@ -1,8 +1,12 @@
+**SLIDE-1**
+
 ### C# For Loop  
 A for loop is a repetition control structure that allows you to efficiently write a loop that needs to execute a specific number of times.  
 When you know exactly how many times you want to loop through a block of code, use the for loop instead of a while loop:  
 
 ![image](https://user-images.githubusercontent.com/46965212/118606122-abe82680-b7d4-11eb-8d84-acf7e4ead340.png)
+
+**SLIDE-2**
 
 **Statement 1** is executed (one time) before the execution of the code block.  
 
@@ -12,7 +16,26 @@ When you know exactly how many times you want to loop through a block of code, u
 
 ![image](https://user-images.githubusercontent.com/46965212/118605497-fa48f580-b7d3-11eb-885b-877942c16911.png)
 
+**SLIDE-2(DOWNWARDS)**
+
+Example(https://dotnetfiddle.net/9ZGqdB):
+
+                            using System;
+
+                            public class Program
+                            {
+                            	public static void Main()
+                            	{
+                            		 for(int i=1;i<=10;i++){    
+                                        Console.WriteLine(i);    
+                                      }  
+                            	}
+                            }
+
+**SLIDE-3**
+
 Exercise:
+
 Q1 to Q10 of While Loop section.
 
 Q11. Write a C# program to print all odd number between 1 to 100.
@@ -26,6 +49,8 @@ Hint: The formula to form the Fibonacci sequence is:
 _F0 = 1_  
 _F1 = 1_  
 _Fn = Fn-1 + Fn-2_  
+
+**SLIDE-3**
 
 Q13. Write a C# program to check if a number input by the user is prime or not  
 Test Data :   
@@ -42,6 +67,8 @@ Test Data :
 Enter first number : 4  
 Enter first number : 3  
 Expected Output : 4 raise to 3 is 64  
+
+**SLIDE-3**
 
 Q16. Write a C# program to swap first and last digits of a number entered by the user.  
 Test Data :   
@@ -61,6 +88,8 @@ Enter a number : 13231
 Expected Output :  
 13231 is palindrome 
 Hint:   A palindrome is a word, phrase, number or sequence of words that reads the same backward as forward. 
+
+**SLIDE-3**
 
 Q19. Write a C# program to print all prime numbers between 1 to N. Where N is a number input by the user.  
 Test Data :   
@@ -83,6 +112,8 @@ Expected Output :
 
 Q22. Write a C# program to print out all Armstrong numbers between 1 and 500. 
 
+**SLIDE-3**
+
 Q23. Write a C# program to input number from user and check whether number is Strong number or not.  
 Hint: Strong number is a special number whose sum of factorial of digits is equal to the original number.  
 For example: 145 is strong number. Since, 1! + 4! + 5! = 145  
@@ -104,6 +135,8 @@ Enter a number of a face(1=6): 5
 Guess the opposite face : 3 
 Expected Output :  
 Your guess is not correct.  
+
+**SLIDE-3**
 
 Q25: Given a number N, find if it is Disarium or not. A number is called Disarium if sum of its digits powered with their respective positions is equal to the number itself. Eg:"89 because 8^1+9^2=89  
 Test Data :   
