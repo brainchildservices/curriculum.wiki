@@ -164,15 +164,16 @@ Q5: Write a program to accept 10 numbers from the user and store it to an array.
 
 **SLIDE-9**
 
-Q6: Write a program that first takes the size of the array as an input from the user. Create an array with with the specified size. In another for loop add all the elements of the array. Print the sum of elements of the array  
-Test Data:  
-Enter the size of Array:  4  
-Enter elements of array: 1  
-2  
-4  
-6  
-Expected:  
-Sum of elements of array is: 13  
+Q6: Write a program that first takes the size of the array as an input from the user. Create an array with with the specified size. In another for loop add all the elements of the array. Print the sum of elements of the array
+
+                            Test Data:  
+                            Enter the size of Array:  4  
+                            Enter elements of array: 1  
+                            2  
+                            4  
+                            6  
+                            Expected:  
+                            Sum of elements of array is: 13  
 
 Q7: Write a program that takes 10 elements from the user and saves it to array1. Declare another array array2. Copy the contents of array1 to array 2. Print elements of array2
 
