@@ -1,6 +1,7 @@
 **SLIDE-1**
 
 ### Delegates  
+
 A delegate is a type safe function pointer.
 
 The delegate is a reference type data type that defines the method signature. 
@@ -9,7 +10,8 @@ A delegate holds the reference to a method and then calls the method for executi
 
 **SLIDE-2**
 
-**Why do we need delegates in C#?**  
+**Why do we need delegates in C#?** 
+
 We have seen that we can pass objects to method parameters. 
 In the same way, programmers often needs to pass a method as a parameter of other methods. For this purpose we create and use delegates.  
 
