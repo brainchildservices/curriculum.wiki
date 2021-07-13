@@ -91,3 +91,5 @@ Comparison operators are used to compare two values:
 Logical operators are used to determine the logic between variables or values:
 
 ![image](https://user-images.githubusercontent.com/67912894/125408631-bdb30800-e3d8-11eb-95af-eecb0212d2d8.png)
+
+Ref:-https://www.w3schools.com/cs/cs_operators.php
