@@ -110,6 +110,8 @@ The Employee class has a private constructor in the following:
          }
      } 
 
+## Slide 7
+
 ## Implementation of constructor
 
 1. Create a class employee that has two constructors; one is a default constructor and another is a parameterized constructor. Both constructors initialize the member field of the class. See:
@@ -137,6 +139,8 @@ The Employee class has a private constructor in the following:
               }
           }  
         }
+
+## Slide 8
 
 1. Create a program that creates instances of an Employee class and calls the salary field that is updated by constructors:
 
