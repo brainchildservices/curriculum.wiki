@@ -1,6 +1,6 @@
 ## Slide 1
 
-#Throw keyword  
+# Throw keyword  
 
 Previously we were seeing how to handle exceptions which are automatically raised by CLR.  
 An exception can be raised manually by using the throw keyword. Any type of exceptions which is derived from Exception class can be raised using the throw keyword. The throw statement allows you to create a custom error.  
