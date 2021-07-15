@@ -299,7 +299,7 @@ We have Following different streams
     * [How exceptions are handled](exceptionseHow-are-handled.md)
     * [Common Exception Classes](exceptionsCommon-exception-classes.md)
 * [Attributes](attributes.md)
-    * [Attribute classes](attributes-attribute-classes.md)
+    * [Attribute classes](attributes.md)
     * [Attribute specification](attributes-attribute-specification.md)
     * [Attribute instances](attributes-attribute-instances.md)
     * [Reserved attributes](attributes-reserved-attributes.md)
