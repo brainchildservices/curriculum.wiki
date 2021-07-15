@@ -61,3 +61,6 @@ It is almost impossible to write managed code that remains consistent in the pre
 _Portions © 2005, 2009 Microsoft Corporation. All rights reserved._
 
 _Reprinted by permission of Pearson Education, Inc. from Framework Design Guidelines: Conventions, Idioms, and Patterns for Reusable .NET Libraries, 2nd Edition by Krzysztof Cwalina and Brad Abrams, published Oct 22, 2008 by Addison-Wesley Professional as part of the Microsoft Windows Development Series._
+
+
+Ref:- https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/using-standard-exception-types
