@@ -268,7 +268,7 @@ Example 1:With void return type
 https://dotnetfiddle.net/wyoByN  
 
                             using System;
-                            
+
                             public class Program
                             {
                             	public static void Main()
@@ -282,17 +282,25 @@ https://dotnetfiddle.net/wyoByN
 **SLIDE-8**
 
 **Exercise:**  
-1. Write a instance(non-static) function that takes 3 input parameters and returns the product of it.  
-Create (i) Call the method directly in the Main method 
+1. Write a instance(non-static) function that takes 3 input parameters and returns the product of it.
+     
+Create 
+
+(i) Call the method directly in the Main method
+
 (ii) Call the method using custom delegate in Main method
+
 (iii) Use the method anonymously in Main Method
+
 (iv) Use custom delegate and assign to lambda expression
+
 (v) Use Func delegate and assign to lambda expression
+
 (vi) Use local delegate
 
 **SLIDE-9**
 
-2. Write a static function Square which takes one parameter and returns the square of the parameter  
+1. Write a static function Square which takes one parameter and returns the square of the parameter  
 Create (i) Call the method directly in the Main method 
 (ii) Call the method using custom delegate in Main method
 (iii) Use the method anonymously in Main Method
