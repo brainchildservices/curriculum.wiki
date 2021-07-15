@@ -1,14 +1,85 @@
 ## Slide 1
 
-# Async and Await
+# C# Asynchronous Method
 
-Nowadays, Asynchronous programming is very popular with the help of the async and await keywords in C#. When we are dealing with UI, and on button click, we use a long-running method like reading a large file or something else which will take a long time, in that case, the entire application must wait to complete the whole task. In other words, if any process is blocked in a synchronous application, the whole application gets blocked, and our application stops responding until the whole task completes.
+C# asynchronous method is a special method that executes asynchronously. C# provides async modifier to make a method asynchronous. It is used to perform asynchronous tasks.
 
-Asynchronous programming is very helpful in this condition. By using Asynchronous programming, the Application can continue with the other work that does not depend on the completion of the entire task.
+C# await expression is used to suspend the execution of a method.
 
-We will get all the benefits of traditional Asynchronous programming with much less effort with the help of async and await keywords.
+If a method which uses async modifier does not contain await expression, executes synchronously.
 
-Suppose we are using two methods as Method1 and Method2 respectively, and both the methods are not dependent on each other, and Method1 takes a long time to complete its task. In Synchronous programming, it will execute the first Method1 and it will wait for the completion of this method, and then it will execute Method2. Thus, it will be a time-intensive process even though both methods are not depending on each other.
+     Note: the async method cannot use ref or out parameters.
 
-We can run all the methods parallelly by using simple thread programming, but it will block UI and wait to complete all the tasks. To come out of this problem, we have to write too many codes in traditional programming, but if we use the async and await keywords, we will get the solutions in much less code.
+## Slide 2
 
+# C# Asynchronous Method Return Types
+
+An async method can use any one of the following return type.
+
+* Task
+* Task<TResult>
+* Void (for event handlers)
+* System.Threading.Tasks.ValueTask<TResult>
+
+We should add asyncsuffix to the method name because of naming convention. Following is a typical syntax to define asynchronous method.
+
+## Slide 3
+
+# Syntax
+
+     public async Task<int> ExampleMethodAsync()    
+     {    
+         // statements    
+     }  
+
+We can use **System.Net.HttpClient, Microsoft.Azure.EventHub.Core** libraries that contain asynchronous operations.
+
+In the following example, we are using using System.Net.Http; namespace to execute an asynchronous task.
+
+This namespace is not available by default, so we need to install it by using the package manager console.
+
+## Slide 4
+
+To open console, follow the instruction as we did in the following screenshot.
+
+![](https://static.javatpoint.com/csharp/images/c-sharp-asynchronous-method-1.png)
+
+This will open a console window, where we can pass namespace name to install it in our project. Write the following command, as we did in the following screenshot.
+
+## Slide 4 Downwards
+
+      PM> Install-Package System.Net.Http  
+
+![](https://static.javatpoint.com/csharp/images/c-sharp-asynchronous-method-2.png)
+
+After installing it, now we can execute the application.
+
+## Slide 5
+
+C# Asynchronous Method Example
+
+      using System;  
+      using System.Threading.Tasks;  
+      using System.Net.Http;  
+      namespace CSharpFeatures  
+      {  
+          class AsynchronousMethod  
+          {  
+              static void Main(string[] args)  
+              {  
+                 Task<int> result = add();  
+                 Console.WriteLine("length: {0}", result.Result);  
+              }  
+      // Asynchronous method  
+              async static Task<int> add()  
+              {  
+                  Task<string> TaskUrl = new HttpClient().GetStringAsync("http://www.brainchildschool.com");  
+                  string result = await TaskUrl;  
+                  return result.Length;  
+              }  
+          }  
+      }  
+
+Output
+
+      length: 36006
