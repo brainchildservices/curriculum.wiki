@@ -299,11 +299,11 @@ We have Following different streams
     * [How exceptions are handled](exceptionseHow-are-handled.md)
     * [Common Exception Classes](exceptionsCommon-exception-classes.md)
 * [Attributes](attributes.md)
-    * [Attribute classes](attributes.md#attribute-classes)
-    * [Attribute specification](attributes.md#attribute-specification)
-    * [Attribute instances](attributes.md#attribute-instances)
-    * [Reserved attributes](attributes.md#reserved-attributes)
-    * [Attributes for Interoperation](attributes.md#attributes-for-interoperation)
+    * [Attribute classes](attributes-attribute-classes.md)
+    * [Attribute specification](attributes-attribute-specification.md)
+    * [Attribute instances](attributes-attribute-instances.md)
+    * [Reserved attributes](attributes-reserved-attributes.md)
+    * [Attributes for Interoperation](attributes-attributes-for-interoperation.md)
 
 [ASP.NET]
 - [Asp dotnet](aspdotnet-introduction_.md)
