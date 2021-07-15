@@ -301,7 +301,9 @@ Create
 **SLIDE-9**
 
 1. Write a static function Square which takes one parameter and returns the square of the parameter  
-Create (i) Call the method directly in the Main method 
+Create 
+
+(i) Call the method directly in the Main method 
 (ii) Call the method using custom delegate in Main method
 (iii) Use the method anonymously in Main Method
 (iv) Use custom delegate and assign to lambda expression
