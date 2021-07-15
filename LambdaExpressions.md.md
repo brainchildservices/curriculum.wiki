@@ -313,7 +313,9 @@ Create
 **SLIDE-10**
 
 3. Write an instance function Person which takes two parameter, one string(name) and other int(age). The function returns void
-Create (i) Call the method directly in the Main method 
+Create 
+
+(i) Call the method directly in the Main method 
 (ii) Call the method using custom delegate in Main method
 (iii) Use the method anonymously in Main Method
 (iv) Use custom delegate and assign to lambda expression
@@ -323,7 +325,9 @@ Create (i) Call the method directly in the Main method
 **SLIDE-11**
 
 4. Write an instance function ToUpper which takes 1 string parameter. The function prints the string in UpperCase. The function returns void
-Create (i) Call the method directly in the Main method 
+Create 
+
+(i) Call the method directly in the Main method 
 (ii) Call the method using custom delegate in Main method
 (iii) Use the method anonymously in Main Method
 (iv) Use custom delegate and assign to lambda expression
