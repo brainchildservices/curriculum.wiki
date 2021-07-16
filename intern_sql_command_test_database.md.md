@@ -1,4 +1,4 @@
-Slide 1
+## Slide 1
 
 - Create sql query and commands to 'add' data into each tables of Admin, Learner, Facilitator, course and Course contents.
 
