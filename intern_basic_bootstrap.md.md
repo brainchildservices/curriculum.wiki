@@ -1,9 +1,12 @@
-# Bootstrap
+## Slide 1
 
+# Bootstrap
 
 Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.
 
 There are multiple ways to customize Bootstrap. Your best path can depend on your project, the complexity of your build tools, the version of Bootstrap you’re using, browser support, and more.
+
+## Slide 2
 
 ## Precompiled Bootstrap
 
@@ -57,13 +60,18 @@ Once downloaded, unzip the compressed folder and you’ll see something like thi
 	    ├── bootstrap.min.js
 	    └── bootstrap.min.js.map
 
+## Slide 3
+
 # Colors
+
 Bootstrap is supported by an extensive color system that themes our styles and components. This enables more comprehensive customization and extension for any project.
 
 Form More Check [Check Bootstrap Colors](https://getbootstrap.com/docs/5.0/customize/color/)
 
 # Breakpoints
 Breakpoints are customizable widths that determine how your responsive layout behaves across device or viewport sizes in Bootstrap
+
+## Slide 4
 
 ## Core concepts
 
@@ -72,6 +80,8 @@ Breakpoints are customizable widths that determine how your responsive layout be
 * **Mobile first, responsive design is the goal.** Bootstrap’s CSS aims to apply the bare minimum of styles to make a layout work at the smallest breakpoint, and then layers on styles to adjust that design for larger devices. This optimizes your CSS, improves rendering time, and provides a great experience for your visitors.
 
 Find More Available breakpoints at [Bootstrap Breakpoints](https://getbootstrap.com/docs/5.0/layout/breakpoints/#available-breakpoints)
+
+## Slide 5
 
 ## Containers
 
@@ -82,6 +92,8 @@ Containers are the most basic layout element in Bootstrap and are required when 
 While containers can be nested, most layouts do not require a nested container.
 
 ![image](https://user-images.githubusercontent.com/67912894/122379956-fe0f9980-cf84-11eb-90c8-3d2b55e94c45.png)
+
+## Slide 5 Downwards
 
      <div class="container">
        <!-- Content here -->
@@ -94,6 +106,8 @@ Use .container-fluid for a full width container, spanning the entire width of th
      <div class="container-fluid">
        ...
      </div>
+
+## Slide 5 Downwards
 
 ### How they work
 
@@ -110,6 +124,8 @@ The table below illustrates how each container’s max-width compares to the ori
 See them in action and compare them in our [Grid Example](https://getbootstrap.com/docs/5.0/examples/grid/#containers).
 
 To know more about `.Container` Visit:- [Bootstrap Container](https://getbootstrap.com/docs/5.0/layout/containers/)
+
+## Slide 6
 
 # Grid system
 
@@ -133,6 +149,8 @@ Bootstrap’s grid system uses a series of containers, rows, and columns to layo
 
 The above example creates three equal-width columns across all devices and viewports using our predefined grid classes. Those columns are centered in the page with the parent .container.
 
+## Slide 7
+
 ### How it works
 
 Breaking it down, here’s how the grid system comes together:
@@ -143,6 +161,8 @@ Breaking it down, here’s how the grid system comes together:
 * **Columns are incredibly flexible.** There are 12 template columns available per row, allowing you to create different combinations of elements that span any number of columns. Column classes indicate the number of template columns to span (e.g., `col-4` spans four). `widths` are set in percentages so you always have the same relative sizing.
 * **Gutters are also responsive and customizable.** Gutter classes are available across all breakpoints, with all the same sizes as our margin and padding spacing. Change horizontal gutters with `.gx-*` classes, vertical gutters with `.gy-*`, or all gutters with `.g-*` classes. `.g-0` is also available to remove gutters.
 * Sass variables, maps, and mixins power the grid. If you don’t want to use the predefined grid classes in Bootstrap, you can use our grid’s source Sass to create your own with more semantic markup. We also include some CSS custom properties to consume these Sass variables for even greater flexibility for you.
+
+## Slide 8
 
 ### Grid options
 Bootstrap’s grid system can adapt across all six default breakpoints, and any breakpoints you customize. The six default grid tiers are as follow:
@@ -159,11 +179,15 @@ As noted above, each of these breakpoints have their own container, unique class
 
 For More Visit:- [Bootstrap Grid System](https://getbootstrap.com/docs/5.0/layout/grid/#auto-layout-columns)
 
+## Slide 9
+
 # Responsive images
 
 Images in Bootstrap are made responsive with `.img-fluid`. This applies `max-width: 100%;` and `height: auto;` to the image so that it scales with the parent element.
 
 ![image](https://user-images.githubusercontent.com/67912894/121677252-420d2500-cad3-11eb-80ba-dff4fe0fd2b0.png)
+
+## Slide 10
 
 ## Image thumbnails
 
@@ -172,6 +196,8 @@ In addition to our border-radius utilities, you can use `.img-thumbnail` to give
 ![image](https://user-images.githubusercontent.com/67912894/121677323-581ae580-cad3-11eb-9815-85cceb3cfb34.png)
 
 For More Visit [Responsive images](https://getbootstrap.com/docs/5.0/content/images/#aligning-images)
+
+## Slide 10
 
 # Navbar
 
@@ -183,6 +209,8 @@ Here’s what you need to know before getting started with the navbar:
 * Navbars are responsive by default, but you can easily modify them to change that. Responsive behavior depends on our Collapse JavaScript plugin.
 * Ensure accessibility by using a `<nav>` element or, if using a more generic element such as a `<div>`, add a `role="navigation"` to every navbar to explicitly identify it as a landmark region for users of assistive technologies.
 * Indicate the current item by using `aria-current="page"` for the current page or `aria-current="true"` for the current item in a set.
+
+## Slide 11
 
 ## Supported content
 
@@ -196,11 +224,15 @@ Navbars come with built-in support for a handful of sub-components. Choose from 
 * `.collapse.navbar-collapse` for grouping and hiding navbar contents by a parent breakpoint.
 * Add an optional `.navbar-scroll` to set a `max-height` and scroll expanded navbar content.
 
+## Slide 12
+
 Here’s an example of all the sub-components included in a responsive light-themed navbar that automatically collapses at the lg (large) breakpoint.
 
 ![image](https://user-images.githubusercontent.com/67912894/121681683-bd250a00-cad8-11eb-9615-1906758f861c.png)
 
 For More About [Navbar](https://getbootstrap.com/docs/5.0/components/navbar/#supported-content)
+
+## Slide 13
 
 # Dropdowns
 
@@ -208,13 +240,15 @@ Dropdowns are toggleable, contextual overlays for displaying lists of links and 
 
 Dropdowns are built on a third party library, Popper, which provides dynamic positioning and viewport detection. Be sure to include popper.min.js before Bootstrap’s JavaScript or use bootstrap.bundle.min.js / bootstrap.bundle.js which contains Popper. Popper isn’t used to position dropdowns in navbars though as dynamic positioning isn’t required.
 
-Single button
+## Single button
 
 Any single `.btn` can be turned into a dropdown toggle with some markup changes. Here’s how you can put them to work with either `<button>` elements:
 
 ![image](https://user-images.githubusercontent.com/67912894/121682122-50f6d600-cad9-11eb-929d-3300b32d5303.png)
 
 For More About Visit: [DropDown](https://getbootstrap.com/docs/5.0/components/dropdowns/#single-button)
+
+## Slide 14
 
 # Navs and tabs
 
@@ -224,9 +258,11 @@ Navigation available in Bootstrap share general markup and styles, from the base
 
 The base `.nav` component is built with flexbox and provide a strong foundation for building all types of navigation components. It includes some style overrides (for working with lists), some link padding for larger hit areas, and basic disabled styling.
 
-      Note:- The base .nav component does not include any .active state. The following examples include the class, mainly to demonstrate that this particular class does not trigger any special styling.
+**_Note:- The base .nav component does not include any .active state. The following examples include the class, mainly to demonstrate that this particular class does not trigger any special styling._**
 
-      To convey the active state to assistive technologies, use the aria-current attribute — using the page value for current page, or true for the current item in a set.
+## Slide 15
+
+To convey the active state to assistive technologies, use the aria-current attribute — using the page value for current page, or true for the current item in a set.
 
 ![image](https://user-images.githubusercontent.com/67912894/121682685-03c73400-cada-11eb-83ff-0768616cc1e8.png)
 
@@ -245,6 +281,7 @@ The base `.nav` component is built with flexbox and provide a strong foundation 
         </li>
       </ul>
 
+## Slide 16
 
 Classes are used throughout, so your markup can be super flexible. Use `<ul>`s like above, `<ol>` if the order of your items is important, or roll your own with a `<nav>` element. Because the `.nav` uses `display: flex`, the nav links behave the same as nav items would, but without the extra markup.
 
@@ -256,6 +293,8 @@ Classes are used throughout, so your markup can be super flexible. Use `<ul>`s l
         <a class="nav-link" href="#">Link</a>
         <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
       </nav>
+
+## Slide 17
 
 ## Buttons
 
@@ -275,6 +314,8 @@ Bootstrap includes several predefined button styles, each serving its own semant
 <button type="button" class="btn btn-link">Link</button>
 
 For more [Visit](https://getbootstrap.com/docs/4.0/components/buttons/#button-tags)
+
+## Slide 18
 
 ## Cards
 
@@ -297,7 +338,7 @@ Below is an example of a basic card with mixed content and a fixed width. Cards 
 
 For More Visit [Bootstrap Cards ](https://getbootstrap.com/docs/4.0/components/card/)
 
-
+## Slide 19
 
 ## Footer
 
