@@ -1,10 +1,12 @@
-How to display values (pass value from code behind to html view)
+## Slide 1
 
-                            @page
-                            @model CalculatorModel
-                            @{
-                                ViewData["Title"] = "Home page";
-                            }
+# How to display values (pass value from code behind to html view)
+
+      @page
+      @model CalculatorModel
+      @{
+      ViewData["Title"] = "Home page";
+      }
 
 - Make sure that you have appended the PageModel class properly in the Razor page.
 - if not you wont be able to access any properties from the code behind.
