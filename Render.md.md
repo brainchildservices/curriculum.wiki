@@ -1,4 +1,6 @@
-## @RENDERBODY
+## Slide 1
+
+# @RENDERBODY
 
 @RenderBody is used for injecting content from child page into the master page design. If there is no named section in child page, the content will get displayed in RenderBody section.
 
@@ -10,6 +12,7 @@ Layout
         @RenderBody()
      </div>
 
+## Slide 2
 
 View page content
 
@@ -21,10 +24,13 @@ View page content
      <h2>DarkLayoutPage</h2>
      Hello CompShop Appliation. I am in RenderBody section because there is no named section for me.
 
+## Slide 2 Downwards
+
 Output
 
 ![image](https://user-images.githubusercontent.com/67912894/123234559-a9c26780-d4f8-11eb-80db-264da2ece76d.png)
 
+## Slide 3
 
 # @RENDERSECTION
 
@@ -44,6 +50,8 @@ A. Specify a @RenderSection Area in Layout Page.
              <h4>I am Footer.</h4>
              <div style="background-color:red; color:aliceblue">@RenderSection("Footer", false)</div>
          </footer>
+
+## Slide 4
 
 B. Use this specified section to inject content from child page.
 
@@ -68,6 +76,8 @@ B. Use this specified section to inject content from child page.
          <h2>Hello world</h2>
 
 **_Note: Order doesn’t matter. You can use @section Footer before @section Note and the output would be same._**
+
+## Slide 5
 
 You have noticed that I have used false parameter when created a section on the layout page.
 `@RenderSection("Footer", false)`
