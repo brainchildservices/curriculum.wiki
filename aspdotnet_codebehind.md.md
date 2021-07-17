@@ -18,7 +18,7 @@
 
 - Request.Form is a function of PageModel to get a form
 
-                        this.Result = TotalArea;
+       this.Result = TotalArea;
 
 
 - the above code means selecting an object property from the same class, to access a class in the same class we use 'this' property.
