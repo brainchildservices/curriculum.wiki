@@ -1,4 +1,6 @@
-## What is URL?
+## Slide 1
+
+# What is URL?
 
 The terms “URI” and “URL” are often used interchangeably, but they are not exactly the same.
 
@@ -6,11 +8,15 @@ The terms “URI” and “URL” are often used interchangeably, but they are n
 * A URL is special type of identifier that also tells you how to access it, such as HTTPs, FTP, etc.—like https://www.google.com.
 * If the protocol (https, ftp, etc.) is either present or implied for a domain, you should call it a URL—even though it’s also a URI.
 
+## Slide 2
+
 ![image](https://user-images.githubusercontent.com/67912894/120751387-89b90d00-c525-11eb-9906-431f923a35a5.png)
 
 For most debates about this that matter, URI is the superset, so the question is just whether a given URI is formally a URL or not. All URLs are URIs, but not all URIs are URLs. In general, if you see http(s)://, it’s a URL.
 
-## Why URL?
+## Slide 3
+
+# Why URL?
 
 Here are the important reasons of using URL:
 * The Information written in the URL gives you the ability to switch from one web page to another with just one mouse click.
@@ -18,6 +24,8 @@ Here are the important reasons of using URL:
 * Whenever you type a URL into your browser or click any hypertext link, your web browser sends a request to a web server to download one or more files.
 * Every URL is unique and identifies one particular file.
 * A website URL or domain is one of the most crucial parts of your website. By using simple words or string that usually end with a .org, .com, or .net, you would be able to get traffic to your website.
+
+## Slide 4
 
 ## Why URI?
 
