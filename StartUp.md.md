@@ -1,11 +1,13 @@
-  ## The Startup class
+## Slide 1
 
-   The Startup class is where:
+# The Startup class
 
-   * Services required by the app are configured.
-   * The app's request handling pipeline is defined, as a series of middleware components.
+The Startup class is where:
+
+* Services required by the app are configured.
+* The app's request handling pipeline is defined, as a series of middleware components.
     
-   Here's a sample Startup class:
+Here's a sample Startup class:
   
     public class Startup
     {
@@ -33,15 +35,16 @@
      }
     }
 
+## Slide 2
 
-  The Startup class configures services and the app's request pipeline.
+The Startup class configures services and the app's request pipeline.
 
-  * Optionally includes a ConfigureServices method to configure the app's services. A service is a reusable component that provides app functionality. 
+* Optionally includes a ConfigureServices method to configure the app's services. A service is a reusable component that provides app functionality. 
     Services are registered in ConfigureServices and consumed across the app via dependency injection (DI) or ApplicationServices.
-  * Includes a Configure method to create the app's request processing pipeline.
+* Includes a Configure method to create the app's request processing pipeline.
 
 
- ConfigureServices and Configure are called by the ASP.NET Core runtime when the app starts:
+ConfigureServices and Configure are called by the ASP.NET Core runtime when the app starts:
 
     public class Startup
     {
@@ -83,11 +86,11 @@
      }
     }
 
-   The preceding sample is for Razor Pages; the MVC version is similar.
+The preceding sample is for Razor Pages; the MVC version is similar.
 
+## Slide 3
 
-  The Startup class is specified when the app's host is built. The Startup class is typically specified by calling the 
-   WebHostBuilderExtensions.UseStartup<TStartup> method on the host builder:
+The Startup class is specified when the app's host is built. The Startup class is typically specified by calling the WebHostBuilderExtensions.UseStartup<TStartup> method on the host builder:
 
     public class Program
     {
@@ -105,6 +108,8 @@
     }
 
 The host provides services that are available to the Startup class constructor. The app adds additional services via ConfigureServices. Both the host and app services are available in Configure and throughout the app.
+
+## Slide 4
 
 Only the following service types can be injected into the Startup constructor when using the Generic Host (IHostBuilder):
 
