@@ -29,6 +29,7 @@ We have Following different streams
    * TL013AID - [VS code introduction](vscodeintroduction.md) 1.5
    * TL014AID - [Git and version control](gitandversioncontrol.md)  1.5
    * TL015APT - [create a repository locally and push to GitHub repo](localrepo_task#tools.md) 
+     * TL013AID - [Tools Quiz](ToolsQuiz.md)
 
  
     * TL016APT [Dev Tools](devtoolbar.md) (1 week)
