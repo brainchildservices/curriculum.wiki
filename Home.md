@@ -181,6 +181,8 @@ We have Following different streams
     * [Definite assignment](Defenitevariables.md)
     * [Variable references](Refvariables.md#variable-references)
     * [Atomicity of variable references](Atomvariables.md#atomicity-of-variable-references)
+    * [Variable Quiz](Variables_Quiz.md)
+
 * CS059AIT [Variables Task](csharp_variables_tasks.md)
 
 * CS060AID [Expressions](csharp_expressions.md)
