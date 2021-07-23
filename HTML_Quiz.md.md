@@ -29,7 +29,7 @@
 6. How to change the font colour on the HTML page ?
 
    we can give this command for changing the font color <br>
-   &lt;font color=”color”&gt;…&lt;/font&gt;
+   &lt;p style="color:red"&gt;This is a paragraph.&lt;/p&gt;
 
 7. How to write the paragraph on the HTML page ?
 
