@@ -7,7 +7,7 @@
    In HTML, page content is placed between the Tags, which are basically responsible for the formatting of the page. Tags are written between less than 
    symbol (<) and greater than (>) symbol.
    Example: &lt;h1&gt;text&lt;/h1&gt; 
-            In the above example <h1> is the opening tag and </h1> is the closing tag.
+            In the above example &lt;h1&gt; is the opening tag and &lt;/h1&gt; is the closing tag.
 
 3. Do all HTML tags are written in a pair ?
 
