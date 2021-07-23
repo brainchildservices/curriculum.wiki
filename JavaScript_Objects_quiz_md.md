@@ -26,6 +26,20 @@
 
 4. Objects can contain objects as property values. True or false?
 
-   TRUE
-FALSE
-NONE
+   A.TRUE
+
+   B. FALSE
+
+   C. NONE
+
+    Ans: A
+
+5. A method of an object is simply a property with a function definition as its value. True or false?
+
+    A. True
+
+    B. False
+
+    C. None
+6. 
+   
