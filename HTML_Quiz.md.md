@@ -11,8 +11,8 @@
 
 3. Do all HTML tags are written in a pair ?
 
-   No, there are some HTML tags are present which can be used as single.
-   Example: <img> , <br>
+   No, there are some HTML tags are present which can be used as single. <br>
+   Example: &lt;img&gt; , &lt;br&gt;
 
 4. What are the list types available in HTML ?
   
