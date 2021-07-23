@@ -26,27 +26,27 @@
 
 5. How to apply Hyperlink in an HTML page ?
 
-   We can use <ahref> tag for HTML page. <br>
-   Example: <a href="www.brainchildschool.com">Brainchildschool</a>
+   We can use &lt;ahref&gt; tag for HTML page. <br>
+   Example: &lt;a href="www.brainchildschool.com"&gt;Brainchildschool&lt;/a&gt;
 
 6. How to change the font colour on the HTML page ?
 
    we can give this command for changing the font color <br>
-   <font color=”color”>…</font>
+   &lt;font color=”color”&gt;…&lt;/font&gt;
 
 7. How to write the paragraph on the HTML page ?
 
-   For the paragraph tag <p> text you want to show the paragraph </p> will be used.
+   For the paragraph tag &lt;p&gt; text you want to show the paragraph &lt;/p&gt; will be used.
 
 8. How will you make the image as the background of the web pages ?
 
    The command which for making the image as a background is:
-   <body background = “image.gif”> where image.gif will be the path of the image.
+   &lt;body background = “image.gif”&gt; where image.gif will be the path of the image.
 
 9. What is a line break in HTML ?
 
    A line break is the point at which two lines of text are divided. 
-   In HTML, the <br> element creates a line break.
+   In HTML, the &lt;br&gt; element creates a line break.
 
 10. In html how to give space ?
 
