@@ -10,7 +10,7 @@
     * Static Variables or Class Variables
     * Constant Variables
     * Read only Variables 
-     Reference:https://www.geeksforgeeks.org/c-sharp-types-of-variables/
+    
 5. characteristics for defining a variable
    * A variable can have alphabets, digits, and underscore.
    * A variable name can start with the alphabet, and underscore only. It can’t start with a digit.
