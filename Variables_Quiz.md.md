@@ -42,16 +42,16 @@
      * Class
      * Delegate
 12. Differences between local and global variables
-    Local Variables   
-    * Local Variables are declared within a function block.
-    * The scope is limited and remains within the function only in which they are declared.
-    * If the local variable is not initialized, it takes the garbage value by default.
-    * We can declare various variables with the same name but in other functions.
-    Global Variables
-    * Global variables are declared outside all the function blocks.
-    * The scope remains throughout the program.
-    * If the global variable is not initialized, it takes zero by default.
-    * We cannot declare many variables with the same name.
+     ### Local Variables   
+      * Local Variables are declared within a function block.
+      * The scope is limited and remains within the function only in which they are declared.
+      * If the local variable is not initialized, it takes the garbage value by default.
+      * We can declare various variables with the same name but in other functions.
+     ### Global Variables
+     * Global variables are declared outside all the function blocks.
+     * The scope remains throughout the program.
+     * If the global variable is not initialized, it takes zero by default.
+     * We cannot declare many variables with the same name.
 
 
 
