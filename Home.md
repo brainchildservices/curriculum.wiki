@@ -105,6 +105,7 @@ We have Following different streams
     * [Comparison Operators.](Comp.operators.md#html)
     * [Default Value?](DefaultValueoperators.md#html)
     * JS034AIT [Complicated Exercise.](Tasksoperators.md#html)
+    * [JSOperators Quiz](JSOperators_Quiz.md#)
 
 * JS035AID [JSDatatypes](datatypes.md)
     * [What is Datatypes?](jsdatatypes.md#html)
