@@ -22,7 +22,7 @@ Just think of namespace as a container which consists of classes, methods and ot
 
 1. `class Hello{...}`
 
-The above statement creates a class named - Helloin C#. Since, C# is an object-oriented programming language, creating a class is mandatory for the program’s execution.
+The above statement creates a class named - Hello in C#. Since, C# is an object-oriented programming language, creating a class is mandatory for the program’s execution.
 
 ## Slide 4
 
