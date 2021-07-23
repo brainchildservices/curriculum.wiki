@@ -114,6 +114,7 @@ We have Following different streams
     * [Declaring and initializing Datatypes.](Declaringjsdatatypes.md#html)
     * [Default Value?](Defaultjsdatatypes.md#html)
     * JS036AIT [Complicated Exercise.](Taskjsdatatypes.md#html)
+    * [Quiz Session?](jsdatatypes_Quiz.md)
 
 * JS037AID [JSObjects](datatypes.md)
     * [What is Objects?](jsobjects.md#html)
