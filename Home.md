@@ -90,6 +90,7 @@ We have Following different streams
     * [Declaring and initializing Constant.](Declaringjsconstant.md#html)
     * [Default Value?](Defaultjsconstant.md#html)
     * JS032AIT [Complicated Exercise.](Taskjsconstant.md#html)
+    * JS032AIT [Quiz.](jsconstant_Quiz.md#html)
 
 * JS033AID [JSOperators](operators.md) (HALF DAY)
     * [What is Operators?](jsoperators.md#html)
