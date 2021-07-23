@@ -62,6 +62,7 @@ We have Following different streams
       aligned correctly](troubleshootTask.md#html)
     * TS027ASL [Linting - Analyze and format given code 
       for syntax errors](troubleshootingLinter.md#html)
+    * TS023ASL [TROUBLESHOOTING QUIZ](troubleshooting_Quiz.md#html)
 
 
 [JAVASCRIPT]()
