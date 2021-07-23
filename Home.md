@@ -9,12 +9,13 @@ We have Following different streams
 
 1. [HTML]() (2 days)
    * HT001AID - [What are websites](HTML_Introduction.md) 
-   * HT001AID - [quiz](Website_Introductionquiz.md) 
+   * HT001AID - [Quiz](Website_Introductionquiz.md) 
    * HT002ASL - [Jump Into HTML Straight Away](HTML_freecodecamp.md#html)
    * HT003APT - [Design a simple HTML page with your image and description](HTMLpage_image_description.md) 
    * HT004APT - [Design HTML page with portfolio contents](HTMLpage_portfolio.md)
    * HT005ACH - [Test your HTML coding skill.](HTML_challenge.md)
    * HT006ALC - [HTML Live Coding](HTML_live_coding.md#html) 
+   * HT006ALC - [Quiz](HTML_Quiz.md)
 
 2. [CSS](introduction.md) ()
     * HC007BSL - [CSS Practicals](CSS_freecodecamp.md#css)
