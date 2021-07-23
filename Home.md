@@ -80,6 +80,7 @@ We have Following different streams
     * [Syntax (Right & Wrong Syntax with Explanation).](jsvariablesSyntax.md#html)
     * [Naming Variables.](Namingjsvariables.md#html)
     * [Default Value?](Defaultjsvariables.md#html)
+    * [Javascript Variable Quiz](JS_Variables_Quiz_md)
     * JS030AIT [Complicated Exercise.](jsTasks.md#html)
         
 * JS031AID [JSConstant](constant.md)
