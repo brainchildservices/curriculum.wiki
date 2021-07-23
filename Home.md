@@ -157,6 +157,7 @@ We have Following different streams
 * CS053AID [Lexical structure](csharp_lexical_structure.md)
     * [Programs](lexical-structure.md#programs)
     * [Grammars](lexical-structure.md#grammars)
+    * [Quiz](CS_Lexical_Structure_quiz.md)
 * CS054AOT [Online Test](csharp_onlinetest.md)
 * CS055AID [Basic concepts](csharp_basic-concepts.md)
     * [Application Startup](basic-concepts.md#application-startup)
