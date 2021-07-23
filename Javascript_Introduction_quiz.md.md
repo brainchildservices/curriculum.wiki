@@ -1,36 +1,36 @@
 1. Why do JavaScript and Java have similar names?
 
-    1. JavaScript is a stripped-down version of Java
+    A. JavaScript is a stripped-down version of Java
 
-    2. JavaScript's syntax is loosely based on Java's
+    B. JavaScript's syntax is loosely based on Java's
 
-    3. They both originated on the island of Java
+    C. They both originated on the island of Java
 
-    4. None of the above
+    D. None of the above
 
     > **Ans: B**
 
 2.   _____ JavaScript statements embedded in an HTML page can respond to user events such as mouse clicks, form input, and page navigation.?
 
-    1. Client-side
+    A. Client-side
 
-    2. Server-side
+    B. Server-side
 
-    3. Local
+    C. Local
 
-    4. Native
+    D. Native
 
    >  **Ans: A**
 
 3. Inside which HTML element do we put the JavaScript?
 
-   1. SCRIPT
+   A. SCRIPT
 
-   2. BODY
+   B. BODY
 
-   3. HEAD
+   C. HEAD
 
-   4. TITLE
+   D. TITLE
 
 4. Is JavaScript a case-sensitive language?
 
