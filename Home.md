@@ -205,6 +205,7 @@ We have Following different streams
     * [Conditional operator](expressions.md#conditional-operator)
     * [Assignment operators](expressions.md#assignment-operators)
     * [Content](csharp_expressions_contents.md)
+    * [Operator Quiz](Operators_Quiz.md)
 
 * CS061AIT [Expressions Task](csharp_expressions_task.md)
 
