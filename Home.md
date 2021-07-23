@@ -41,6 +41,7 @@ We have Following different streams
         * [How Perform Live Edits to a Webpage](devtoolbar.md)
         * [How Debug JavaScript Code with the DevTools Console](devtoolbar.md)
         * [How to Audit Your Website with DevTools Console](devtoolbar.md)
+        * [DevTools Quiz](Dev_Tool_Quiz.md)
 
 * [Bootstrap](introduction.md) (5 days)
     * BS017AID - [Introduction](BSintroduction.md)
