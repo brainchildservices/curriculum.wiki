@@ -23,7 +23,16 @@ Answer: Converting a value type to reference type is called Boxing.
 6. What is Unboxing ?
 
 Answer: Explicit conversion of same reference type (created by boxing) back to value type is called Unboxing.
+
 7. The ____ language allows more than one method in a single class.
+
+A.	C#
+
 8. All C# applications begin execution by calling the _____ method.
+
+B.	Main()
+
 9. A _______ is an identifier that denotes a storage location.
+
+C.	Variable
 10. An _______ is a symbol that tells the computer to perform certain mathematical or logical manipulations.
