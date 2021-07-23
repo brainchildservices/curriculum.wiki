@@ -68,6 +68,7 @@ We have Following different streams
 * JS028AID [JavaScript](jsbasic.md) 
     * [Basic Introduction to the language](jsbasic.md#html)
     * [How to use JavaScript](jshowto.md#html)
+    * [Javascript Quiz](Javascript_introduction_quiz.md)
 * JS029AID [JSVariables](variables.md)
     * [What is Values & Variables?](jsvariables.md#html)
     * [Declaring a Variables?](Declarejsvariables.md#html)
