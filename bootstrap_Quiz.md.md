@@ -35,7 +35,7 @@
 ### 11. **_HOW USING GRID SYSTEM?_**
    * A: The grid system is responsive, and the columns will re-arrange automatically depending on the screen size. If you do not want to use all 12 columns individually, you can group the columns together to create wider columns. Make sure that the sum adds up to 12 or fewer (it is not required that you use all 12 available columns).
 
-### 12. HOW MANY GRID CLASSES AVAILABLE IN BOOTSTRAP? WHICH ARE THEY?
+### 12. **_HOW MANY GRID CLASSES AVAILABLE IN BOOTSTRAP? WHICH ARE THEY?_**
   * A: Bootstrap Grid has five classes :
        * `.col-` (extra small devices - screen width less than 576px)
        * `.col-sm-` (small devices - screen width equal to or greater than 576px)
