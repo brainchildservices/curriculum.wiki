@@ -50,6 +50,7 @@ We have Following different streams
     * BS020BSL - [Bootstrap Grid](bootstrap_grid.md#css)
     * BS021BID [Bootstrap layouts](bootstrap_layout.md)
     * BS022BPT  - [Bootstrap practicals](bootstrap_practicals.md#html)
+    * BS022BPT  - [Bootstrap Quiz](bootstrap_Quiz.md)
    
 
 * [TROUBLESHOOTING](troubleshooting.md) ()
