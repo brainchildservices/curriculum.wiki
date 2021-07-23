@@ -19,9 +19,6 @@
    <ul>
    <li>Ordered list</li>
    <li>Unordered list</li>
-   <li>Definition list</li>
-   <li>Menu list</li>
-   <li>Directory list</li>
    </ul>
 
 5. How to apply Hyperlink in an HTML page ?
