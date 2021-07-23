@@ -1,4 +1,5 @@
 1. What `//` indicates?
+
     A: `//` indicates the beginning of a comment in C#
 
 2. Why class is mandatory for C#?
