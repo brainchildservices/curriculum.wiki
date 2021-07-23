@@ -241,6 +241,8 @@ We have Following different streams
 * [C# Basic Input and Output](inputoutput.md)
 
 * [C# String](string.md)  
+* [Quiz](String_Quiz.md)
+
 
 * [C# Conditions and If Statements](Cif.md)
 
