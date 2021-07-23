@@ -26,12 +26,12 @@
 
 5. How to apply Hyperlink in an HTML page ?
 
-   We can use <ahref> tag for HTML page.
+   We can use <ahref> tag for HTML page. <br>
    Example: <a href="www.brainchildschool.com">Brainchildschool</a>
 
 6. How to change the font colour on the HTML page ?
 
-   we can give this command for changing the font color
+   we can give this command for changing the font color <br>
    <font color=”color”>…</font>
 
 7. How to write the paragraph on the HTML page ?
