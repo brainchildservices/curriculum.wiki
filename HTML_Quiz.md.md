@@ -16,11 +16,13 @@
 
 4. What are the list types available in HTML ?
   
-   – Ordered list
-   – Unordered list
-   – Definition list
-   – Menu list
-   – Directory list  
+   <ul>
+   <li>Ordered list</li>
+   <li>Unordered list</li>
+   <li>Definition list</li>
+   <li>Menu list</li>
+   <li>Directory list</li>
+   </ul>
 
 5. How to apply Hyperlink in an HTML page ?
 
