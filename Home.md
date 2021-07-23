@@ -11,7 +11,7 @@ We have Following different streams
    * HT001AID - [What are websites](HTML_Introduction.md) 
    * HT001AID - [quiz](HTML_Introductionquiz.md) 
    * HT002ASL - [Jump Into HTML Straight Away](HTML_freecodecamp.md#html)
-[quiz](jump_into_html_quiz.md)
+   * HT002ASL - [quiz](jump_into_html_quiz.md)
    * HT003APT - [Design a simple HTML page with your image and description](HTMLpage_image_description.md) 
    * HT004APT - [Design HTML page with portfolio contents](HTMLpage_portfolio.md)
    * HT005ACH - [Test your HTML coding skill.](HTML_challenge.md)
