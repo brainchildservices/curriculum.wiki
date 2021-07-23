@@ -261,7 +261,8 @@ We have Following different streams
     
 * [Classes](classes.md)  
     * [C# Classes and Objects](ClassesAndObjects.md)  
-    * [C# OOP](classesOOP.md)  
+    * [C# OOP](classesOOP.md)
+    * [OOP Quiz](OPPs_Quiz.md)  
     * [Class members](ClassMembers.md)
     * [Methods](methods.md)  
     * [C# Access Modifiers](AccessModifiers.md)  
