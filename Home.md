@@ -254,6 +254,7 @@ We have Following different streams
 * [C# Conditions and If Statements](Cif.md)
 
 * [C# Switch](CSwitch.md)
+* [Switch quiz](Switch_Quiz.md)
 
 * [C# While Loop](CWhile.md)  
 
