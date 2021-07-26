@@ -1,4 +1,6 @@
-## Hashtable Class
+## Slide 1
+
+# Hashtable Class
 
 * The Hashtable is a **non-generic** collection that stores key-value pairs.   
 * It uses the key to access the elements in the collection.  
@@ -7,54 +9,333 @@
 * A Hashtable implements IDictionary interface. 
 * Keys must be unique and cannot be null.  
 * Values can be null or duplicate.  
+
+## Slide 2
   
-**How to create a Hashtable?**  
+## How to create a Hashtable? 
 We have to add using System.Collections to create a Hashtable.  
 Hashtable can be created using the new keyword and Hashtable class.  
 `Hashtable HashTableName = new Hashtable();`  
-https://dotnetfiddle.net/T29F9s  
 
-**How to Add elements to a Hashtable?**  
+     using System;
+     using System.Collections;	//Adding Collection Namespace for using Hashtable 
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();      //Declaring a new Hashtable
+	}
+     } 
+
+## Slide 3
+
+##How to Add elements to a Hashtable?
 Items can be added to the Hashtable using the Add Method. The Add method has two parameters, a key and a value.  
 `HashTableName.Add(Key, Value);`  
-https://dotnetfiddle.net/k9HBrY  
+
+     using System;
+     using System.Collections;
+
+     public class Program
+     {
+     	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "Aaron"); 			//The string value 'Aaron' is added to the Hashtable with the key value 1
+		myHT.Add("text", "Harry Porter"); 	//The string value 'Harry Porter' is added to the Hashtable with the key value 'text'
+		myHT.Add(2.34, 2546545);		//The integer value '2546545' is added to the Hashtable with the key value 2.34
+	}
+     }
+  
+## Slide 4
+
 * Key and Value can be any object.
 * Key cannot be duplicate  : System.ArgumentException: Item has already been added
-https://dotnetfiddle.net/ozk9X4  
-* Value can be duplicate  
-https://dotnetfiddle.net/nvkhyW  
 
-**How to count the number of elements in an Hashtable?**  
+      using System;
+      using System.Collections;
+
+      public class Program
+      {
+	   public static void Main()
+	   {
+		  Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "Aaron"); 					
+		myHT.Add("text", "Harry Porter"); 		
+		myHT.Add(2.34, 2546545);				
+		myHT.Add(2.34, 456785);				//The key 2.34 was already used to add an object to the Hashtable
+	  }
+      }
+
+## Slide 5
+  
+* Value can be duplicate  
+
+       using System;
+       using System.Collections;
+
+       public class Program
+       {
+       	public static void Main()
+       	{
+       		Hashtable myHT = new Hashtable();
+		
+       		myHT.Add(1, "Aaron"); 					
+     		myHT.Add("text", "Harry Porter"); 		
+       		myHT.Add(2.34, 2546545);				
+       		myHT.Add("eBook", "Harry Porter"); 	//We have same value 'Harry Porter' for different key value 'text' and 'eBook'
+       	}
+            }
+
+## Slide 6
+
+## How to count the number of elements in an Hashtable? 
 The number of elements in a Hashtable can be counted using the Hashtable.Count property.  
 Count: Gets the number of elements actually contained in the Hashtable.  
-https://dotnetfiddle.net/Y9mg64  
 
-**How to count the number of elements in a Hashtable?**  
+     using System;
+     using System.Collections;
+
+     public class Person
+     {
+	public string name;
+	public int age;
+     }
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John");
+		myHT.Add(2, true);
+		myHT.Add('A', 1.2345);
+		myHT.Add('B', 20025);
+		
+		Person P = new Person();
+		myHT.Add("myPerson", P);
+		
+		Console.WriteLine("No of key-Value Pairs in  the Hashtabke: " + myHT.Count);
+		
+		myHT.Add('C', 20025);
+		
+		Console.WriteLine("No of key-Value Pairs in  the Hashtabke after adding one more Key-Value pair: " + myHT.Count);
+	}
+     }
+
+## Slide 7
+
+## How to count the number of elements in a Hashtable?  
 The number of elements in an Hashtablecan be counted using the Hashtable.Count property.  
 Count: Gets the number of elements actually contained in the Hashtable.  
-https://dotnetfiddle.net/XGk4h3  
+
+     using System;
+     using System.Collections;
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "Aaron");
+		myHT.Add("text", "Harry Porter");
+		myHT.Add(2.34, 2546545);
+		myHT.Add("eBook", "Harry Porter");
+		
+		Console.WriteLine("The number of elements in the Hashstable is: " + myHT.Count);		//Using Count property to find the number of elements in HT
+	}
+     }
+
+## Slide 8
 
 **What elements can be stored to a Hashtable?**  
 Hashtable.Add property allows us to add any object value and any object key to the Hashtable  
-https://dotnetfiddle.net/rTBCQK  
 
-**How to access/read elements in a Hashtable?**  
+     using System;
+     using System.Collections;
+
+     public class Person
+     {
+	public string name;
+	public int age;
+     }
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John"); 			//Storing a string value to the Hashtable at key value 1
+		myHT.Add(2, true); 			//Storing a boolean value to the Hashtable at key value 2
+		myHT.Add('A', 1.2345); 			//Storing a double value to the Hashtable at key value A
+		myHT.Add('B', 20025); 			//Storing a integer value to the Hashtable at key value B
+		Person P = new Person();
+		myHT.Add("myPerson", P); 		//Storing a Person object to the Hashtable at key value myPerson
+	}
+     }
+ 
+## Slide 9
+
+## How to access/read elements in a Hashtable?
 * Elements of the Hashtable can be accessed using the [] and the key value.  
 `HashTableName[key];`  
-https://dotnetfiddle.net/wOQwah  
+
+      using System;
+      using System.Collections;
+
+      public class Person
+      {
+      	public string name;
+      	public int age;
+      }
+
+      public class Program
+      {
+      	public static void Main()
+      	{
+      		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John");
+		myHT.Add(2, true);
+		myHT.Add('A', 1.2345);
+		myHT.Add('B', 20025);
+		
+		Person P = new Person();
+		myHT.Add("myPerson", P);
+		
+		Console.WriteLine("Element with key 1 is:        " + myHT[1]);			//Accessing the value using bracket[] and key value
+		Console.WriteLine("Element with key B is:        " + myHT['B']);
+		Console.WriteLine("Element with key myPerson is: " + myHT["myPerson"]);
+      	}
+      }
+
+## Slide 10
 
 * We can iterate through the Hashtable using the for each loop.  
 We would use the **.Key and .Value property** for that and using the **DictionaryEntry object**  
-https://dotnetfiddle.net/SbCQTz  
+
+      using System;
+      using System.Collections;
+
+      public class Person
+      {
+	  public string name;
+	  public int age;
+      }
+
+        public class Program
+        {
+          public static void Main()
+	  {
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John");
+		myHT.Add(2, true);
+		myHT.Add('A', 1.2345);
+		myHT.Add('B', 20025);
+		
+		Person P = new Person();
+		myHT.Add("myPerson", P);
+		
+		foreach(DictionaryEntry dicEntry in myHT)
+		{
+			Console.WriteLine("Key:"+dicEntry.Key+"		Values: "+dicEntry.Value);
+		}
+        }
+      }
+
+## Slide 11
 
 *Iterate through all the values in Hashtable using the for each loop and ICollection of Keys.  
 Keys: Gets an ICollection containing the keys in the hash table.   
 Values: Gets an ICollection containing the values in the hash table.   
-https://dotnetfiddle.net/WFkP0Y   
+
+     using System;
+     using System.Collections;
+
+     public class Person
+     {
+	public string name;
+	public int age;
+     }
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John");
+		myHT.Add(2, true);
+		myHT.Add('A', 1.2345);
+		myHT.Add('B', 20025);
+		
+		Person P = new Person();
+		myHT.Add("myPerson", P);
+		
+		ICollection keys = myHT.Keys; 			//Creates a collection of Key Values.
+		
+		foreach (object key in keys)			//Iterating through the keys collection and passing it as index to the Hashtable
+		{
+			Console.WriteLine("Values :" + myHT[key]);
+		}
+	}
+     } 
+
+## Slide 12
 
 **How to change an element of the Hashtable?**  
 We can change the element at specific index using the [] operator just like we do with arrays.
-https://dotnetfiddle.net/g4PNQW  
+
+     using System;
+     using System.Collections;
+
+     public class Person
+     {
+	public string name;
+	public int age;
+     }
+
+     public class Program
+     {
+	public static void Main()
+	{
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John"); 							
+		myHT.Add(2, true); 								
+		myHT.Add('A', 1.2345); 							
+		myHT.Add('B', 20025); 							
+		Person P = new Person();
+		myHT.Add("myPerson", P); 						
+		
+		Console.WriteLine("====================Original Hashtable============");
+		
+		foreach(DictionaryEntry dicEntry in myHT)
+		{
+			Console.WriteLine("Key:"+dicEntry.Key+"		Values: "+dicEntry.Value);
+		}
+		
+		myHT[1]="Sebin";			//Changing the values at keys 1, A, 2
+		myHT['A'] = P; 	
+		myHT[2] = 123456; 	
+		
+		Console.WriteLine("\n====================Modified Hashtable============");
+		
+		foreach(DictionaryEntry dicEntry in myHT)
+		{
+			Console.WriteLine("Key:"+dicEntry.Key+"		Values: "+dicEntry.Value);
+		}
+	}
+     }
+
+## Slide 13
 
 **How to remove an item from a Hashtable**  
 You can remove an item or items from a Hashtable. The Hashtable class provides 2 methods to remove an item or items from it. These methods are:  
@@ -62,23 +343,141 @@ You can remove an item or items from a Hashtable. The Hashtable class provides 2
 1. Remove  
 2. Clear  
 
+## Slide 14
+
 * Remove  
 The Remove() method has one parameter that is of object type. We need to pass a key to the Remove method which should be removed from the Hashtable. Remove(object)  
-https://dotnetfiddle.net/SCmqse  
+
+      using System;
+      using System.Collections;
+
+      public class Person
+      {
+	  public string name;
+	  public int age;
+      }
+
+         public class Program
+         {
+	    public static void Main()
+	    {
+		Hashtable myHT = new Hashtable();
+		
+		myHT.Add(1, "John"); 							
+		myHT.Add(2, true); 								
+		myHT.Add('A', 1.2345); 							
+		myHT.Add('B', 20025); 							
+		Person P = new Person();
+		myHT.Add("myPerson", P); 						
+		
+		Console.WriteLine("====================Original Hashtable============");
+		
+		foreach(DictionaryEntry dicEntry in myHT)
+		{
+			Console.WriteLine("Key:"+dicEntry.Key+"		Values: "+dicEntry.Value);
+		}
+		
+		myHT.Remove(1);			//Removes key 1 that has John attached to it
+		
+		Console.WriteLine("\n====================Modified Hashtable============");
+		
+		foreach(DictionaryEntry dicEntry in myHT)
+		{
+			Console.WriteLine("Key:"+dicEntry.Key+"		Values: "+dicEntry.Value);
+		}
+	   }
+      }
+
+## Slide 15 
 
 * Clear  
 The Clear method of Hashtable removes all the Key-Value pairs from the Hashtable.
-https://dotnetfiddle.net/09dIYX  
 
-**How to check the availability of key/value pair in hashtable?**  
+      using System;
+      using System.Collections;
+
+      public class Person
+      {
+	      public string name;
+	      public int age;
+      }
+
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Hashtable myHT = new Hashtable();
+		
+		      myHT.Add(1, "John");
+		      myHT.Add(2, true);
+		      myHT.Add('A', 1.2345);
+		      myHT.Add('B', 20025);
+		      Person P = new Person();
+		      myHT.Add("myPerson", P);
+		
+		      Console.WriteLine("====================Original Hashtable============");
+		      foreach (DictionaryEntry dicEntry in myHT)
+		      {
+			      Console.WriteLine("Key:" + dicEntry.Key + "		Values: " + dicEntry.Value);
+		      }
+
+		      myHT.Clear();		//Removes all the Key-Value pairs from the Hashtable
+		
+		      Console.WriteLine("\n====================Modified Hashtable============");
+		      foreach (DictionaryEntry dicEntry in myHT)
+		      {
+			      Console.WriteLine("Key:" + dicEntry.Key + "		Values: " + dicEntry.Value);
+		      }
+	      }
+      }
+
+## Slide 16
+
+## How to check the availability of key/value pair in hashtable? 
 In hashtable, you can check whether the given pair is present or not using the following methods:  
 
 * Contains: This method is used to check whether the Hashtable contains a specific key.  
 * ContainsKey: This method is also used to check whether the Hashtable contains a specific key.  
 * ContainsValue: This method is used to check whether the Hashtable contains a specific value.  
-https://dotnetfiddle.net/vittdk  
 
-**Exercise:**  
+      using System;
+      using System.Collections;
+
+      public class Person
+      {
+	      public string name;
+	      public int age;
+      }
+
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Hashtable myHT = new Hashtable();
+		
+		      myHT.Add(1, "John");
+		      myHT.Add(2, true);
+		      myHT.Add('A', 1.2345);
+		      myHT.Add('B', 20025);
+		
+		      Person P = new Person();
+		      myHT.Add("myPerson", P);
+		
+		      //Using Contains method to check if a specific Key exists in the Hashtable
+		      Console.WriteLine("Checking if Key 1 exisits using Contains method:"+myHT.Contains(1));
+		      Console.WriteLine("Checking if Key 10 exisits using Contains method:"+myHT.Contains(10));
+		
+		      //Using ContainsKey method to check if a specific Key exists in the Hashtable
+		      Console.WriteLine("\nChecking if Key 1 exisits using ContainsKey method:"+myHT.ContainsKey(1));
+		      Console.WriteLine("Checking if Key 10 exisits using ContainsKey method:"+myHT.ContainsKey(10));
+		
+		      //Using ContainsValue method to check if a specific Value exists in the Hashtable
+		      Console.WriteLine("\nChecking if Value John exisits using ContainsValue method:"+myHT.ContainsValue("John"));
+		      Console.WriteLine("Checking if Value Seban exisits using ContainsValue method:"+myHT.ContainsValue("Seban"));
+	      }
+      }
+
+## Exercise
 
 Create a hashtable to store 3 strings, 2 integers and 2 class objects of Employees.  
 Show all the keys of the Hashtable.

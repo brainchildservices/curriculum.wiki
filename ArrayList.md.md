@@ -1,29 +1,63 @@
-## C# | ArrayList Class  
+## Slide 1
+
+# C# | ArrayList Class  
 
 It represents an ordered collection of an object that can be indexed individually.  
 It is basically an alternative to an array. However, unlike array you can add and remove items from a list at a specified position using an index and the array resizes itself automatically.  
 It also allows dynamic memory allocation, adding, searching and sorting items in the list.  
 
+## Slide 2
+
 **Difference between Array and ArrayList**  
-![image](https://user-images.githubusercontent.com/46965212/123094398-788b5e00-d44a-11eb-9fa9-e83c169634d5.png)  
+![image](https://user-images.githubusercontent.com/46965212/123094398-788b5e00-d44a-11eb-9fa9-e83c169634d5.png) 
+
+## Slide 3 
 
 **How to create an ArrayList?**  
 > For using ArrayList we need to add the **System.Collections** namespace  
 > For creating an ArrayList the **new** keyword is used  to declare an object of ArrayList  
 Two ways to create an ArrayList:  
 1. Without specifying the capacity of the ArrayList  
-https://dotnetfiddle.net/NIkHV0  
-2. By specifying the capacity of the ArrayList  
-https://dotnetfiddle.net/hr8CfJ  
 
-**How to Add elements to an ArrayList?**  
+         using System;
+         using System.Collections; 				//1. Add the namespace
+
+         public class Program
+         {
+	         public static void Main()
+	         {
+	         ArrayList arrList = new ArrayList(); 	//2. Create the arraylist object using the new keyword
+	         }
+         }
+
+## Slide 4
+
+2. By specifying the capacity of the ArrayList  
+
+       using System;
+       using System.Collections; 			//1. Add the namespace
+
+       public class Program
+       {
+	       public static void Main()
+	       {
+		       ArrayList arrList = new ArrayList(5); 	//2. Create the arraylist object using the new keyword and specifying the capacity
+	       }
+       }
+
+## Slide 5
+
+### How to Add elements to an ArrayList?
 > Elements can be added to the ArrayList using the ArrayList.Capacity property.  
 
-**How to find the capacity an ArrayList?**  
+### How to find the capacity an ArrayList? 
 > The capacity property in ArrayList class gets or sets the number of elements that the ArrayList can contain.  
 * The capacity of an ArrayList can be found using the ArrayList.Capacity property.  
 > If the capacity of the ArrayList is not specified at the time of the creation of the ArrayList and no elements are added to it, the capacity of the ArrayList would be 0. 
-https://dotnetfiddle.net/uINKBt  
+
+https://dotnetfiddle.net/uINKBt 
+
+## Slide 6 
 
 > After adding one element to the array, the capacity is automatically increased to 4.  
 https://dotnetfiddle.net/JdNI49  
@@ -32,7 +66,9 @@ https://dotnetfiddle.net/JdNI49
 https://dotnetfiddle.net/0O5LsW  
 
 > Once the ArrayList is about to store the 9th element, the capacity is increased to 16  
-https://dotnetfiddle.net/tYKHZo  
+https://dotnetfiddle.net/tYKHZo 
+
+## Slide 7 
 
 > Once the ArrayList is about to store the 17th element, the capacity is increased to 32 and so on....  
 
@@ -44,6 +80,8 @@ The number of elements in an array can be counted using the ArrayList.Count prop
 Count: Gets the number of elements actually contained in the ArrayList.  
 https://dotnetfiddle.net/j4cfeW  
 
+## Slide 8
+
 **What elements can be stored to an ArrayList?**  
 ArrayList.Add property allows us to add any object to the ArrayList  
 https://dotnetfiddle.net/wJ5tN8
@@ -51,6 +89,9 @@ https://dotnetfiddle.net/wJ5tN8
 **How to access/read elements in an ArrayList?**   
 * ArrayList items are stored on an index basis. The first item stored is at index 0 whereas the next item stored at the next index, in other words, index 1 so you can also retrieve items from an ArrayList using an index.  
 https://dotnetfiddle.net/VXv71U  
+
+## Slide 9
+
 * We can iterate through the array using the for loop or the for each loop.  
 Using foreach loop:  
 https://dotnetfiddle.net/T12h9F  
@@ -59,6 +100,8 @@ https://dotnetfiddle.net/NeaTfh
 
 Using for loop:  
 https://dotnetfiddle.net/ir77yb  
+
+## Slide 10
 
 **How to change an element of the ArrayList?**   
 We can change the element at specific index using the [] operator just like we do with arrays.  
@@ -71,6 +114,8 @@ The Add method adds an item to the end of the ArrayList whereas Insert adds an i
 `ArrayList.Insert(IndexWherethereElementIsToBeInserted, ValueOfTheElementToBeInserted);`  
 https://dotnetfiddle.net/Mqi8GE  
 
+## Slide 11
+
 After the insert operation, the index of all the elements to the right of index where we inserted the element gets increased by 1.
 
 **How to remove an item from an ArrayList**  
@@ -79,6 +124,8 @@ You can remove an item or items from an ArrayList. The ArrayList class provides 
 * RemoveAt  
 * RemoveRange  
 * Clear  
+
+## Slide 12
 
 1. Remove  
 The Remove() method has one parameter that is of object type. We need an pass that object to the Remove method which should be removed from the ArrayList. 
@@ -92,6 +139,8 @@ RemoveAt(index)
 The RemoveAt method takes one parameter which is the index of the element to be removed.  
 https://dotnetfiddle.net/DBAtBa  
 
+## Slide 13
+
 3. RemoveRange  
 The Remove() method and the RemoveAt method can remove only one element at a time. If we want to removed more than one element, then we would need to call these more than once.  
 With the RemoveRange we get to select the start index and a count of the number of elements to be removed.  
@@ -101,6 +150,8 @@ https://dotnetfiddle.net/OGLkUC
 4. Clear  
 The Clear method of ArrayList removes all the items from the ArrayList but doesn’t reduce the capacity of the ArrayList.  
 https://dotnetfiddle.net/t9l4Rc  
+
+## Slide 14
 
 _Removing items from the ArrayList won't bring down the capacity of the ArrayList._  
 
