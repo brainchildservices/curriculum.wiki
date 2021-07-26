@@ -1,8 +1,12 @@
+**SLIDE-1**
+
 ###  Multiple Startup
 
 When the app defines separate Startup classes for different environments (for example, StartupDevelopment), the appropriate Startup class is selected at runtime. The class whose name suffix matches the current environment is prioritized. If the app is run in the Development environment and includes both a Startup class and a StartupDevelopment class, the StartupDevelopment class is used. For more information, see Use multiple environments.
 
 See The host for more information on the host. For information on handling errors during startup, see Startup exception handling.
+
+**SLIDE-2**
 
 ### The ConfigureServices method
 
@@ -39,6 +43,8 @@ For features that require substantial setup, there are Add{Service} extension me
 
 Adding services to the service container makes them available within the app and in the Configure method. The services are resolved via dependency injection or from `ApplicationServices`.
 
+**SLIDE-3**
+
 ### The Configure method
 
 The Configure method is used to specify how the app responds to HTTP requests. The request pipeline is configured by adding middleware components to an IApplicationBuilder instance. IApplicationBuilder is available to the Configure method, but it isn't registered in the service container. Hosting creates an IApplicationBuilder and passes it directly to Configure.
@@ -51,6 +57,8 @@ The ASP.NET Core templates configure the pipeline with support for:
  * HTTPS redirection
  * Static files
  * ASP.NET Core MVC and Razor Pages
+
+**SLIDE-3(DOWNWARDS)**
 
      public class Startup
      {
