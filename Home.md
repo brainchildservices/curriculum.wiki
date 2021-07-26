@@ -261,6 +261,7 @@ We have Following different streams
 * [C# For Loop](ForLoop.md)
 
 * [C# Break and Continue](BreakAndContinue.md)
+* [Loop Quiz ](Quiz.md)
 
 * [C# Arrays](CSharpArray.md)
 
