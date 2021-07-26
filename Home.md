@@ -174,6 +174,7 @@ We have Following different streams
     * [Application Startup](basic-concepts.md#application-startup)
     * [Application termination](basic-concepts.md#application-termination)
     * [Declarations](basic-concepts.md#declarations)
+    * [Basic concept quiz](basic_concepts_quiz.md)
     
 * CS056AID [Types](csharp_types.md)
     * [Value types](types.md#value-types)
