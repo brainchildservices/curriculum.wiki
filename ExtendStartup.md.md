@@ -1,3 +1,5 @@
+**SLIDE-1**
+
 # Extend Startup with startup filters
 
 Use IStartupFilter:
@@ -9,6 +11,7 @@ Use IStartupFilter:
 
 Each `IStartupFilter` can add one or more `middlewares` in the request pipeline. The filters are invoked in the order they were added to the service container. Filters may add middleware before or after passing control to the next filter, thus they append to the beginning or end of the app pipeline.
 
+**SLIDE-1**
 The following example demonstrates how to register a middleware with `IStartupFilter`. The `RequestSetOptionsMiddleware` middleware sets an options value from a query string parameter:
 
       public class RequestSetOptionsMiddleware
