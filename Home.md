@@ -131,11 +131,11 @@ We have Following different streams
 
 * JS039AID [JSMethods](js_method.md) ()
 
+* JS040AID [JSEvents](js_events.md) ()
+
 * JS041AID [JSProperty](js_property.md) ()
 
 * [Javascript Objects quiz](JavaScript_Objects_quiz_md)
-
-* JS040AID [JSEvents](js_events.md) ()
 
 
 
