@@ -83,12 +83,7 @@ C) Class
 D) Extensible flag
 Ans : D
 
-12. A ……………………… is an object or class or objects defined by the ECMAScript specification which includes arrays, functions, dates and regular expressions.
-A) native object
-B) host object
-C) user-defined object
-D) remote object
-Ans: A
+
 
 13. A ……………………. object is any object created by the execution of JavaScript code.
 A) native
