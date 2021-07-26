@@ -126,7 +126,7 @@ We have Following different streams
     * [Accessing Object Methods.](AccessObjectsMethods.md#html)
     * [Do Not Declare Strings, Numbers and Booleans as Objects, Why?](Dontjsobjects.md#html)
     * [Default Value?](jsobjects.md#html)
-    * [Javascript Objects quiz](JavaScript_Objects_quiz_md)
+   
     * JS038AIT [Complicated Exercise.](Tasksjsobjects.md#html)
 
 * JS039AID [JSMethods](js_method.md) ()
@@ -134,6 +134,7 @@ We have Following different streams
 * JS040AID [JSEvents](js_events.md) ()
 
 * JS041AID [JSProperty](js_property.md) ()
+ * [Javascript Objects quiz](JavaScript_Objects_quiz_md)
 
 * JS042AID  [DEBUGGING](debugging.md) ()
     * [Debug given CSS](debugging.md#html)
