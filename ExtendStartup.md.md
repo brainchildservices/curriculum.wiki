@@ -2,6 +2,8 @@
 
 # Extend Startup with startup filters
 
+**SLIDE-2**
+
 Use IStartupFilter:
 
 * To configure middleware at the beginning or end of an app's Configure middleware pipeline without an explicit call to Use{Middleware}. `IStartupFilter` is used by ASP.NET Core to add defaults to the beginning of the pipeline without having to make the app author explicitly register the default middleware. `IStartupFilter` allows a different component to call Use{Middleware} on behalf of the app author.
@@ -11,7 +13,8 @@ Use IStartupFilter:
 
 Each `IStartupFilter` can add one or more `middlewares` in the request pipeline. The filters are invoked in the order they were added to the service container. Filters may add middleware before or after passing control to the next filter, thus they append to the beginning or end of the app pipeline.
 
-**SLIDE-1**
+**SLIDE-3**
+
 The following example demonstrates how to register a middleware with `IStartupFilter`. The `RequestSetOptionsMiddleware` middleware sets an options value from a query string parameter:
 
       public class RequestSetOptionsMiddleware
@@ -37,6 +40,8 @@ The following example demonstrates how to register a middleware with `IStartupFi
           }
       }
 
+**SLIDE-4**
+
 The RequestSetOptionsMiddleware is configured in the RequestSetOptionsStartupFilter class:
 
       public class RequestSetOptionsStartupFilter : IStartupFilter
@@ -50,6 +55,8 @@ The RequestSetOptionsMiddleware is configured in the RequestSetOptionsStartupFil
               };
           }
       }
+
+**SLIDE-5**
 
 The IStartupFilter is registered in the service container in ConfigureServices.
 
@@ -75,6 +82,8 @@ The IStartupFilter is registered in the service container in ConfigureServices.
                             RequestSetOptionsStartupFilter>();
               });
       }
+
+**SLIDE-6**
 
 When a query string parameter for `option` is provided, the middleware processes the value assignment before the ASP.NET Core middleware renders the response.
 
