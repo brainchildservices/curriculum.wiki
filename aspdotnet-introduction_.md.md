@@ -9,14 +9,18 @@ SLIDE-1
    - With . NET, you can use multiple languages, editors, and libraries to build for web, mobile, desktop, games, and IoT.
 
 SLIDE-1
+
 - What is asp.net?
    - ASP.NET is an open source web framework, created by Microsoft, for building modern web apps and services with .NET.
    - ASP.NET is cross platform and runs on Windows, Linux, macOS, and Docker.
+
+SLIDE-1
 
 - Difference between asp.net and dotnet?
 
    ![Difference-Between- NET-and-ASP NET-Comparison-Summary](https://user-images.githubusercontent.com/29180114/126940090-10bf4d0e-3c52-45ae-9c3c-c6c4d68e94aa.jpg)
 
+SLIDE-1
 - Explain dotnet runtime?
 
    - ![dotnetruntime](https://user-images.githubusercontent.com/29180114/126941926-29225054-fe65-43c1-a183-87be4bee5a52.png)
