@@ -311,6 +311,42 @@ Ans:B
 
    Ans:D
 
+28. The type that specifies what kind of event occurred is
+
+  A. event type
+
+  B. even target
+
+  C. both event type and even target
+
+  D. none of the mentioned
+
+   Ans: A
+
+29. Which property specifies the property of the event?
+
+   A. Type
+
+   B. Target
+
+   C. Manner
+
+   D. All of the mentioned
+
+
+30. In general, event handler is nothing but
+
+   A.function
+
+   B.interface
+
+   C. event
+
+   D. handler
+
+
+
+
 
 
 
