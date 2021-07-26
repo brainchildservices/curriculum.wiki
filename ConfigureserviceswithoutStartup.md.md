@@ -2,7 +2,8 @@
 
 ### Configure services without Startup
 
-https://github.com/brainchildservices/curriculum/wiki/MultipleStartup.md
+**SLIDE-2**
+
 To configure services and the request processing pipeline without using a Startup class, call ConfigureServices and Configure convenience methods on the host builder. Multiple calls to ConfigureServices append to one another. If multiple Configure method calls exist, the last Configure call is used.
 
       public class Program
