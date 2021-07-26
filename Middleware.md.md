@@ -1,4 +1,8 @@
+**SLIDE-1**
+
 # ASP.NET Core Middleware
+
+**SLIDE-1**
 
 Middleware is software that's assembled into an app pipeline to handle requests and responses. Each component:
 
@@ -11,6 +15,7 @@ Request delegates are configured using Run, Map, and Use extension methods. An i
 
 Migrate HTTP handlers and modules to ASP.NET Core middleware explains the difference between request pipelines in ASP.NET Core and ASP.NET 4.x and provides additional middleware samples.
 
+**SLIDE-1**
 ## Create a middleware pipeline with IApplicationBuilder
 
 The ASP.NET Core request pipeline consists of a sequence of request delegates, called one after the other. The following diagram demonstrates the concept. The thread of execution follows the black arrows.
