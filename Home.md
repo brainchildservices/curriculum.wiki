@@ -238,6 +238,7 @@ We have Following different streams
    
 
 * [C# Math class](mathclass.md)
+* [Quiz](C#MathQuiz.md)
 
 * [C# Basic Input and Output](inputoutput.md)
 
