@@ -58,5 +58,4 @@ We created three single-dimensional arrays: the first one contains 4 integers, t
 * Arrays are great for code optimization because developers can store multiple values in one variable instead of creating multiple variables.
 * The square brackets ([]) after the element type indicate that it is an array.
 
-
-
+Ref: https://www.bitdegree.org/learn/c-sharp-array#initialization-of-arrays
