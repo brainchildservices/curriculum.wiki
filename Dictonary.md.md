@@ -1,9 +1,14 @@
-## C# - Dictionary
+## Slide 1
+
+# C# - Dictionary
 
 We had earlier looked at the collections ArrayList and Hashtable. They were Non-Generic collections as we could store any type of data in the same and we don't specify while creating the ArrayList and Hashtable that only this kind of specific value needs to be stored.  
 
 With the introduction of Generics in C# 2.0, we can create type safe Collections.  
 The Dictionary<TKey, TValue> is a generic collection that stores key-value pairs in no particular order.  It is quite similar to the non-generic hashtable.  
+
+## Slide 2
+
 Dictionary is defined under System.Collection.Generic namespace. It is dynamic in nature means the size of the dictionary is grows according to the need.  
 
 * In Dictionary, the key cannot be null, but value can be.  
@@ -11,8 +16,14 @@ Dictionary is defined under System.Collection.Generic namespace. It is dynamic i
 * In Dictionary, you can only store same types of elements.  
 * The capacity of a Dictionary is the number of elements that Dictionary can hold  
 
+## Slide 3
+
+### Hashtable VS Dictionary
+
 ![image](https://user-images.githubusercontent.com/46965212/123429724-e53a6000-d5e4-11eb-92bf-aa277b59cc77.png)  
 ![image](https://user-images.githubusercontent.com/46965212/123429782-fa16f380-d5e4-11eb-8784-e70260aab41f.png)  
+
+## Slide 4
 
 **How to create a Dictionary?**  
 * We have to add using Collections.Generic to create a Dictionary.  
@@ -20,19 +31,110 @@ Dictionary is defined under System.Collection.Generic namespace. It is dynamic i
 * Since its a Generic Collection, we need to specify the data type of the Key and Value in angle brackets after Dictionary.  
 
 `Dictionary<KeyDataType, ValueDataType> DictionaryName = new Dictionary<string,string> ();`  	
-https://dotnetfiddle.net/7WV6lN  
 
-**How to Add elements to a Dictionary?**
+     using System;
+     using System.Collections.Generic; 			//Adding Collections.Generic Namespace for using Dictionary  
+
+     public class Program
+     {
+	     public static void Main()
+	     {
+		Dictionary<string, string> myDtStrStr = new Dictionary<string, string>(); 	//Declaring a new Dictionary Key type String and Value type string
+		
+		Dictionary<string, int> myDtStrInt = new Dictionary<string, int>(); 		//Declaring a new Dictionary Key type String and Value type int
+		
+		Dictionary<double, string> myDtDblStr = new Dictionary<double, string>(); 	//Declaring a new Dictionary Key type double and Value type string.
+	     }
+     }  
+
+## Slide 5
+
+### How to Add elements to a Dictionary?
 Items can be added to the Dictionary using the Add Method. The Add method has two parameters, a key and a value.  
 `DictionaryName.Add(Key, Value);`  
 The Key and the Value should match the datatype when the Dictionary was defined.  
-https://dotnetfiddle.net/TJs8PZ  
-* Key cannot be null (System.ArgumentNullException: Value cannot be null. (Parameter 'key'))  
-https://dotnetfiddle.net/u9vG1h  
+
+     using System;
+     using System.Collections.Generic;
+
+     public class Program
+     {
+	     public static void Main()
+	     {
+		Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		
+		myDtStrStr.Add("FirstName", "John"); 		//Adding string Key and string value to Dictionary myDtStrStr
+		myDtStrStr.Add("LastName", "Sydney");
+		myDtStrStr.Add("Address", "Sydney");
+		
+		Dictionary<string, int> myDtStrInt = new Dictionary<string, int>();
+		
+		myDtStrInt.Add("Marks", 88); 			//Adding string Key and int value to Dictionary myDtStrInt
+		myDtStrInt.Add("Age", 23);
+		myDtStrInt.Add("IdNo", 102123);
+		
+		Dictionary<double, string> myDtDblStr = new Dictionary<double, string>();
+		
+		myDtDblStr.Add(10.1, "Kumar"); 			//Adding Double Key and String value to Dictionary myDtDblStr
+		myDtDblStr.Add(10.2, "Kevin");
+		myDtDblStr.Add(10.3, "Peter");
+	     }
+     } 
+
+## Slide 6
+
+* Key cannot be null (System.ArgumentNullException: Value cannot be null. (Parameter 'key'))
+  
+     using System;
+     using System.Collections.Generic;
+
+     public class Program
+     {
+	     public static void Main()
+	     {
+		     Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		     myDtStrStr.Add(null,"Suresh");				//Key value cannot be null
+		
+	     }
+     }
+
+## Slide 7
+
 * Value can be null  
-https://dotnetfiddle.net/2hq3QL  
+
+     using System;
+     using System.Collections.Generic;
+
+     public class Program
+     {
+	     public static void Main()
+	     {
+		     Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		
+		     myDtStrStr.Add("Name",null);				//Value can be null
+		
+	     }
+     }
+
+## Slide 8
+ 
 * Key cannot be duplicate (System.ArgumentException: An item with the same key has already been added)  
-https://dotnetfiddle.net/o8383G  
+
+     using System;
+     using System.Collections.Generic;
+
+     public class Program
+     {
+	     public static void Main()
+	     {
+		Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		
+		myDtStrStr.Add("Name","Suresh");			//Trying to add value with same key results in error: Keys cannot be duplicate
+		myDtStrStr.Add("Name","Ramesh");	
+	     }
+     } 
+
+
 * Value can be duplicate  
 https://dotnetfiddle.net/6nv10h  
 
