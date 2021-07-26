@@ -1,4 +1,6 @@
-## C# collection
+## Slide 1
+
+# C# collection
 
 The disadvantages of Array:
 1. They are of fixed length even though there is Array.Resize method that infact creates a new array and copys the content from the old array.  
@@ -8,6 +10,8 @@ The disadvantages of Array:
 C# collection types are designed to store, manage and manipulate similar data more efficiently. Data manipulation includes adding, removing, finding, and inserting data in the collection.   
 
 .NET supports two types of collections, generic collections and non-generic collections.  
+
+## Slide 2
 
 The following table lists and matches these classes.  
 
@@ -19,6 +23,8 @@ The System.Collections namespace contains the non-generic collection types and S
 > Arraylist is a class that is similar to an array, but it can be used to store values of various types.  
 > An Arraylist doesn't have a specific size.  
 > Any number of elements can be stored.  
+
+## Slide 3
 
 * **Hashtable**  
 > It uses a key to access the elements in the collection.  
@@ -32,6 +38,8 @@ The System.Collections namespace contains the non-generic collection types and S
 > If you access items using an index, it is an ArrayList, and if you access items using a key , it is a Hashtable. 
 > The collection of items is always sorted by the key value.  
 
+## Slide 4
+
 * **Stack**  
 > It represents a last-in, first out collection of object.  
 > It is used when you need a last-in, first-out access of items.  
@@ -41,6 +49,8 @@ The System.Collections namespace contains the non-generic collection types and S
 > It represents a first-in, first out collection of object.  
 > It is used when you need a first-in, first-out access of items.  
 > When you add an item in the list, it is called enqueue and when you remove an item, it is called deque.  
+
+## Slide 5
 
 * **BitArray**  
 > It represents an array of the binary representation using the values 1 and 0.  
@@ -53,6 +63,8 @@ The System.Collections namespace contains the non-generic collection types and S
 > Values can be null or duplicate.  
 > Values can be accessed by passing associated key in the indexer e.g. myDictionary[key]  
 > Elements are stored as KeyValuePair<TKey, TValue> objects.  
+
+## Slide 6
 
 * **List**  
 > List<T> equivalent of the ArrayList, which implements IList<T>.  
