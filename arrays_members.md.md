@@ -1,6 +1,8 @@
 ## Slide 1
 
-# Displaying Array Members
+## Displaying Array Members
+
+# Arrays as Objects
 
 In C#, arrays are actually objects, and not just addressable regions of contiguous memory as in C and C++. Array is the abstract base type of all array types. You can use the properties and other class members that Array has. An example of this is using the Length property to get the length of an array. The following code assigns the length of the `numbers` array, which is `5`, to a variable called `lengthOfNumbers`:
 
