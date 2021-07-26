@@ -2,7 +2,7 @@
 
 # ASP.NET Core Middleware
 
-**SLIDE-1**
+**SLIDE-2**
 
 Middleware is software that's assembled into an app pipeline to handle requests and responses. Each component:
 
@@ -15,7 +15,8 @@ Request delegates are configured using Run, Map, and Use extension methods. An i
 
 Migrate HTTP handlers and modules to ASP.NET Core middleware explains the difference between request pipelines in ASP.NET Core and ASP.NET 4.x and provides additional middleware samples.
 
-**SLIDE-1**
+**SLIDE-3**
+
 ## Create a middleware pipeline with IApplicationBuilder
 
 The ASP.NET Core request pipeline consists of a sequence of request delegates, called one after the other. The following diagram demonstrates the concept. The thread of execution follows the black arrows.
@@ -23,6 +24,8 @@ The ASP.NET Core request pipeline consists of a sequence of request delegates, c
 ![image](https://user-images.githubusercontent.com/67912894/120644791-5a5abf80-c495-11eb-9ac1-2446bc65de39.png)
 
 Each delegate can perform operations before and after the next delegate. Exception-handling delegates should be called early in the pipeline, so they can catch exceptions that occur in later stages of the pipeline.
+
+**SLIDE-4**
 
 The simplest possible ASP.NET Core app sets up a single request delegate that handles all requests. This case doesn't include an actual request pipeline. Instead, a single anonymous function is called in response to every HTTP request.
 
@@ -36,6 +39,8 @@ The simplest possible ASP.NET Core app sets up a single request delegate that ha
              });
           }
       }
+
+**SLIDE-4(DOWNWARDS)**
 
 Chain multiple request delegates together with Use. The next parameter represents the next delegate in the pipeline. You can short-circuit the pipeline by not calling the next parameter. You can typically perform actions both before and after the next delegate, as the following example demonstrates:
 
@@ -57,6 +62,8 @@ Chain multiple request delegates together with Use. The next parameter represent
           }
       }
 
+**SLIDE-4(DOWNWARDS)**
+
 When a delegate doesn't pass a request to the next delegate, it's called short-circuiting the request pipeline. Short-circuiting is often desirable because it avoids unnecessary work. For example, Static File Middleware can act as a terminal middleware by processing a request for a static file and short-circuiting the rest of the pipeline. Middleware added to the pipeline before the middleware that terminates further processing still processes code after their next.Invoke statements. However, see the following warning about attempting to write to a response that has already been sent.
 
 ` Warning`
@@ -67,6 +74,8 @@ When a delegate doesn't pass a request to the next delegate, it's called short-c
 * `May corrupt the body format. For example, writing an HTML footer to a CSS file.`
 
 `HasStarted is a useful hint to indicate if headers have been sent or the body has been written to.`
+
+**SLIDE-4(DOWNWARDS)**
 
 Run delegates don't receive a next parameter. The first Run delegate is always terminal and terminates the pipeline. Run is a convention. Some middleware components may expose Run[Middleware] methods that run at the end of the pipeline:
 
@@ -88,9 +97,10 @@ Run delegates don't receive a next parameter. The first Run delegate is always t
           }
       }
 
-If you would like to see code comments translated to languages other than English, let us know in this GitHub discussion issue.
 
 In the preceding example, the `Run` delegate writes `"Hello from 2nd delegate."` to the response and then terminates the pipeline. If another `Use` or `Run` delegate is added after the `Run` delegate, it's not called.
+
+**SLIDE-5**
 
 ## Middleware order
 
@@ -98,11 +108,15 @@ The following diagram shows the complete request processing pipeline for ASP.NET
 
 ![image](https://user-images.githubusercontent.com/67912894/120645817-7a3eb300-c496-11eb-823b-69fdf9c30f18.png)
 
+**SLIDE-5**
+
 The Endpoint middleware in the preceding diagram executes the filter pipeline for the corresponding app type—MVC or Razor Pages.
 
 ![image](https://user-images.githubusercontent.com/67912894/120645934-a0645300-c496-11eb-98f4-5ee494e06d57.png)
 
-The order that middleware components are added in the `Startup.Configure` method defines the order in which the middleware components are invoked on requests and the reverse order for the response. The order is critical for security, performance, and functionality.
+**The order that middleware components are added in the `Startup.Configure` method defines the order in which the middleware components are invoked on requests and the reverse order for the response. The order is critical for security, performance, and functionality.**
+
+**SLIDE-5**
 
 The following `Startup.Configure` method adds security-related middleware components in the typical recommended order:
 
