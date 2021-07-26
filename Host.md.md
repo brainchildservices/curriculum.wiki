@@ -1,4 +1,8 @@
+# **SLIDE-1**
+
 # Host
+
+# **SLIDE-2**
 
 On startup, an ASP.NET Core app builds a host. The host encapsulates all of the app's resources, such as:
 
@@ -7,6 +11,8 @@ On startup, an ASP.NET Core app builds a host. The host encapsulates all of the 
 * Logging
 * Dependency injection (DI) services
 * Configuration
+
+# **SLIDE-3**
 
 There are two different hosts:
 
@@ -32,18 +38,22 @@ The following example creates a .NET Generic Host:
                   });
       }
 
-The `CreateDefaultBuilder` and `ConfigureWebHostDefaults` methods configure a host with a set of default options, such as:
+# **SLIDE-4**
 
-Use Kestrel as the web server and enable IIS integration.
-Load configuration from appsettings.json, appsettings.{Environment Name}.json, environment variables, command line arguments, and other configuration sources.
-Send logging output to the console and debug providers.
+* The `CreateDefaultBuilder` and `ConfigureWebHostDefaults` methods configure a host with a set of default options, such as:
+
+   * Use Kestrel as the web server and enable IIS integration.
+   * Load configuration from appsettings.json, appsettings.{Environment Name}.json, environment variables, command line arguments, and other configuration sources.
+   * Send logging output to the console and debug providers.
 
 
-ASP.NET Core provides the following server implementations:
+* ASP.NET Core provides the following server implementations:
 
-* Kestrel is a cross-platform web server. Kestrel is often run in a reverse proxy configuration using IIS. In ASP.NET Core 2.0 or later, Kestrel can be run as a public-facing edge server exposed directly to the Internet.
-* IIS HTTP Server is a server for Windows that uses IIS. With this server, the ASP.NET Core app and IIS run in the same process.
-* HTTP.sys is a server for Windows that isn't used with IIS.
+   * Kestrel is a cross-platform web server. Kestrel is often run in a reverse proxy configuration using IIS. In ASP.NET Core 2.0 or later, Kestrel can be run as a public-facing edge server exposed directly to the Internet.
+   * IIS HTTP Server is a server for Windows that uses IIS. With this server, the ASP.NET Core app and IIS run in the same process.
+   * HTTP.sys is a server for Windows that isn't used with IIS.
+
+# **SLIDE-5**
 
 ### Kestrel
 
@@ -51,13 +61,15 @@ Kestrel is a cross-platform web server for ASP.NET Core. Kestrel is the web serv
 
 Kestrel supports the following scenarios:
 
-HTTPS
-HTTP/2 (except on macOS†)
-Opaque upgrade used to enable WebSockets
-Unix sockets for high performance behind Nginx
-†HTTP/2 will be supported on macOS in a future release.
+   * HTTPS
+   * HTTP/2 (except on macOS†)
+   * Opaque upgrade used to enable WebSockets
+   * Unix sockets for high performance behind Nginx
+   * †HTTP/2 will be supported on macOS in a future release.
 
 Kestrel is supported on all platforms and versions that .NET Core supports.
+
+# **SLIDE-5(DOWNWARDS)**
 
 Kestrel is an open source, cross platform, light weight and a default webserver used for Asp.Net Core applications. Asp.Net Core applications run Kestrel webserver as in-process server to handle web request. Kestrel webserver is based on async I/O library called libuv primarily developed for Node.js.
 
