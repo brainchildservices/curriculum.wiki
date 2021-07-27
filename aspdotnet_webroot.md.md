@@ -1,8 +1,8 @@
-# **SLIDE-1**
+## **SLIDE-1**
 
-ASP.NET WEBROOT
+# ASP.NET WEBROOT
 
-# **SLIDE-2**
+## **SLIDE-2**
 
 WEB ROOT:
    - The web root is the base path for public, static resource files, such as:
@@ -18,7 +18,7 @@ WEB ROOT:
    - It is possible to Specify a different web root by setting its path when building the host.
    - In Razor .cshtml files, tilde-slash (~/) points to the web root. A path beginning with ~/ is referred to as a virtual path.
 
-# **SLIDE-3**
+## **SLIDE-3**
 
 ## Serve static files
    - Static files are stored within the project's web root directory. 
@@ -40,7 +40,7 @@ WEB ROOT:
                             });
                 }
 
-# **SLIDE-3(DOWNWARDS)**
+## **SLIDE-3(DOWNWARDS)**
 
    - Static files are accessible via a path relative to the web root. For example, the Web Application project templates contain several folders within the wwwroot folder:
 
@@ -51,7 +51,7 @@ WEB ROOT:
 
    - Consider creating the wwwroot/images folder and adding the wwwroot/images/MyImage.jpg file. The URI format to access a file in the images folder is https://<hostname>/images/<image_file_name>. For example, https://localhost:5001/images/MyImage.jpg
 
-# **SLIDE-4**
+## **SLIDE-4**
 
 - Serve files in web root
    - The default web app templates call the UseStaticFiles method in Startup.Configure, which enables static files to be served:
