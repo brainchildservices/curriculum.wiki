@@ -24,11 +24,11 @@ The string value in this declaration represents is the "route template" to this 
 
 ## Route Templates
 
-Route Data parameters are defined in a Route Template as part of the @page directive in the .cshtml file. To cater for the title value in the example above, the declaration at the top of the PageName.cshtml file will look like this:
+Route Data parameters are defined in a Route Template as part of the @page directive in the _.cshtml_ file. To cater for the title value in the example above, the declaration at the top of the _PageName.cshtml_ file will look like this:
 
                             @page "{title}"
 
-The template created for this route is "PageName/{title}". The {title} part of the template is a placeholder that represents any value added to the URL after post/. The template definition must appear in double quotes, and the parameter must be enclosed in curly brackets or braces.
+The template created for this route is _"PageName/{title}"_. The {title} part of the template is a placeholder that represents any value added to the URL after post/. The template definition must appear in double quotes, and the parameter must be enclosed in curly brackets or braces.
 
 In this example, the value is required, so you cannot just browse to /post. You must provide a value in the URL to match the "title" segment, otherwise you will get a status code of 404 - Not Found. However, you can make the parameter optional by adding a ? after it:
 
@@ -48,4 +48,8 @@ Or you can provide a default value for the parameter:
     * controller
     * handler
     * page
-                
+         
+* REF LINK:: [DO NOT INCLUDE IN SLIDEDECK]
+
+   * https://www.learnrazorpages.com/razor-pages/routing
+   * https://exceptionnotfound.net/how-to-use-routing-in-asp-net-core-3-0-razor-pages/       

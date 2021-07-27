@@ -15,7 +15,7 @@ WEB ROOT:
 ![image](https://user-images.githubusercontent.com/29180114/127139703-325599ea-aa44-4e1d-971b-cb1997c12c1f.png)
 
    - The web root path defaults to {content root}/wwwroot. 
-   - Specify a different web root by setting its path when building the host.
+   - It is possible to Specify a different web root by setting its path when building the host.
    - In Razor .cshtml files, tilde-slash (~/) points to the web root. A path beginning with ~/ is referred to as a virtual path.
 
 # **SLIDE-3**
