@@ -172,6 +172,8 @@ Output:
 | ToString() | Returns a string that represents the current object. |
 | TrimToSize() | Sets the capacity to the actual number of elements in the Queue. |
 
+## Slide 7
+
 Example 1:
 
       // C# code to Check if a Queue
@@ -207,6 +209,8 @@ Example 1:
 Output:
 
       False
+
+## Slide 8
 
 Example 2:
 
