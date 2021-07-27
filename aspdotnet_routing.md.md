@@ -19,3 +19,30 @@ Unlike in either convention-based routing or MVC attribute routing, routes for i
                             @page "/index"
 
 The string value in this declaration represents is the "route template" to this page.
+
+## Route Templates
+
+Route Data parameters are defined in a Route Template as part of the @page directive in the .cshtml file. To cater for the title value in the example above, the declaration at the top of the Post.cshtml file will look like this:
+
+                            @page "{title}"
+
+The template created for this route is "PageName/{title}". The {title} part of the template is a placeholder that represents any value added to the URL after post/. The template definition must appear in double quotes, and the parameter must be enclosed in curly brackets or braces.
+
+In this example, the value is required, so you cannot just browse to /post. You must provide a value in the URL to match the "title" segment, otherwise you will get a status code of 404 - Not Found. However, you can make the parameter optional by adding a ? after it:
+
+                            @page "{title?}"
+
+Or you can provide a default value for the parameter:
+
+                            @page "{title=first post}"
+
+***
+
+                            The following words are reserved and cannot be used as names for route parameters:
+
+                                * action
+                                * area
+                                * controller
+                                * handler
+                                * page
+                
