@@ -1,4 +1,11 @@
-CONTENT ROOT
+## **SLIDE-1**
+
+## ASP.NET CONTENT ROOT
+
+## **SLIDE-2**
+
+## CONTENT ROOT
+
 - The content root is the base path for:
 
    - The executable hosting the app (.exe).
@@ -10,6 +17,9 @@ CONTENT ROOT
    - The Web root, typically the wwwroot folder.
 
 - During development, the content root defaults to the project's root directory. 
+
+## **SLIDE-3**
+
 - This directory is also the base path for both the app's content files and the Web root. 
 - Specify a different content root by setting its path when building the host.
 
