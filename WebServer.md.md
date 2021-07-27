@@ -1,4 +1,8 @@
+# **SLIDE-1**
+
 # What is a web server?
+
+# **SLIDE-2**
 
 The term web server can refer to hardware or software, or both of them working together.
 
@@ -9,6 +13,8 @@ At the most basic level, whenever a browser needs a file that is hosted on a web
 
 ![image](https://user-images.githubusercontent.com/67912894/120762788-37cbb380-c534-11eb-838d-f480377aee63.png)
 
+# **SLIDE-2(DOWNWARDS)**
+
 To publish a website, you need either a static or a dynamic web server.
 
 A static web server, or stack, consists of a computer (hardware) with an HTTP server (software). We call it "static" because the server sends its hosted files as-is to your browser.
@@ -16,6 +22,8 @@ A static web server, or stack, consists of a computer (hardware) with an HTTP se
 A dynamic web server consists of a static web server plus extra software, most commonly an application server and a database. We call it "dynamic" because the application server updates the hosted files before sending content to your browser via the HTTP server.
 
 For example, to produce the final webpages you see in the browser, the application server might fill an HTML template with content from a database. Sites like MDN or Wikipedia have thousands of webpages. Typically, these kinds of sites are composed of only a few HTML templates and a giant database, rather than thousands of static HTML documents. This setup makes it easier to maintain and deliver the content.
+
+# **SLIDE-3**
 
 ### Hosting files
 
@@ -31,6 +39,8 @@ Technically, you could host all those files on your own computer, but it's far m
 For all these reasons, finding a good hosting provider is a key part of building your website. Examine the various services companies offer. Choose one that fits your needs and budget. (Services range from free to thousands of dollars per month.).
 
 Once you have web hosting service, you must upload your files to your web server.
+
+# **SLIDE-4**
 
 ### Communicating through HTTP
 
@@ -48,6 +58,8 @@ A Protocol is a set of rules for communication between two computers. HTTP is a 
    or remember your progress on an incomplete transaction. You need an application server for tasks like that. (We'll cover that sort of technology in 
    other articles.)
 
+# **SLIDE-4(DOWNWARDS)**
+
 just be aware of these things:
 
 * Only clients can make HTTP requests, and then only to servers. Servers can only respond to a client's HTTP request.When requesting a file via HTTP, clients must provide the file's URL.
@@ -56,6 +68,8 @@ just be aware of these things:
 On a web server, the HTTP server is responsible for processing and answering incoming requests.
 
 ![image](https://user-images.githubusercontent.com/67912894/120764684-09e76e80-c536-11eb-9bad-3b7866978ffc.png)
+
+# **SLIDE-5**
 
 ## Static vs. dynamic content
 
