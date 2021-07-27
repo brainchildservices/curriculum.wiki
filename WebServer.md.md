@@ -79,3 +79,5 @@ The term dynamic means that the server processes the content or even generates i
 
 There are so many application server technologies that it's difficult to suggest a particular one. Some application servers cater to specific website categories like blogs, wikis, or eCommerce; others are more generic. If you're building a dynamic website, take the time to choose technology that fits your needs. Unless you want to learn web server programming (which is an exciting area in itself!), you don't need to create your own application server. That's just reinventing the wheel.
 
+* REF LINK:
+   * https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_web_server
