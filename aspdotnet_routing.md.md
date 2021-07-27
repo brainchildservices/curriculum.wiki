@@ -20,9 +20,11 @@ Unlike in either convention-based routing or MVC attribute routing, routes for i
 
 The string value in this declaration represents is the "route template" to this page.
 
+# **SLIDE-4**
+
 ## Route Templates
 
-Route Data parameters are defined in a Route Template as part of the @page directive in the .cshtml file. To cater for the title value in the example above, the declaration at the top of the Post.cshtml file will look like this:
+Route Data parameters are defined in a Route Template as part of the @page directive in the .cshtml file. To cater for the title value in the example above, the declaration at the top of the PageName.cshtml file will look like this:
 
                             @page "{title}"
 
@@ -32,17 +34,18 @@ In this example, the value is required, so you cannot just browse to /post. You 
 
                             @page "{title?}"
 
+# **SLIDE-4(DOWNWARDS)**
+
 Or you can provide a default value for the parameter:
 
                             @page "{title=first post}"
 
-***
 
-                            The following words are reserved and cannot be used as names for route parameters:
+* The following words are reserved and cannot be used as names for route param
 
-                                * action
-                                * area
-                                * controller
-                                * handler
-                                * page
+    * action
+    * area
+    * controller
+    * handler
+    * page
                 
