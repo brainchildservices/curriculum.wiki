@@ -68,5 +68,47 @@ SortedList class is a collection of (key, value) pairs which are sorted accordin
 | Keys | Gets the keys in a SortedList object. |
 | Values | Gets the values in a SortedList object. |
 
+Example:
 
+      // C# Program to illustrate the
+      // properties of SortedList Class
+      using System;
+      using System.Collections;
 
+      class GFG {
+
+	      // Driver code
+	      public static void Main()
+	      {
+
+		      // Creating an SortedList
+		      SortedList mySortedList = new SortedList();
+
+		      // Adding elements to SortedList
+		      mySortedList.Add("1", "one");
+		      mySortedList.Add("2", "two");
+		      mySortedList.Add("3", "three");
+		      mySortedList.Add("4", "four");
+		      mySortedList.Add("5", "five");
+
+		      // Checking if a SortedList
+		      // object has a fixed size
+		      Console.WriteLine(mySortedList.IsFixedSize);
+
+		      // Checking if the created
+		      // SortedList is read-only or not
+		      Console.WriteLine(mySortedList.IsReadOnly);
+	      }
+      }
+
+Output:
+
+      False
+      False
+
+Methods
+
+|  |  |
+|  |  |
+|  |  |
+|  |  |
