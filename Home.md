@@ -149,6 +149,7 @@ We have Following different streams
     * [Debug your C# code and inspect variables using VS code](debugging.md#html)
     * [Inspect your code thoroughly 
       using these debugging tips](debugging.md#html)
+    * [DEbugging Quiz](DEBUGGING-Quiz.md)
 
 
 * JS043AGT [ACTIVITIES](activities.md)
