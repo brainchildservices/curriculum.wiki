@@ -265,6 +265,7 @@ We have Following different streams
 * [Loop Quiz ](Quiz.md)
 
 * [C# Arrays](CSharpArray.md)
+* [Array Quiz](C#ArraysQuiz.md)
 
 * [Time Complexity and Sorting Algorithms](CSharpArraySorting.md)
     
