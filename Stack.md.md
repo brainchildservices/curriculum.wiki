@@ -143,6 +143,8 @@ Output:
 | ToArray() | Copies the Stack to a new array. |
 | ToString() | Returns a string that represents the current object. |
 
+## Slide 7
+
 Example :
 
       // C# code to Remove all
@@ -191,6 +193,8 @@ Output:
       Total number of elements in the Stack are : 6
       Total number of elements in the Stack are : 0
 
+## Slide 8
+
 Example :
 
       // C# code to Check if a Stack
@@ -208,18 +212,18 @@ Example :
 		      Stack myStack = new Stack();
 
 		      // Inserting the elements into the Stack
-		      myStack.Push("Geeks");
-		      myStack.Push("Geeks Classes");
+		      myStack.Push("Brainchild");
+		      myStack.Push("BrainchildClasses");
 		      myStack.Push("Noida");
 		      myStack.Push("Data Structures");
-		      myStack.Push("GeeksforGeeks");
+		      myStack.Push("Brainchildservices");
 
 		      // Checking whether the element is
 		      // present in the Stack or not
 		      // The function returns True if the
 		      // element is present in the Stack, else
 		      // returns False
-		      Console.WriteLine(myStack.Contains("GeeksforGeeks"));
+		      Console.WriteLine(myStack.Contains("Brainchildservices"));
 	      }
       }
 
