@@ -107,12 +107,117 @@ Output:
       False
 
 Methods
+| Method | Description |
+| ------ | ----------- |
+| Add(Object, Object) | Adds an element with the specified key and value to a SortedList object. |
+| Clear() | 	Removes all elements from a SortedList object. |
+| Clone() | Creates a shallow copy of a SortedList object. |
+| Contains(Object) | Determines whether a SortedList object contains a specific key. |
+| Contains(Object) | Determines whether a SortedList object contains a specific key. |
+| ContainsKey(Object) | Determines whether a SortedList object contains a specific key. |
+| ContainsValue(Object) | Determines whether a SortedList object contains a specific value. |
+| CopyTo(Array, Int32) | Copies SortedList elements to a one-dimensional Array object, starting at the specified index in the array. |
+| Equals(Object) | Determines whether the specified object is equal to the current object. |
+| GetByIndex(Int32) | Gets the value at the specified index of a SortedList object. |
+| GetEnumerator() | Returns an IDictionaryEnumerator object that iterates through a SortedList object. |
+| **GetHashCode()** | Serves as the default hash function. |
+| GetKey(Int32) | Gets the key at the specified index of a SortedList object. |
+| GetKeyList() | Gets the keys in a SortedList object. |
+| **GetType()** | Gets the Type of the current instance. |
+| GetValueList() | Gets the values in a SortedList object. |
+| IndexOfKey(Object) | Returns the zero-based index of the specified key in a SortedList object. |
+| IndexOfValue(Object) | Returns the zero-based index of the first occurrence of the specified value in a SortedList object. |
+| MemberwiseClone() | 	Creates a shallow copy of the current Object. |
+| Remove(Object) | Removes the element with the specified key from a SortedList object. |
+| RemoveAt(Int32) | Removes the element at the specified index of a SortedList object. |
+| SetByIndex(Int32, Object) | Replaces the value at a specific index in a SortedList object. |
+| Synchronized(SortedList) | Returns a synchronized (thread-safe) wrapper for a SortedList object. |
+| **ToString()** | Returns a string that represents the current object. |
+| TrimToSize() | Sets the capacity to the actual number of elements in a SortedList object. |
 
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+Example 1:
+
+      // C# code to remove all
+      // elements from a SortedList
+      using System;
+      using System.Collections;
+
+      class GFG {
+
+	      // Driver code
+	      public static void Main()
+	      {
+
+		      // Creating an SortedList
+		      SortedList mySortedList = new SortedList();
+
+		      // Adding elements to SortedList
+		      mySortedList.Add("1", "1st");
+		      mySortedList.Add("2", "2nd");
+		      mySortedList.Add("3", "3rd");
+		      mySortedList.Add("4", "4th");
+		      mySortedList.Add("5", "5th");
+		      mySortedList.Add("6", "6th");
+		      mySortedList.Add("7", "7th");
+
+		      // Displaying number of elements
+		      Console.WriteLine("Number of elements in SortedList is : "
+						+ mySortedList.Count);
+
+		      // Displaying capacity
+		      Console.WriteLine("capacity of SortedList is : "
+						+ mySortedList.Capacity);
+
+		      // Removing all elements from SortedList
+		      mySortedList.Clear();
+
+		// Displaying number of elements
+		Console.WriteLine("Number of elements in SortedList is : "
+						+ mySortedList.Count);
+
+		      // Displaying capacity
+		      Console.WriteLine("capacity of SortedList is : "
+						+ mySortedList.Capacity);
+	      }
+      }
+
+Output:
+
+      Number of elements in SortedList is : 7
+      capacity of SortedList is : 16
+      Number of elements in SortedList is : 0
+      capacity of SortedList is : 16
+
+Example 2:
+
+      // C# code to check if a SortedList
+      // object contains a specific value
+      using System;
+      using System.Collections;
+
+      class GFG {
+
+	      // Driver code
+	      public static void Main()
+	      {
+
+		      // Creating an SortedList
+		      SortedList mySortedList = new SortedList();
+
+		      // Adding elements to SortedList
+		      mySortedList.Add("1", "1st");
+		      mySortedList.Add("2", "2nd");
+		      mySortedList.Add("3", "3rd");
+		      mySortedList.Add("4", "4th");
+
+		      // Checking if a SortedList object
+		      // contains a specific value
+		      Console.WriteLine(mySortedList.ContainsValue(null));
+	      }
+      }
+
+Output:
+
+      False
+
+
