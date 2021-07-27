@@ -102,8 +102,8 @@ The Key and the Value should match the datatype when the Dictionary was defined.
 
 * Value can be null  
 
-     using System;
-     using System.Collections.Generic;
+      using System;
+      using System.Collections.Generic;
 
      public class Program
      {
@@ -120,11 +120,11 @@ The Key and the Value should match the datatype when the Dictionary was defined.
  
 * Key cannot be duplicate (System.ArgumentException: An item with the same key has already been added)  
 
-     using System;
-     using System.Collections.Generic;
+      using System;
+      using System.Collections.Generic;
 
-     public class Program
-     {
+      public class Program
+      {
 	     public static void Main()
 	     {
 		Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
@@ -132,44 +132,172 @@ The Key and the Value should match the datatype when the Dictionary was defined.
 		myDtStrStr.Add("Name","Suresh");			//Trying to add value with same key results in error: Keys cannot be duplicate
 		myDtStrStr.Add("Name","Ramesh");	
 	     }
-     } 
+      } 
 
+## Slide 9
 
 * Value can be duplicate  
-https://dotnetfiddle.net/6nv10h  
 
-**How to count the number of items in Dictionary?**  
+      using System;
+
+      using System.Collections.Generic;
+
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		
+		      myDtStrStr.Add("Name1","Suresh");			//Trying to add same value to differet Keys: No error
+		      myDtStrStr.Add("Name2","Suresh");	
+	      }
+      } 
+
+## Slide 10
+
+## How to count the number of items in Dictionary?
 The number of elements in a Dictionary can be counted using the Dictionary.Count property.  
-Count: Gets the number of elements actually contained in the Dictionary.  
-https://dotnetfiddle.net/bfAwHs  
+Count: Gets the number of elements actually contained in the Dictionary.
+  
+      using System;
+      using System.Collections.Generic;
 
-**What elements can be stored to a Dictionary?**  
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		
+		      myDtStrStr.Add("FirstName", "John"); 				
+		      myDtStrStr.Add("LastName", "Sydney");
+		      myDtStrStr.Add("Address", "Sydney");
+		
+		      Console.WriteLine(myDtStrStr.Count);		//Using Count property to check the number of elements in the Dictionary
+	      }
+      } 
+
+## Slide 11
+
+## What elements can be stored to a Dictionary?
+
 Dictionary.Add property allows us to add objects that have the same datatype when the Dictionary declaration was made.  
-https://dotnetfiddle.net/q857ry  
+
+      using System;
+      using System.Collections.Generic;
+
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		      myDtStrStr.Add("FirstName", "John"); 		//Adding Key of type String and value of type String		
+		      myDtStrStr.Add("LastName", "Sydney");
+		      myDtStrStr.Add("Address", "Sydney");
+		
+	      }
+      }  
+
+## Slide 12
+
 If the datatype of the Key and the value in Add method doesn't match the datatype of Key and Value in Dictionary declaration, error is thrown.  
-https://dotnetfiddle.net/k22wpF  
 
-**How to access/read elements in a Dictionary?**  
+      using System;
+      using System.Collections.Generic;
 
-Elements of the Dictionary can be accessed using the [] and the key value.  
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		      myDtStrStr.Add("FirstName", "John"); 				
+		      myDtStrStr.Add("LastName", "Sydney");
+		      myDtStrStr.Add("Address", "Sydney");
+		      myDtStrStr.Add(1, "Sydney");	//The key is defined as type string. But we are trying to add key of type int which throws an error.
+	      }
+      } 
+
+## Slide 13
+
+## How to access/read elements in a Dictionary?  
+
+Elements of the Dictionary can be accessed using the [] and the key value. 
+ 
 `DictionaryName[key];`  
-https://dotnetfiddle.net/N9MHvT  
+
+      using System;
+      using System.Collections.Generic;
+
+      public class Program
+      {
+	      public static void Main()
+	      {
+		      Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		      myDtStrStr.Add("FirstName", "John");
+		      myDtStrStr.Add("LastName", "Smith");
+		      myDtStrStr.Add("Address", "Sydney");
+		      //Accessing the element using the Key value. 
+		      Console.WriteLine("Element with key FirstName is: " + myDtStrStr["FirstName"]);
+	      }
+      }
+
+## Slide 14
 
 We can iterate through the Dictionary using the for each loop in two ways.  
 1. Lazy way. Generalizing the key and value as var and using it to iterate over the Dictionary.   
-https://dotnetfiddle.net/UgE9At  
 
-2. The Perfect way(statically typed):  Using the KeyValuePair and specifying the the data type of the Key and Value  
-https://dotnetfiddle.net/7knF9q  
+       using System;
+       using System.Collections.Generic;
 
-**How to change an element in the Dictionary?**  
+       public class Program
+       {
+	       public static void Main()
+	       {
+		       Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		       myDtStrStr.Add("FirstName", "John");
+		       myDtStrStr.Add("LastName", "Sydney");
+		       myDtStrStr.Add("Address", "Sydney");
+		       foreach(var item in myDtStrStr)		//Generalizing the items in Dictionary as var to iterate
+		       {
+			 Console.WriteLine("Key: "+item.Key+"\tValue: "+item.Value);
+		       }
+	       }
+       }
+
+## Slide 15
+
+2. The Perfect way(statically typed):  Using the `KeyValuePair` and specifying the the data type of the Key and Value  
+
+       using System;
+       using System.Collections.Generic;
+
+       public class Program
+       {
+	       public static void Main()
+	       {
+		       Dictionary<string, string> myDtStrStr = new Dictionary<string, string>();
+		       myDtStrStr.Add("FirstName", "John");
+		       myDtStrStr.Add("LastName", "Sydney");
+		       myDtStrStr.Add("Address", "Sydney");
+		       foreach(KeyValuePair<string, string> item in myDtStrStr)		//Specifying the exact datatype of Key and Value using KeyValuePair
+		       {
+			Console.WriteLine("Key: "+item.Key+"\tValue: "+item.Value);
+		       }
+	       }
+       }
+
+## Slide 16
+
+## How to change an element in the Dictionary?
 The value in a dictionary can be updated by using its key as the key is unique for every value.  
+
 https://dotnetfiddle.net/rL6VL6  
 
 **How to remove an item from a Dictionary**  
 *Remove  
 The Remove method removes an item with the specified key from the collection.  
 https://dotnetfiddle.net/qZ3E1T  
+
+## Slide 17
 
 * Clear  
 The Clear method of Dictionary removes all the Key-Value pairs from the Dictionary.
