@@ -6,7 +6,7 @@ WEB ROOT:
    - Static files, such as HTML, CSS, images, and JavaScript, are assets an ASP.NET Core app serves directly to clients by default.
    - By default, static files are served only from the web root directory and its sub-directories. 
    - The web root path defaults to {content root}/wwwroot. 
-   - Specify a different web root by setting its path when building the host.
+   - It is possible to Specify a different web root by setting its path when building the host.
    - In Razor .cshtml files, tilde-slash (~/) points to the web root. A path beginning with ~/ is referred to as a virtual path.
 
 - Serve static files
