@@ -55,6 +55,8 @@ SortedList class is a collection of (key, value) pairs which are sorted accordin
 
      0
 
+## Slide 4
+
 ## Properties
 
 | Property | Description |
@@ -67,6 +69,8 @@ SortedList class is a collection of (key, value) pairs which are sorted accordin
 | Item[Object] | Gets and sets the value associated with a specific key in a SortedList object. |
 | Keys | Gets the keys in a SortedList object. |
 | Values | Gets the values in a SortedList object. |
+
+## Slide 5
 
 Example:
 
@@ -106,6 +110,8 @@ Output:
       False
       False
 
+## Slide 6
+
 Methods
 | Method | Description |
 | ------ | ----------- |
@@ -134,6 +140,8 @@ Methods
 | Synchronized(SortedList) | Returns a synchronized (thread-safe) wrapper for a SortedList object. |
 | **ToString()** | Returns a string that represents the current object. |
 | TrimToSize() | Sets the capacity to the actual number of elements in a SortedList object. |
+
+## Slide 7
 
 Example 1:
 
@@ -187,6 +195,8 @@ Output:
       capacity of SortedList is : 16
       Number of elements in SortedList is : 0
       capacity of SortedList is : 16
+
+## Slide 8
 
 Example 2:
 
