@@ -54,6 +54,8 @@ We'll cover these terms and technologies in more detail as we explore further, b
 
 A document which can be displayed in a web browser such as Firefox, Google Chrome, Opera, Microsoft Internet Explorer or Edge, or Apple's Safari. These are also often called just "pages."
 
+# **SLIDE-6**
+
 ### website
 
 A collection of web pages which are grouped together and usually connected together in various ways. Often called a "web site" or a "site."
