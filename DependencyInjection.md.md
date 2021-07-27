@@ -1,6 +1,10 @@
+# **SLIDE-1**
+
 # Dependency injection in ASP.NET Core
 
-# Dependency injection (services)
+# **SLIDE-2**
+
+**Dependency injection (services)**
 
   ASP.NET Core includes a built-in dependency injection (DI) framework that makes configured services available throughout an app. For example, a logging 
   component is a service.
@@ -18,6 +22,8 @@
 
   Services are typically resolved from DI using constructor injection. With constructor injection, a class declares a constructor parameter of either the 
   required type or an interface. The DI framework provides an instance of this service at runtime.
+
+# **SLIDE-3**
 
   The following example uses constructor injection to resolve a RazorPagesMovieContext from DI:
 
@@ -38,6 +44,8 @@
          }
      }
 
+# **SLIDE-4**
+
 If the built-in Inversion of Control (IoC) container doesn't meet all of an app's needs, a third-party IoC container can be used instead.
 
 
@@ -52,6 +60,8 @@ For more information on dependency injection of options, see Options pattern in 
 This topic provides information on dependency injection in ASP.NET Core. The primary documentation on using dependency injection is contained in Dependency injection in .NET.
 
 [View or download sample code](https://github.com/dotnet/AspNetCore.Docs/tree/main/aspnetcore/fundamentals/dependency-injection/samples) [(how to download)]( https://docs.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-5.0#how-to-download-a-sample)
+
+# **SLIDE-5**
 
 ## Overview of dependency injection
 
@@ -78,6 +88,8 @@ A class can create an instance of the `MyDependency` class to make use of its` W
           }
       }
 
+# **SLIDE-6**
+
 The class creates and directly depends on the `MyDependency `class. Code dependencies, such as in the previous example, are problematic and should be avoided for the following reasons:
 
 * To replace `MyDependency `with a different implementation, the IndexModel class must be modified.
@@ -89,6 +101,8 @@ Dependency injection addresses these problems through:
 * The use of an interface or base class to abstract the dependency implementation.
 * Registration of the dependency in a service container. ASP.NET Core provides a built-in service container, IServiceProvider. Services are typically registered in the app's `Startup.ConfigureServices` method.
 * _Injection_ of the service into the constructor of the class where it's used. The framework takes on the responsibility of creating an instance of the dependency and disposing of it when it's no longer needed.
+
+# **SLIDE-6(DOWNWARDS)**
 
 In the sample app, the `IMyDependency` interface defines the `WriteMessage` method:
 
@@ -106,6 +120,8 @@ This interface is implemented by a concrete type, `MyDependency`:
               Console.WriteLine($"MyDependency.WriteMessage Message: {message}");
           }
       }
+
+# **SLIDE-7**
 
 The sample app registers the `IMyDependency` service with the concrete type `MyDependency`. The `AddScoped` method registers the service with a scoped lifetime, the lifetime of a single request. Service lifetimes are described later in this topic.
 
@@ -132,6 +148,8 @@ In the sample app, the IMyDependency service is requested and used to call the W
               _myDependency.WriteMessage("Index2Model.OnGet");
           }
       }
+
+# **SLIDE-8**
 
 By using the DI pattern, the controller:
 
@@ -163,6 +181,8 @@ The updated `ConfigureServices` method registers the new `IMyDependency` impleme
 
           services.AddRazorPages();
       }
+
+# **SLIDE-9**
 
 `MyDependency2` depends on ILogger<TCategoryName>, which it requests in the constructor. `ILogger<TCategoryName>` is a framework-provided service.
 
@@ -198,6 +218,8 @@ The framework provides a robust logging system. The `IMyDependency` implementati
 
 Using the preceding code, there is no need to update `ConfigureServices`, because logging is provided by the framework.
 
+# **SLIDE-10**
+
 ## Services injected into Startup
 
 Services can be injected into the `Startup` constructor and the `Startup.Configure` method.
@@ -214,3 +236,5 @@ Any service registered with the DI container can be injected into the `Startup.C
           ...
       }
 
+* REF LINK::
+   * https://docs.microsoft.com/en-us/aspnet/core/fundamentals/dependency-injection?view=aspnetcore-5.0
