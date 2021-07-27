@@ -2,7 +2,12 @@
 
 IEnumerable in C# is an interface that is a parent for all the collection class.  
 
-![image](https://user-images.githubusercontent.com/46965212/123792503-4d978300-d8fe-11eb-9a5a-e37dc7f7dfcf.png)  
+![image](https://user-images.githubusercontent.com/46965212/123792503-4d978300-d8fe-11eb-9a5a-e37dc7f7dfcf.png) 
+
+![image](https://user-images.githubusercontent.com/67912894/127109670-84b81ff0-6bdc-4332-b87d-2a3671f12eef.png)
+
+
+
 ![image](https://user-images.githubusercontent.com/46965212/123793316-32794300-d8ff-11eb-9f4d-cc4fe2f69a83.png)
 
 **What is the importance of IEnumerable interface?**  
