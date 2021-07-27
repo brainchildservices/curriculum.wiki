@@ -4,7 +4,7 @@
 
 # **SLIDE-2**
 
-**Dependency injection (services)**
+## Dependency injection (services)
 
   ASP.NET Core includes a built-in dependency injection (DI) framework that makes configured services available throughout an app. For example, a logging 
   component is a service.
