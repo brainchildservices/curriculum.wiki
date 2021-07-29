@@ -1,3 +1,5 @@
+## **SLIDE-1**
+
 ## Middleware
 
 Lets Start with Real Life Example:- Consider a Middleware as a water supply, when the water comes through the given pipe connection and reaches to a filter, in this case, we can consider the filter as the Middleware. Then the Filter will Clean the water and send/store it as per the Requirement. in this case we can consider `Filter` as our Middleware
@@ -8,11 +10,15 @@ Lets Start with Real Life Example:- Consider a Middleware as a water supply, whe
 * Process an incoming HTTP request, modify it, and pass it on to another piece of middleware.
 * Process an outgoing HTTP response, modify it, and pass it on to either another piece of middleware, or the ASP.NET Core web server.
 
+## **SLIDE-2**
+
 In ASP.NET Core there are so many built-in Middleware components that are already made available that you can use directly. If you want then you can also create your own Middleware components in asp.net core applications.
 
 ![image](https://user-images.githubusercontent.com/67912894/121341597-71d6f400-c93e-11eb-9dad-70fbcce27fd3.png)
 
 As you can see, Whenever a Request comes it will go through the given middleware and perform required actions and give a response as per the user requirements. 
+
+## **SLIDE-3**
 
 In the given code, we have used a few Middleware.
 
@@ -70,7 +76,9 @@ In the given code, we have used a few Middleware.
         }
     }
 
-In this example, there are several `Middleware` are used for different purposes.
+## **SLIDE-4**
+
+In the later example, there are several `Middleware` are used for different purposes.
 
 * UseDeveloperExceptionPage - Using for Exceptions in Developer Mode. This middleware help a developer to find where the error with ease.
 * UseExceptionHandler - This will help us to prevent the users to see the Actual Reason for the Error in hosted Web app.
@@ -82,4 +90,6 @@ in the above example if we add the `app.UseEndpoints` before `app.UseRouting();`
 
 `Note:- The Middleware are should be in an order to Work, other wise you won't be able to get the Required response.`
 
-There are many more Middleware are available. Refer :- [MiddleWare](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0#built-in-middleware)
+
+
+* There are many more Middleware are available. Refer :- [MiddleWare](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-5.0#built-in-middleware)
