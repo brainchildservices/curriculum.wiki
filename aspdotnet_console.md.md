@@ -10,6 +10,9 @@ A console application, in the context of C#, is an application that takes input 
 
 A console application facilitates the reading and writing of characters from a console - either individually or as an entire line. It is the simplest form of a C# program and is typically invoked from the Windows command prompt. A console application usually exists in the form of a stand-alone executable file with minimal or no graphical user interface (GUI).
 
+![image](https://user-images.githubusercontent.com/29180114/127444724-f3a72c4b-f575-49a6-a906-f3d8f3b691b2.png)
+
+
 ## **SLIDE-2**
 
 ### What is the difference between console and Windows application?
