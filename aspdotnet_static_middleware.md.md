@@ -1,5 +1,10 @@
+## **SLIDE-1**
+
 Static middleware
-- In ASP.NET Core, middleware are C# classes that can handle an HTTP request or response. Middleware can either:
+
+## **SLIDE-2**
+
+- In ASP.NET Core, MiddlewareS are C# classes that can handle an HTTP request or response. Middleware can either:
 
    - Handle an incoming HTTP request by generating an HTTP response.
    - Process an incoming HTTP request, modify it, and pass it on to another piece of middleware.
@@ -7,6 +12,7 @@ Static middleware
 
 ![image](https://user-images.githubusercontent.com/29180114/121354644-b10c4180-c94c-11eb-9c13-86cc7635ce28.png)
 
+## **SLIDE-3**
 
 - **app.UseStaticFiles();** is calling UseStaticFiles middleware.
    - This middleware help to access all static files needed for an aspdotnet core application.
