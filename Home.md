@@ -279,6 +279,7 @@ We have Following different streams
     * [Methods](methods.md)  
     * [C# Access Modifiers](AccessModifiers.md)  
     * [Properties](properties.md)
+    * [Quiz](Quiz.md)
     * [C# Method Overloading](methodOverLoading.md)  
     * [Inheritance](Inheritance.md)
     * [Constructors and Destructors](ConstructorsDestructors.md)
