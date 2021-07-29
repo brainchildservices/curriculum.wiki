@@ -7,9 +7,10 @@ In aspdotnet core application program.cs is one of the most important file. Prog
 
 ![image](https://user-images.githubusercontent.com/29180114/127449305-570917bd-38a9-49f4-a966-9e1cfc5f1075.png)
 
+Line 16 in Main method is the actual code needed to host any aspdotnet core application. Without that line of code, no hosting can be done.
+
 ![image](https://user-images.githubusercontent.com/29180114/121341252-1ad11f00-c93e-11eb-893d-4cda663056a2.png)
 
-Line 16 in Main method is the actual code needed to host any aspdotnet core application. Without that line of code, no hosting can be done.
 
 ## **SLIDE-2**
 
