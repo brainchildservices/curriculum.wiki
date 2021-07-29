@@ -17,6 +17,7 @@ Line 16 in Main method is the actual code needed to host any aspdotnet core appl
 
 With a breakpoint in line 16 while debugging , will hit in line 16 first.
 
+
 After line 16 , flow will get in to the CreateHostBuilder method. Then line 23 will access the Startup file, where all services and middleware is got accessed.
 
 ![image](https://user-images.githubusercontent.com/29180114/127449792-9e3717ed-a265-4955-b9ca-d5b4872bf4ae.png)
