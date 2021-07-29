@@ -325,6 +325,7 @@ We have Following different streams
     * [SortedList](SortedList.md#SortedList)
     * [Stack](Stack.md#Stack)
     * [Queue](Queue.md#Queue)
+    * [Collections Quiz](Collections_quiz.md)
 * [IDisposable Interface in C#](IDisposable.md)
 * [Enums](enums.md)
     * [Enum declarations](enums.md#enum-declarations)
