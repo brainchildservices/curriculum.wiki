@@ -298,6 +298,7 @@ We have Following different streams
 * [Delegates](delegates.md)
     * [Anonymous Methods](AnonymousMethods.md)
     * [Lambda Expressions](LambdaExpressions.md)
+    * [Delegates Quiz](Delegates_Quiz.md)
 * [Structs](structs.md)
     * [Struct declarations](structs.md#struct-declarations)
     * [Struct members](structs.md#struct-members)
