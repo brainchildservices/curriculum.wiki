@@ -313,6 +313,7 @@ We have Following different streams
     * [Array members](arrays_members.md)
     * [Array covariance](arrays_covariance.md)
     * [Array initializers](arrays_initializers.md)
+    * [Arrays Quiz](arrays_quiz.md)
 * [Collections](Collections.md)
     * [ArrayList](ArrayList.md#ArrayList)
     * [Hashtable](Hashtable.md#Hashtable)
