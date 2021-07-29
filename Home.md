@@ -271,6 +271,7 @@ We have Following different streams
     
 * [Classes](classes.md)  
     * [C# Classes and Objects](ClassesAndObjects.md)  
+    * [Class Quiz](ClassQuiz.md)
     * [C# OOP](classesOOP.md)
     * [OOP Quiz](OOPs_Quiz.md)  
     * [Class members](ClassMembers.md)
