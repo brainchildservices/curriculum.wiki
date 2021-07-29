@@ -1,6 +1,6 @@
 ## **SLIDE-1**
 
-HTTP Response Status Code
+### **HTTP Response Status Code**
 
 When a search engine or website visitor makes a request to a web server, a three digit HTTP Response Status Code is returned. This code indicates what is about to happen.
 
