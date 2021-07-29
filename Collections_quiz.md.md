@@ -1,0 +1,292 @@
+1. Which among the following is not the ordered collection class?
+
+a) BitArray
+
+b) Queue
+
+c) Stack
+
+d) None of the mentioned
+
+Answer: a
+
+2. Which among the following is not an interface declared in System. Collection namespace?
+
+a) IDictionaryComparer
+
+b) IEnumerable
+
+c) IEnumerator
+
+d) Icomparer
+
+Answer: a
+
+3. Which among the following is the correct way to find out the number of elements currently present in an ArrayListCollection called arr?
+
+a) arr.Capacity
+
+b) arr.Count
+
+c) arr.MaxIndex
+
+d) arr.UpperBound
+
+Answer: b
+
+4. Which statement is correct in the following C#.NET code snippet?
+
+**# Stack st = new Stack();**
+
+**# st.Push("Csharp");**
+
+**# st.Push(7.3);**
+
+**# st.Push(8);**
+
+**# st.Push('b'**);
+
+st.Push(true);
+
+a) Unsimilar elements like “Csharp”, 7.3, 8 cannot be stored in the same stack collection
+
+b) Boolean values can never be stored in Stack collection
+
+c) Perfectly workable code
+
+d) All of the mentioned
+
+Answer: c
+
+5. Which is the correct statement about an ArrayList collection that implements the IEnumerable interface?
+
+a) To access members of ArrayList from the inner class, it is necessary to pass ArrayList class reference to it
+
+b) The inner class of ArrayList can access ArrayList class members
+
+c) The ArrayList class consist of inner class that implements the IEnumerator interface
+
+d) All of the mentioned
+
+Answer: d
+
+6. Which statements among the following are correct about the Collection Classes available in Framework Class Library?
+a) Elements of a collection cannot be transmitted over a network
+
+b) Elements stored in a collection can be modified only if all the elements are of similar types
+
+c) Elements stored in a Collection can be retrieved but cannot be modified
+
+d) Collection classes make use of efficient algorithms to manage the collection, hence improving the performance of the program
+
+Answer: d
+
+7. Among the given collections which one is I/O index based?
+
+a) ArrayList
+
+b) List
+
+c) Stack
+
+d) Queue
+
+Answer: a
+
+8. Which among the given statements are correct about the Stack collection?
+
+a) It can be used for evaluation of expressions
+
+b) It is used to maintain a FIFO list
+
+c) Top most element of the Stack collection can be accessed using the Peek()
+
+d) All of the mentioned
+
+Answer: d
+
+9. A HashTable t maintains a collection of names of states and capital city of each state. Which among the following finds out whether “New delhi” state is present in the collection or not?
+
+a)t.HasValue("New delhi");
+
+b)t.ContainsKey("New delhi");
+
+c)t.HasKey("New delhi");
+
+d)t.ContainsValue("New delhi");
+
+Answer: b
+
+10. In which of the following collections is the I/O based on a key?
+
+a) BitArray
+
+b) SortedList
+
+c) Queue
+
+d) Stack
+
+Answer: b
+
+11. The wrong statements about a HashTable collection are?
+
+a) It is a keyed collection
+
+b) It is a ordered collection
+
+c) It’s not an indexed collection
+
+d) It implements a IDictionaryEnumerator interface in its inner class
+
+Answer: b
+
+12. How many enumerators will exist if four threads are simultaneously working on an ArrayList object?
+
+A.1
+
+B.3
+
+C.2
+
+D.4
+
+E.Depends upon the Project Setting made in Visual Studio.NET.
+
+Answer: Option D
+
+13. In which of the following collections is the Input/Output index-based?
+
+   1. Stack
+
+   2. Queue
+
+   3. BitArray
+
+   4. ArrayList
+
+   5. HashTable
+
+A. 1 and 2 only
+
+B. 3 and 4 only
+
+C. 5 only
+
+D. 1, 2 and 5 only
+
+E. All of the above
+
+Answer: Option B
+
+14. In which of the following collections is the Input/Output based on a key?
+
+   1.Map
+
+   2. Stack
+
+   3. BitArray
+
+   4. HashTable
+
+   5. SortedList
+
+A.1 and 2 only
+
+B.2 and 3 only
+
+C.1, 2 and 3 only
+
+D.4 and 5 only
+
+E.All of the above
+
+Answer: Option D
+
+15. In a HashTable Key cannot be null, but Value can be.
+
+A.True
+
+B.False
+
+Answer: Option A
+
+16. Which of the following is NOT an interface declared in System.Collections namespace?
+
+A.	IComparer
+
+B.	IEnumerable
+
+C.	IEnumerator
+
+D.	IDictionaryComparer
+
+E.	IDictionaryEnumerator
+
+Answer: Option D
+
+17. Suppose value of the Capacity property of ArrayList Collection is set to 4. What will be the capacity of the Collection on adding fifth element to it?
+
+A.	4
+
+B.	8
+
+C.	16
+
+D.	32
+
+Answer: Option B
+
+18. Which of the following is an ordered collection class?
+
+   1. Map
+
+   2. Stack
+
+   3. Queue
+
+   4. BitArray
+
+   5. HashTable
+
+A.	1 only
+
+B.	2 and 3 only
+
+C.	4 and 5 only
+
+D.	All of the above
+
+E.	None of the above
+
+Answer: Option B
+
+19. Which of the following is the correct way to find out the number of elements currently present in an ArrayList Collection called arr?
+
+A.	arr.Count
+
+B.	arr.GrowSize
+
+C.	arr.MaxIndex
+
+D.	arr.Capacity
+
+E.	arr.UpperBound
+
+Answer: Option A
+
+20. Which of the following statements are correct about the Collection Classes available in Framework Class Library?
+
+A.	Elements of a collection cannot be transmitted over a network.
+
+B.	Elements stored in a collection can be retrieved but cannot be modified.
+
+C.	It is not easy to adopt the existing Collection classes for newtype of objects.
+
+D.	Elements stored in a collection can be modified only if allelements are of similar types.
+
+E.	They use efficient algorithms to manage the collection, thereby improving the performance of the program.
+
+Answer: Option E
+
+21. 
