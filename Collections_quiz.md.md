@@ -157,15 +157,15 @@ Answer: Option D
 
 13. In which of the following collections is the Input/Output index-based?
 
-   1. Stack
+     1. Stack
 
-   2. Queue
+     2. Queue
 
-   3. BitArray
+     3. BitArray
 
-   4. ArrayList
+     4. ArrayList
 
-   5. HashTable
+     5. HashTable
 
 A. 1 and 2 only
 
@@ -289,4 +289,3 @@ E.	They use efficient algorithms to manage the collection, thereby improving the
 
 Answer: Option E
 
-21. 
