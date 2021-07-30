@@ -1,4 +1,9 @@
-AREAS IN ASPDOTNET CORE APPLICATION
+## **SLIDE-1**
+
+## AREAS IN ASPDOTNET CORE APPLICATION
+
+## **SLIDE-2**
+
 - Areas were introduced to Razor Pages in ASP.NET Core 2.1. 
 - Areas is another page holding folder where pages can be sectioned into different areas.
 - like:
