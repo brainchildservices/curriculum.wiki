@@ -289,3 +289,7 @@ Now click on the submit button it will return as False, it means our input data 
 Now if we enter the correct data we will not get that error.
 
 ![Screenshot 2021-06-19 at 1 00 09 PM](https://user-images.githubusercontent.com/67912894/122634854-55854500-d0fe-11eb-8704-1e0f04a6c43d.png)
+
+
+* REF LINK:
+   * https://www.c-sharpcorner.com/article/introduction-to-asp-net-mvc-model-binding/
