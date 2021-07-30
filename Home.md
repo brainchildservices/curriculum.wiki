@@ -339,6 +339,7 @@ We have Following different streams
     * [The System.Exception class](exceptionssystemexception-class.md)
     * [How exceptions are handled](exceptionseHow-are-handled.md)
     * [Common Exception Classes](exceptionsCommon-exception-classes.md)
+    * [Exceptions Quiz](exception_quiz)
 * [Attributes](attributes.md)
     * [Attribute classes](attributes.md)
     * [Attribute specification](attributes-attribute-specification.md)
