@@ -4,7 +4,7 @@
 
 ## **SLIDE-2**
 
-You can use configuration to change the root folder for Razor pages. The following example changes the root folder from the default Pages to Content:
+You can use configuration to change the root folder for Razor pages. The following example changes the root folder from the default _Pages_ to _Content_:
 
       public void ConfigureServices(IServiceCollection services)
       {
@@ -13,6 +13,8 @@ You can use configuration to change the root folder for Razor pages. The followi
          options.RootDirectory = "/Content";
          });
       }
+
+## **SLIDE-2(DOWNWARDS)**
 
 Or you can use the WithRazorPagesRoot extension method:
 
