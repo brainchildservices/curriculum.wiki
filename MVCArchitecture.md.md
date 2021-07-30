@@ -1,3 +1,8 @@
+## **SLIDE-1**
+
+## MVC ARCHITECTURE
+
+## **SLIDE-2**
 
 ## The Model
 
@@ -11,6 +16,8 @@ The view defines how the app's data should be displayed.
 
 In our shopping list app, the view would define how the list is presented to the user, and receive the data to display from the model.
 
+## **SLIDE-2(DOWNWARDS)**
+
 ## The Controller
 
 The controller contains logic that updates the model and/or view in response to input from the users of the app.
@@ -18,6 +25,8 @@ The controller contains logic that updates the model and/or view in response to 
 So for example, our shopping list could have input forms and buttons that allow us to add or delete items. These actions require the model to be updated, so the input is sent to the controller, which then manipulates the model as appropriate, which then sends updated data to the view.
 
 You might however also want to just update the view to display the data in a different format, e.g., change the item order to alphabetical, or lowest to highest price. In this case the controller could handle this directly without needing to update the model.
+
+## **SLIDE-3**
 
 ### Real Life Example of MVC 5
 
@@ -31,6 +40,8 @@ Suppose there is one restaurant, in this restaurant some people are working as f
 
 ![image](https://user-images.githubusercontent.com/67912894/122547586-ec45f900-d04d-11eb-9752-24407931d118.png)
 
+## **SLIDE-4**
+
 * After taking order from customer, that guy (Manager) give this small purchi to a man who is sitting outside the kitchen. This man who is sitting outside the kitchen is acting like a Controller in MVC, means every order is handled by this controller.
 
 This man gives order to appropriate cook for making the order ready.
@@ -38,11 +49,15 @@ This man gives order to appropriate cook for making the order ready.
 
 ![image](https://user-images.githubusercontent.com/67912894/122547701-0f70a880-d04e-11eb-8299-4d8fb23f6186.png)
 
+## **SLIDE-5**
+
 * After some time, the order of that customer is ready. Now the man sit outside the kitchen, calls the waiter & tell him to serve this order to the customer who ordered from table number one.
 
 ![image](https://user-images.githubusercontent.com/67912894/122547789-2d3e0d80-d04e-11eb-9471-6bf9b4a8d9c9.png)
 
 Now waiter adds some items to make better look & feel of food like he add some.
+
+## **SLIDE-6**
 
 Now the order is ready to eat. This is actual View in MVC. Waiter is responsible for making decorate view.
 
