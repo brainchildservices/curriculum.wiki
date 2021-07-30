@@ -1,8 +1,12 @@
+## **SLIDE-1**
+
 # ASP.NET MVC - Filters
 
 In ASP.NET MVC, controllers define action methods that usually have a one-to-one relationship with possible user interactions, but sometimes you want to perform logic either before an action method is called or after an action method runs.
 
 To support this, ASP.NET MVC provides filters. `Filters` are custom classes that provide both a declarative and programmatic means to add pre-action and post-action behaviour to controller action methods.
+
+## **SLIDE-2**
 
 ## Action Filters
 
@@ -25,6 +29,8 @@ Filters are executed in the order listed above. For example, authorization filte
 
 Authorization filters are used to implement authentication and authorization for controller actions. For example, the Authorize filter is an example of an Authorization filter.
 
+## **SLIDE-3**
+
 Let’s take a look at a simple example by creating a new ASP.Net MVC project.
 
 **Step 1** − Open the Visual Studio and click File → New → Project menu option.
@@ -37,6 +43,8 @@ A new Project dialog opens.
 
 **Step 3** − In the middle pane, select ASP.NET Web Application.
 
+## **SLIDE-3(DOWNWARDS)**
+
 **Step 4** − Enter project name MVCFiltersDemo in the Name field and click ok to continue and you will see the following dialog which asks you to set the initial content for the ASP.NET project.
 
 ![Screenshot 2021-06-19 at 5 16 22 PM](https://user-images.githubusercontent.com/67912894/122641364-6f388380-d122-11eb-9e77-a4d0dbf1a0d6.png)
@@ -44,6 +52,8 @@ A new Project dialog opens.
 **Step 5** − To keep things simple, select the Empty option and check the MVC checkbox in the ‘Add folders and core references for’ section and click Ok.
 
 It will create a basic MVC project with minimal predefined content.
+
+## **SLIDE-3(DOWNWARDS)**
 
 **Step 6** − To add a controller, right-click on the controller folder in the solution explorer and select Add → Controller.
 
@@ -60,6 +70,8 @@ The Add Controller dialog will appear.
 **Step 8** − Set the name to HomeController and click ‘Add’ button.
 
 You will see a new C# file ‘HomeController.cs’ in the Controllers folder, which is open for editing in Visual Studio as well.
+
+## **SLIDE-4**
 
 ## Apply Action Filter
 
@@ -84,9 +96,13 @@ To make this a working example, let’s modify the controller class by changing 
         }
      }
 
+## **SLIDE-4(DOWNWARDS)**
+
 When you run this application, you will see that the browser is displaying the result of the Index action method.
 
 ![Screenshot 2021-06-19 at 5 16 54 PM](https://user-images.githubusercontent.com/67912894/122641425-f4bc3380-d122-11eb-90ae-788490632a4e.png)
+
+## **SLIDE-4(DOWNWARDS)**
 
 Let’s add another action method, which will display the current time.
 
@@ -105,6 +121,8 @@ Let’s add another action method, which will display the current time.
            }
         }
      }
+
+## **SLIDE-4(DOWNWARDS)**
 
 Request for the following URL, _**http://localhost:62833/Home/GetCurrentTime**_, and you will receive the following output.
 
