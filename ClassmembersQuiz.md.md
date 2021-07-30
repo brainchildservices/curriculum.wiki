@@ -42,3 +42,16 @@
          another assembly.<br>
        **private protected:** The type or member can be accessed only within its declaring assembly, by code in the same class or in a type that is 
          derived from that class.
+16. ### Define property.
+     * _A property is like a combination of a variable and a method, and it has two methods: a get and a set method:_<br>
+           <access_modifier> <return_type> <property_name>  
+            {  
+             get { // body }<br>  
+             set { // body } <br>
+             }  
+17. ### How to assign value to a property?
+     * **ObjectName.PropertyName=somevalue;**
+18. ### How to get the value of a property?
+    * **ObjectName.PropertyName**
+19. ### What is the use of property?
+    * _Marking the class field public & exposing is a risky, as you will not have control what gets assigned & returned._
