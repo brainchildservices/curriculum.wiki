@@ -289,3 +289,125 @@ E.	They use efficient algorithms to manage the collection, thereby improving the
 
 Answer: Option E
 
+21. For using ArrayList we need to add the -------------- namespace
+
+    Ans: System.Collections
+
+22. what are the Two ways to create an ArrayList:
+
+       Ans :- 1. Without specifying the capacity of the ArrayList
+
+              2. By specifying the capacity of the ArrayList
+
+23. How to count the number of elements in an ArrayList?
+
+   Ans:-The number of elements in an array can be counted using the ArrayList.Count property.
+
+24. A Hashtable implements ---------- interface.
+    
+    Ans: IDictionary
+
+25. The Hashtable is a ------------- collection that stores key-value pairs.
+
+    Ans: non-generic
+
+25.  Items can be added to the Hashtable using the Add Method. The Add method has two parameters,------------.
+
+    Ans:  a key and a value
+
+26.  The Hashtable class provides 2 methods to remove an item or items from it. These methods are:
+      1. Remove
+      2. Clear
+
+27. Which one of the following classes are present System.Collections.Generic namespace?
+
+     1. Stack
+
+     2. Tree
+
+     3. SortedDictionary
+
+     4. SortedArray
+
+A.	1 and 2 only
+
+B.	2 and 4 only
+
+C.	1 and 3 only
+
+D.	All of the above
+
+E.	None of the above
+
+Answer: Option C
+
+27. Which of the following statements are valid about generics in .NET Framework?
+
+   1. Generics is a language feature.
+
+   2. We can create a generic class, however, we cannot create a generic interface in C#.NET.
+
+   3. Generics delegates are not allowed in C#.NET.
+
+   4. Generics are useful in collection classes in .NET framework.
+
+   5. None of the above
+
+A.	1 and 2 Only
+
+B.	1, 2 and 3 Only
+
+C.	1 and 4 Only
+
+D.	All of the above
+
+E.	None of the above
+
+Answer: Option C
+
+28. Which of the following statements is valid about generic procedures in C#.NET?
+
+A.	All procedures in a Generic class are generic.
+
+B.	Only those procedures labeled as Generic are generic.
+
+C.	Generic procedures can take at the most one generic parameter.
+
+D.	Generic procedures must take at least one type parameter.
+
+E.	None of the above.
+
+Answer: Option D
+
+29. 	Which of the following statements is valid about advantages of generics?
+
+A.	Generics shift the burden of type safety to the programmer rather than compiler.
+
+B.	Generics require use of explicit type casting.
+
+C.	Generics provide type safety without the overhead of multiple implementations.
+
+D.	Generics eliminate the possibility of run-time errors.
+
+E.	None of the above.
+
+Answer: Option C
+
+30. The Dictionary<TKey, TValue> is a ------ collection that stores key-value pairs in no particular order.   
+
+     Ans:generic
+
+31. The List is a -------- collection
+
+     Ans: generic
+32. The --------- method is used to add a collection to a List.
+
+    Ans: AddRange
+
+33. The ---------- of List class inserts an object at a given position.
+
+     Ans: Insert method
+
+34. The ---------- removes the first occurrence of the given item in the List.
+
+     Ans: Remove method
