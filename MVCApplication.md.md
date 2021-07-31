@@ -4,6 +4,8 @@
 
   In this task, you will create a new ASP.NET MVC web project. The web project will be the starting point for your application, and the class library will hold your fluent model.
 
+### **SLIDE-2**
+
 ### Prerequisite:
 
 Command Syntax:
@@ -11,32 +13,39 @@ Command Syntax:
    - Command Usage – dotnet new mvc:
        1. “dotnet new mvc”
        2. “dotnet new mvc –o DemoMVC”
-       3. ![image](https://user-images.githubusercontent.com/29180114/122762585-19e3aa00-d2bb-11eb-9928-d367cd49ed8a.png)
-   - Whole MVC project structure will be created in demo folder as shown in the below image,
-   - To build the MVC project using CLI write the command dotnet build,
+
+![image](https://user-images.githubusercontent.com/29180114/122762585-19e3aa00-d2bb-11eb-9928-d367cd49ed8a.png)
+
+      Whole MVC project structure will be created in DemoMVC folder.
+
+### **SLIDE-2(DOWNWARDS)**
+
+   - To build the MVC project using CLI,  run the command dotnet build,
 
 ![image](https://user-images.githubusercontent.com/29180114/122763247-bd34bf00-d2bb-11eb-89d1-4856a76f0d1c.png)
 
-   - To run the MVC project using CLI write the command 'dotnet run'.
+### **SLIDE-2(DOWNWARDS)**
+
+   - To run the MVC project using CLI , run the command 'dotnet run'.
 
 ![image](https://user-images.githubusercontent.com/29180114/122763381-e3f2f580-d2bb-11eb-83d8-1182a3e19b63.png)
+
+### **SLIDE-2(DOWNWARDS)**
 
    - Application will run on the browser as shown below with default port no: 5001
 
 ![image](https://user-images.githubusercontent.com/29180114/122764041-ab9fe700-d2bc-11eb-8c91-4626e9bb7cc3.png)
 
-### **DOTNET COMMANDS FOR CREATING DEMOMVC**
+### **SLIDE-3**
 
+### **DOTNET COMMANDS FOR CREATING DEMOMVC [WHOLE CODE AND IMAGE TO FOLLOW]**
 
-- CREATING ASP.NET MVC APPLICATION
-   - In this task, you will create a new ASP.NET MVC web project. The web project will be the starting point for your application, and the class library will hold your fluent model.
-- Prerequisite:
-   - Command Syntax:
-   - Command Usage – dotnet new mvc:
-       1. “dotnet new mvc”
-       2. “dotnet new mvc –o DemoMVC”
+   - Image to follow
 
        ![image](https://user-images.githubusercontent.com/29180114/122765921-9b890700-d2be-11eb-9980-97bf2a7df239.png)
+
+### **SLIDE-3(DOWNWARDS)**
+
    - Code to follow
 
                                                  F:\project>dotnet new mvc -o DemoMVC
