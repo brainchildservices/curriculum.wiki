@@ -1,4 +1,6 @@
-## UPDATE
+## Slide 1
+
+# UPDATE
 
 Update is how we change an existing record in the table. We can use this to modify existing records that exist in the database.
 
@@ -6,9 +8,13 @@ Update is how we change an existing record in the table. We can use this to modi
 
 As you can see in the image, there is a button name Edit. which stands for Update.
 
+## Slide 2
+
 if you click on the Edit button it will take you to a page where you can Edit the Existing data. As shown below
 
 ![image](https://user-images.githubusercontent.com/67912894/121185941-31b33b00-c884-11eb-8b71-3a0b43fb3f90.png)
+
+## Slide 3
 
 Once you made the Required changes, Press the save button to Update the information. (A Post Function is Happening Here.)
 
