@@ -50,7 +50,7 @@
 
 # Razor View Engine In ASP.NET MVC - with Example
 
-Razor View engine is a markup syntax which helps us to write HTML and server-side code in web pages using C# or VB.NET. It is server-side markup language however it is not at all a programming language.
+**Razor View engine is a markup syntax which helps us to write HTML and server-side code in web pages using C# or VB.NET**. _It is server-side markup language_ however it is not at all a programming language.
 
 Razor is a templating engine and ASP.NET MVC has implemented a view engine which allows us to use Razor inside of an MVC application to produce HTML. However, Razor does not have any ties with ASP.NET MVC.
 
