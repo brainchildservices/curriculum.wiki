@@ -411,3 +411,67 @@ Answer: Option C
 34. The ---------- removes the first occurrence of the given item in the List.
 
      Ans: Remove method
+
+35. IEnumerable in C# is an -----------that is a parent for all the collection class.
+
+     Ans: interface 
+
+36. The enumerator is an -----------that can return each item in a collection, one by one,in order, as they’re requested. 
+
+    Ans: object 
+
+37. IEnumerable interface is a --------- interface that allows looping over generic or non-generic lists.
+
+    Ans: generic
+
+38. IEnumerable interface Returns an --------------- that iterates through the collection.
+
+    Ans: enumerator
+
+39. IEnumerable has just one method called ------------. 
+
+   Ans: GetEnumerator
+
+40. IEnumerator has two methods, what are they?
+
+    Ans: (MoveNext and Reset) and a property Current
+
+41. SortedList class is a collection of -------- which are sorted according to keys. 
+
+    key-value pairs
+
+42. A SortedList does not allow ------------ keys.
+
+   Ans: duplicate
+
+43. The capacity of a SortedList object is the --------- the SortedList can hold.
+ 
+    Ans: number of elements
+
+44. Stack represents a -------------collection of object. 
+
+    Ans: last-in, first out 
+
+45. Stack accepts null as a valid value and allows ---------- elements.
+
+   Ans: duplicate
+
+46. Queue represents a ------------- collection of object. 
+
+    Ans: first-in, first out
+
+47. Enqueue adds an element to the ------ of the Queue.
+
+   Ans: end
+
+48. Dequeue removes the oldest element from the ------ of the Queue.
+
+   Ans: start
+
+49. The CompareTo method of the IComparable interface returns an ------ value that shows how two elements are related.
+
+      Ans: int 
+
+50. IComparer interface has method --------------
+
+    Ans: Compare
