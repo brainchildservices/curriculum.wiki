@@ -1,8 +1,12 @@
+## **SLIDE-1**
+
 # Strongly Typed Views in MVC
 
 In this article, I am going to discuss `Strongly Typed View` in ASP.NET MVC application with examples. At the end of this article, you will understand What is Strongly Typed View in ASP.NET MVC and when and how to use strongly typed view in MVC Application.
 
 In ASP.NET MVC, we can pass the data from the controller action method to a view in many different ways like ViewBag, ViewData, TempData and strongly typed model object. If we pass the data to a View using ViewBag, TempData or ViewData, then that view becomes a loosely typed view. Here we will discuss how to create a strongly typed view in ASP.NET MVC application.
+
+## **SLIDE-2**
 
 ## Creating Strongly Typed View in MVC
 
@@ -14,6 +18,10 @@ In order to create a strongly typed view in ASP.NET MVC application, we need to 
      Protected internal virtual ViewResult View(string viewName, string masterName, object model);
 
 We are going to use the overloaded version which takes only the model object as input parameter. So modify the Index action method of the Home Controller as shown below to pass the Employee object as a parameter to the View extension method.
+
+## **SLIDE-2(DOWNWARDS)**
+
+[in slidedeck show below code in pretty code]
 
      using FirstMVCDemo.Models;
      using System.Web.Mvc;
@@ -32,6 +40,8 @@ We are going to use the overloaded version which takes only the model object as 
          }
      }
 
+## **SLIDE-3**
+
 ## Changes in Index.cshtml View:
 
 In order to create a strongly typed view in ASP.NET MVC, we need to specify the model type within the view by using the `@model` directive. As here, the Employee class is going to be the model so we need to specify the model directive as shown below.
@@ -43,6 +53,8 @@ The above statement will tell that we are going to use `FirstMVCDemo.Models.Empl
 Then we can access the model properties simply by using `@Model`, here the letter `M` is in uppercase. So, in our example, we can access the Employee object properties such as Name, Gender, City, Salary, etc. by using `@Model.Name`, `@Model.Gender`, `@Model.City`, and `@Model.Salary` respectively.
 
 So Modify the `Index.cshtml` view file as shown below to make the view as strongly typed.
+
+## **SLIDE-3(DOWNWARDS)**
 
      @model FirstMVCDemo.Models.Employee
      <!DOCTYPE html>
@@ -83,6 +95,8 @@ So Modify the `Index.cshtml` view file as shown below to make the view as strong
      </html>
 
 That’s it. Now run the application and navigate to the “/Home/Index” URL and you will see the employee data as expected in the webpage.
+
+## **SLIDE-4**
 
 ## Advantages of using Strongly Typed View in ASP.NET MVC Application: 
 
