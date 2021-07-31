@@ -4,7 +4,7 @@
 
 In this article, I am going to discuss `Strongly Typed View` in ASP.NET MVC application with examples. At the end of this article, you will understand What is Strongly Typed View in ASP.NET MVC and when and how to use strongly typed view in MVC Application.
 
-In ASP.NET MVC, we can pass the data from the controller action method to a view in many different ways like ViewBag, ViewData, TempData and strongly typed model object. If we pass the data to a View using ViewBag, TempData or ViewData, then that view becomes a loosely typed view. Here we will discuss how to create a strongly typed view in ASP.NET MVC application.
+In ASP.NET MVC, we can pass the data from the controller action method to a view in many different ways like **ViewBag**, **ViewData**, **TempData** and **strongly typed model object**. If we pass the data to a View using ViewBag, TempData or ViewData, then that view becomes a loosely typed view. Here we will discuss how to create a strongly typed view in ASP.NET MVC application.
 
 ## **SLIDE-2**
 

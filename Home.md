@@ -336,6 +336,7 @@ We have Following different streams
     * [Enum members](enumsmembers.md)
     * [The System.Enum type](enumssystemenum-type.md#the-)
     * [Enum values and operations](enumsenum-values-and-operations.md#)
+    * [Enums Quiz](Enums_Quiz.md)
 * [Exceptions](exceptions.md)
     * [Causes of exceptions](exceptions.md)
     * [The System.Exception class](exceptionssystemexception-class.md)
@@ -348,6 +349,7 @@ We have Following different streams
     * [Attribute instances](attributes-attribute-instances.md)
     * [Reserved attributes](attributes-reserved-attributes.md)
     * [Attributes for Interoperation](attributes-attributes-for-interoperation.md)
+    * [Attributes Quiz](attributes_quiz.md)
 
 [ASP.NET]
 - [Asp dotnet](aspdotnet-introduction_.md)
