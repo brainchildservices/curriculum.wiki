@@ -1,7 +1,13 @@
-- CREATING ASP.NET MVC APPLICATION(**Using dotnet command line**)
-   - In this task, you will create a new ASP.NET MVC web project. The web project will be the starting point for your application, and the class library will hold your fluent model.
-- Prerequisite:
-   - Command Syntax:
+### **SLIDE-1**
+
+## CREATING ASP.NET MVC APPLICATION(**Using dotnet command line**)
+
+  In this task, you will create a new ASP.NET MVC web project. The web project will be the starting point for your application, and the class library will hold your fluent model.
+
+### Prerequisite:
+
+Command Syntax:
+
    - Command Usage – dotnet new mvc:
        1. “dotnet new mvc”
        2. “dotnet new mvc –o DemoMVC”
