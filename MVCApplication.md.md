@@ -25,9 +25,8 @@ Command Syntax:
 
 ![image](https://user-images.githubusercontent.com/29180114/122764041-ab9fe700-d2bc-11eb-8c91-4626e9bb7cc3.png)
 
-- [DOTNET COMMANDS FOR CREATING DEMOMVC]
+### **DOTNET COMMANDS FOR CREATING DEMOMVC**
 
-{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{
 
 - CREATING ASP.NET MVC APPLICATION
    - In this task, you will create a new ASP.NET MVC web project. The web project will be the starting point for your application, and the class library will hold your fluent model.
@@ -81,5 +80,4 @@ Command Syntax:
                                                  info: Microsoft.Hosting.Lifetime[0]
                                                        Content root path: F:\project\DemoMVC
 
-}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}
 
