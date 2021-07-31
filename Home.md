@@ -336,6 +336,7 @@ We have Following different streams
     * [Enum members](enumsmembers.md)
     * [The System.Enum type](enumssystemenum-type.md#the-)
     * [Enum values and operations](enumsenum-values-and-operations.md#)
+    * [Enums Quiz](Enums_Quiz.md)
 * [Exceptions](exceptions.md)
     * [Causes of exceptions](exceptions.md)
     * [The System.Exception class](exceptionssystemexception-class.md)
