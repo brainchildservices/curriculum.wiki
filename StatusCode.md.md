@@ -1,4 +1,6 @@
-- STATUS CODE 200:
+## Slide 1
+
+## STATUS CODE 200:
    - The HTTP 200 OK success status response code indicates that the request has succeeded. 
    - A 200 response is cacheable by default.
 
@@ -13,8 +15,9 @@
 
      - POST: The resource describing the result of the action is transmitted in the message body
 
+## Slide 2
 
-- STATUS CODE 404:
+## STATUS CODE 404:
    - The 404 Not Found
    - The server has not found anything matching the Request-URI. 
    - No indication is given of whether the condition is temporary or permanent.
