@@ -1,10 +1,14 @@
-WHAT IS THE DIFFERENCE BETWEEN GET AND POST; HOW TO CONTROL GET AND POST:
+## Slide 1
+
+## WHAT IS THE DIFFERENCE BETWEEN GET AND POST; HOW TO CONTROL GET AND POST:
 
 - A Get Request is generally used to get data from the web server. A GET request is generally issued,
 
    - When you click on a hyperlink
    - When Response.Redirect() statement is executed
-   - When you type URL in the address bar and hit enter\
+   - When you type URL in the address bar and hit enter
+
+## Slide 2
 
 - POST Request is generally used to submit data to the server. A POST request is generally issued,
 
@@ -15,6 +19,8 @@ WHAT IS THE DIFFERENCE BETWEEN GET AND POST; HOW TO CONTROL GET AND POST:
      - Handler methods in Razor Pages are also based on naming conventions. 
      - The basic methods work by matching HTTP verbs used for the request to the name of the method, and they are prefixed with "On": OnGet(), OnPost(), OnPut() etc. 
      - They also have asynchronous equivalents: OnPostAsync(), OnGetAsync() etc.
+
+## Slide 3
 
 
 - OnGet is called on a Razor Page to initialize the state for the page.
