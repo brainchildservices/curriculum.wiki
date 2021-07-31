@@ -290,6 +290,7 @@ We have Following different streams
     * [C# Method Overriding Quiz](methodOverridingquiz.md)  
     * [C# Abstraction-Abstract Classes & Methods](Abstraction.md)  
     * [Interfaces](interfaces.md)
+    * [AbstractInterfacesQuiz](abstractinterfaces.md)
     * [Using Objects as Parameters & Return type in C#](ObjectsAsParameters.md)
     * [this keyword](thisKeyword.md)
     * [Indexers](Indexers.md)
