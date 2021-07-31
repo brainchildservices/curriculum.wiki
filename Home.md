@@ -283,6 +283,7 @@ We have Following different streams
     * [C# Method Overloading](methodOverLoading.md)  
     * [C# Method Overloading Quiz](MethodOver.md)
     * [Inheritance](Inheritance.md)
+    * [Inheritance Quiz](InheritanceQuiz.md)
     * [Constructors and Destructors](ConstructorsDestructors.md)
     * [C# Method Overriding](methodOverriding.md)  
     * [C# Abstraction-Abstract Classes & Methods](Abstraction.md)  
