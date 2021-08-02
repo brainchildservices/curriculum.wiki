@@ -1,4 +1,6 @@
-- Layout design:
+## Slide 1
+
+## Layout design:
 
 On the Internet you will discover many web sites with a consistent look and feel:
 * Every page have the same header
@@ -11,11 +13,15 @@ You can also define a consistent layout for all your pages, using a layout templ
 
 Many websites have content that is displayed on every page (like headers and footers).
 
+## Slide 2
+
 With Web Pages you can use the @RenderPage() method to import content from separate files.
 
 Content block (from another file) can be imported anywhere in a web page, and can contain text, markup, and code, just like any regular web page.
 
 Using common headers and footers as an example, this saves you a lot of work. You don't have to write the same content in every page, and when you change the header or footer files, the content is updated in all your pages.
+
+## Slide 3
 
 This is how it looks in code:
 
@@ -70,13 +76,19 @@ This is how it looks in code:
         </body>
         </html>
 
+## Slide 4
+
 In the Below image you can see both the pages have Same Navbar and Footer, the only change is happened to the Contents only.
 
 ![image](https://user-images.githubusercontent.com/67912894/121997096-6284fa00-cdc7-11eb-9dd3-a4b842122dd7.png)
 
+## Slide 5
+
 A layout page contains the structure, but not the content, of a web page. When a web page (content page) is linked to a layout page, it will be displayed according to the layout page (template).
 
 Each content page must start with a Layout directive.
+
+## Slide 6
 
 This is how it looks in code:
 
@@ -94,6 +106,8 @@ This is how it looks in code:
 
 With ASP.NET, files with a name that starts with an underscore cannot be browsed from the web.
 
+## Slide 7
+
 If you want to prevent your content blocks or layout files from being viewed by your users, rename the files to:
 
 _header.cshtml
@@ -105,6 +119,8 @@ _Layout.cshtml
 ## RenderSection
 
 The layout have only contain one RenderBody method, but can have multiple sections. RenderSection method is used to create sections in layout. RenderSection runs code blocks which we define in our content pages.
+
+## Slide 8
 
 Syntax : @RenderSection(“section name”, Boolean value)
 

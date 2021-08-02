@@ -1,4 +1,6 @@
-**C# Operator**
+## Slide 1
+
+## C# Operator
 
 Operators are used to perform operations on variables and values.
 
@@ -12,6 +14,8 @@ https://dotnetfiddle.net/UQEmab
 
 https://dotnetfiddle.net/czEXLi
 
+## Slide 2
+
 **Difference between Increment and Decrement Operator**
 https://dotnetfiddle.net/pzQRjz
 
@@ -24,6 +28,8 @@ https://dotnetfiddle.net/kISXsB
 **Logical Operators**
 https://dotnetfiddle.net/ANhzwJ
 
+## Slide 3
+
 **What is a C# expressions?**
 An expression in C# is a combination of operands (variables, literals, method calls) and operators that can be evaluated to a single value.
    c=a+b;
@@ -34,15 +40,11 @@ An expression in C# is a combination of operands (variables, literals, method ca
 Operators are symbols that are used to perform operations on operands. Operands may be variables and/or constants.
 For example, in 2+3, + is an operator that is used to carry out addition operation, while 2 and 3 are operands.
 
+## Slide 4
+
 **What are Unary operators?**
 the unary operators operates on a single operand.
 C# unary operators
-Operator	Operator Name	         Description
-+	        Unary Plus	        Leaves the sign of operand as it is
--	       Unary Minus	        Inverts the sign of operand
-++	       Increment  	        Increment value by 1
---	       Decrement	                Decrement value by 1
-!	   Logical Negation (Not)	Inverts the value of a boolean 
 
 | Operator	| Operator Name	         | Description                        |
 | --------------| ---------------------- | -----------------------------------|
@@ -51,6 +53,8 @@ Operator	Operator Name	         Description
 | ++            | Increment              | Increment value by 1               |
 | --	        | Decrement	         | Decrement value by 1               |
 | !             | Logical Negation (Not) | Inverts the value of a boolean     |
+
+## Slide 5
 
 **What are Arithmetic operators?**
 Arithmetic operators are used to perform arithmetic operations such as addition, subtraction, multiplication, division, Modulo.
@@ -74,7 +78,7 @@ Symbol:- `OR(||)`, `AND(&&)`
 | False      | True       | True       | False     |  
 | False      | False      | False      | False     |  
 
-
+## Slide 6
 
 | Operand 1 | Operand 2 | OR      | AND      |  
 |:---------:|:---------:|:-------:|:--------:|   
@@ -83,14 +87,18 @@ Symbol:- `OR(||)`, `AND(&&)`
 | False     | True      | True    | False    |  
 | False     | False     | False   | False    |  
 
-                      
+## Slide 7
 
 **What are Conditional logical operators?**
 
 ![](https://i.ibb.co/1LYHJWh/image-7.png)
 
+## Slide 8
+
 **What is the difference between Post and Pre increment operator?**
 ![](https://i.ibb.co/4N9Gh94/image-6.png)
+
+## Slide 9
 
 **What is Boolean expression?**
 A Boolean expression is a C# expression that returns a Boolean value: True or False.  
@@ -100,6 +108,8 @@ int y = 9;
 Console.WriteLine(x > y);
 ```
 
+## Slide 10
+
 **C# - Conditional Operator / Ternary Operator ?:**
 https://www.youtube.com/watch?v=BAf6rB36v8I
 C# includes a decision-making operator ?: which is called the conditional operator or ternary operator. It is the short form of the if else conditions.  
@@ -108,6 +118,7 @@ Syntax:
 `datatype variable= comparison_expression ? true_condtion : false_condtion;`  
 https://dotnetfiddle.net/UkaQIj
 
+## Slide 11
 
 **_Assignment_**:
 * 1 Declare two double variables and assign values to them. Perform Basic Arithmetic Operations on the two numbers.
