@@ -1,9 +1,20 @@
+### **SLIDE-1**
+
+DEPENDENCY INJECTION
+
+Dependency Injection is a design pattern, a technique that helps to inject dependent object of a class without changing the concrete implementation.
+
+### **SLIDE-2**
+
 - first let’s understand what a dependency in programming means.
+
    - When class A uses some functionality of class B, then its said that class A has a dependency of class B.
    - In C#, before we can use methods of other classes, we first need to create the object of that class (i.e. class A needs to create an instance of class B).
    - **So, transferring the task of creating the object to someone else and directly using the dependency is called dependency injection.**
 
 ![image](https://user-images.githubusercontent.com/29180114/123379103-42192480-d5ab-11eb-8a64-4c97d5e33a3d.png)
+
+### **SLIDE-3**
 
 - Why should use dependency injection?
 
@@ -13,16 +24,20 @@
    - You can think of DI as the middleman in our code who does all the work of creating the preferred wheels object and providing it to the Car class.
    - It makes our Car class independent from creating the objects of Wheels, Battery, etc.
 
+### **SLIDE-4**
+
 - There are many ways you can inject dependency to a class. For example:
 
    - Setter Property
    - Method
    - Constructor  
 
-- [Refer this video for self learning](https://www.youtube.com/watch?v=BPGtVpu81ek)
+- [Refer this video for self learning](https://www.youtube.com/watch?v=BPGtVpu81ek)         [In slidedeck link should open in seperate tab]
 
-- REF Link:
+- REF Link:                   [no need to include in slidedeck]
    - https://www.freecodecamp.org/news/a-quick-intro-to-dependency-injection-what-it-is-and-when-to-use-it-7578c84fa88f/
+
+### **SLIDE-5**
 
 # Task
 
