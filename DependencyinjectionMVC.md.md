@@ -1,12 +1,12 @@
 ### **SLIDE-1**
 
-DEPENDENCY INJECTION
+### DEPENDENCY INJECTION
 
 Dependency Injection is a design pattern, a technique that helps to inject dependent object of a class without changing the concrete implementation.
 
 ### **SLIDE-2**
 
-- first let’s understand what a dependency in programming means.
+### First let’s understand what a dependency in programming means.
 
    - When class A uses some functionality of class B, then its said that class A has a dependency of class B.
    - In C#, before we can use methods of other classes, we first need to create the object of that class (i.e. class A needs to create an instance of class B).
@@ -16,7 +16,7 @@ Dependency Injection is a design pattern, a technique that helps to inject depen
 
 ### **SLIDE-3**
 
-- Why should use dependency injection?
+### Why should use dependency injection?
 
    - Let’s say we have a car class which contains various objects such as wheels, engine, etc.
    - Here the car class is responsible for creating all the dependency objects. Now, what if we decide to ditch MRFWheels in the future and want to use Yokohama Wheels?
@@ -26,7 +26,7 @@ Dependency Injection is a design pattern, a technique that helps to inject depen
 
 ### **SLIDE-4**
 
-- There are many ways you can inject dependency to a class. For example:
+### There are many ways you can inject dependency to a class. For example:
 
    - Setter Property
    - Method
