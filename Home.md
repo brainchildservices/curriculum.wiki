@@ -376,6 +376,7 @@ We have Following different streams
     - [aspdotnet Layout](aspdotnet_layout_what_use.md)
     - [Difference between RenderBody and RenderSection?](Render.md)
     - [Task on ASP.NET Layout](aspdotnet_layout_task.md)
+    - [Layout Quiz](layout_quiz.md)
 - [Project Task:](aspdotnet_task.md)
     - Build a simple asp.net core project.
     - build a resume page in asp.net core.
