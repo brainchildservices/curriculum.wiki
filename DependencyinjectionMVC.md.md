@@ -6,11 +6,20 @@
 ![image](https://user-images.githubusercontent.com/29180114/123379103-42192480-d5ab-11eb-8a64-4c97d5e33a3d.png)
 
 - Why should use dependency injection?
+
    - Let’s say we have a car class which contains various objects such as wheels, engine, etc.
    - Here the car class is responsible for creating all the dependency objects. Now, what if we decide to ditch MRFWheels in the future and want to use Yokohama Wheels?
    - We will need to recreate the car object with a new Yokohama dependency. But when using dependency injection (DI), we can change the Wheels at runtime (because dependencies can be injected at runtime rather than at compile time).
    - You can think of DI as the middleman in our code who does all the work of creating the preferred wheels object and providing it to the Car class.
    - It makes our Car class independent from creating the objects of Wheels, Battery, etc.
+
+- There are many ways you can inject dependency to a class. For example:
+
+   - Setter Property
+   - Method
+   - Constructor  
+
+- [Refer this video for self learning](https://www.youtube.com/watch?v=BPGtVpu81ek)
 
 - REF Link:
    - https://www.freecodecamp.org/news/a-quick-intro-to-dependency-injection-what-it-is-and-when-to-use-it-7578c84fa88f/
