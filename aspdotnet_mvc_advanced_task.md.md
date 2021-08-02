@@ -1,3 +1,5 @@
+## Slide 1
+
 - Add an Acion method 'Create' in Home controller. Build a Create page view. Acess your new Create page by https://localhost:5001/home/create.
 
 
@@ -5,6 +7,8 @@
    - add Create,Edit, Details, Delete action methods in StudentsController.
    - add Respective View for each action methods.
    - check every Page working.
+
+## Slide 2
 
 Migration Task [Refer](https://github.com/brainchildservices/curriculum/wiki/DatabaseMVC.md)
    - Find out Connection string and setup the connection string in your Project.
