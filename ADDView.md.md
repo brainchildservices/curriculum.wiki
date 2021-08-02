@@ -48,11 +48,11 @@ With the above changes in place, now run the application and you should get the 
 
 ![image](https://user-images.githubusercontent.com/67912894/122873996-19492300-d350-11eb-884c-476b6d40d825.png)
 
-## Slide 7
+
 
 Ref:- https://dotnettutorials.net/lesson/views-asp-net-core-mvc/
 
-## Slide 8
+## Slide 7
 
 ## Creating a View in VS Code 
 
@@ -60,19 +60,19 @@ Go to the Explorer window in VS Code. Right Click the Views folder and point to 
 
 ![image](https://user-images.githubusercontent.com/67912894/123052213-36e5bd80-d420-11eb-8aa8-b0015cfff194.png)
 
-## Slide 9
+## Slide 8
 
 Right-click the HelloWorld folder and point to New File, followed by clicking the New File.
 
 ![image](https://user-images.githubusercontent.com/67912894/123052326-541a8c00-d420-11eb-9991-8b129f07a6ce.png)
 
-## Slide 10
+## Slide 9
 
 Now, you can type in View name as `Index.cshtml` and press the Enter button.
 
 ![image](https://user-images.githubusercontent.com/67912894/123052383-65fc2f00-d420-11eb-8abc-1604f6c6883f.png)
 
-## Slide 11
+## Slide 10
 
 Copy and paste the below code into _Views/HelloWorld/Index.cshtml_.
 
