@@ -1,4 +1,6 @@
-- What are Action Methods?
+## Slide 1
+
+# What are Action Methods?
    - All the public methods of a controller class are known as Action Methods. 
    - Because they are created for a specific action or operation in the application. 
    - So, a controller class can have many related action methods. 
