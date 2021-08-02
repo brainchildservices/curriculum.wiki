@@ -370,6 +370,7 @@ We have Following different streams
     - [What is server side?](ServerSide.md)
     - [Create Casestudy on selected websites](aspdotnet_casestudy_task.md)
     - [Quiz:Introduction to aspdotnetcore](quiz_aspdotnet.md)
+    - [Asp dotnet core Quiz](Asp_dotnet_core_Quiz.md)
 
 - [View(UI) - Layout:](aspdotnet_layout.md)
     - [aspdotnet Layout](aspdotnet_layout_what_use.md)
