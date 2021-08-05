@@ -383,6 +383,7 @@ We have Following different streams
 - [Lecture Session:](aspdotnet_get_post.md)
     - [Difference between Get & Post.](aspdotnet_get_post.md)
     - [Task on Get & Post](aspdotnet_get_post_task.md)
+    - [Lecture Session Quiz](Lecture_Session_quiz.md)
 - [Session Project:](aspdotnet_project.md)
     - Build a calculator app in asp.net core
     - [how to start with a simple ASP.NET Core  Webapp](aspdotnet_webapp.md) 
