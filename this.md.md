@@ -15,7 +15,6 @@
        features of an array._
 6. ### How are indexers created?
    * _In C#, indexers are created using this keyword._
-7. ### Differentiate between indexers and properties.
-   *  ### Indexers
-      * 
+
+       
    
