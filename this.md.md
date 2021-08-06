@@ -15,6 +15,27 @@
        features of an array._
 6. ### How are indexers created?
    * _In C#, indexers are created using this keyword._
+7. ### Differentiate between indexers and properties.
+         Properties 
+             Properties in C# are named members that use access modifiers to set and retrieve values of fields declared in a secured manner.
+             Properties are used for abstracting and encapsulating access to a field of a class by defining only important actions and hiding their 
+             implementation.
+             Properties are invoked through a described name and can be declared as a static or an instance member.
+         Indexers
+             Indexers in C# are data members that act as an array and allow you to access data within objects to be indexed in the same way.
+             Indexers are always declared as instance members, never as static members. 
+             Indexers are implemented in the same way as properties, except that the declaration of an indexer must have at least one parameter.
+8. ### How are indexers declared?
+    * _Indexers are always declared as instance members, never as static members._
+9. ### Define advantages of indexers.
+      **Advantages of Indexers:** <br>
+       * They are used for overloading an [ ] operator.  <br>
+       * The syntax is simple an easy to user. <br>
+       * It supports overloading for any user defines array in C# <br>
+       * The access specifiers simply the code complexity. 
+10. ### Give a reason why we need a this keyword?
+      * _The only reason it is required in your example is to disambiguate between local variables and parameters and member variables that happened to 
+          have the same identifier name._
 
        
    
