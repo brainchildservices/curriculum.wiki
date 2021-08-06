@@ -421,6 +421,7 @@ We have Following different streams
     - [What is Status Code 200 & 404](StatusCode.md)
     - [How To Link UI](LinkingUI.md)
     - [Routing Basics](RoutingBascis.md)
+    - [Quiz](Quiz.md)
 
 - [Aspdotnet core application work](aspdotnetcore_application_works.md)
    - [what is a process](aspdotnet_process.md)
