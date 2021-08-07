@@ -491,3 +491,4 @@ We have Following different streams
 
 * [Javascript Q&A](javascript_interview_q&a.md)
 * [C# quiz session](csharp_quiz_session.md)
+[SQL](SQL.md)
