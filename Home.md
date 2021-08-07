@@ -494,3 +494,5 @@ We have Following different streams
 * [C# quiz session](csharp_quiz_session.md)
 
 [SQL](SQL.md)
+  
+    * [Aggregate functions-SQL](Aggregate_functions_SQL.md)
