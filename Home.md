@@ -297,6 +297,7 @@ We have Following different streams
     * [Quiz](this.md)
     * [Partial types](partialclasse.md#partial-types)
     * [Constants](Constants.md#constants)
+    * [Partial and Constants Quiz](partialconstants.md)
     * [Events](Events.md#events)
     * [Operators](Operators.md#operators)
     * [Instance constructors](Instanceconstructors.md)
