@@ -456,6 +456,9 @@ We have Following different streams
    - [Add sql commands and test your Database connection.](intern_sql_command_test_database.md)
    - [Make sql commands for CRUD application of Facilitator, Learner, Course and Course contents respectively.](intern_CRUD_sql_command.md)
 
+[SQL](SQL.md)
+ *[SQL Aggregate Function](Aggregate_functions_in_SQL.md)
+
 - [ASP.NET MVC](ASP.NETMVC.md)
    - [What is ASP.net MVC?](MVC.md) 
    - [ASP.NET MVC Architecture](MVCArchitecture.md)
@@ -493,6 +496,3 @@ We have Following different streams
     * [Javascript Q&A](javascript_interview_q&a.md)
     * [C# quiz session](csharp_quiz_session.md)
 
-[SQL](SQL.md)
-
-      *[SQL Aggregate Function](Aggregate_functions_in_SQL.md)
