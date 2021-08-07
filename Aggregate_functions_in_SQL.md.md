@@ -2,6 +2,8 @@
 
 In database management, an aggregate function is a function where the values of multiple rows are grouped together as input on certain criteria to form a single value of more significant meaning.
 
+An aggregate function performs a calculation on a set of values and returns a single value. Except for COUNT(*), aggregate functions ignore null values. Aggregate functions are often used with the GROUP BY clause of the SELECT statement.
+
 ## ## Various Aggregate Functions
 
 1. AVG – calculates the average of a set of values.
