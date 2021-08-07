@@ -454,10 +454,13 @@ We have Following different streams
    - [create model object](intern_model_object_requirement.md)
    - [create database](intern_database_requirement.md)
    - [Add sql commands and test your Database connection.](intern_sql_command_test_database.md)
-   - [Make sql commands for CRUD application of Facilitator, Learner, Course and Course contents respectively.](intern_CRUD_sql_command.md)
+   - [Make SQL commands for CRUD application of Facilitator, Learner, Course and Course contents respectively.](intern_CRUD_sql_command.md)
+
 
 [SQL](SQL.md)
- *[SQL Aggregate Function](Aggregate_functions_in_SQL.md)
+    [SQL Aggregate Function](Aggregate_functions_in_SQL.md)
+    [SQL JOIN](SQL_JOIN.md)
+
 
 - [ASP.NET MVC](ASP.NETMVC.md)
    - [What is ASP.net MVC?](MVC.md) 
