@@ -1,7 +1,7 @@
 1. ### What is a partial class?
    * _C# provides a concept to write source code in separate files and compile it as a single unit. This feature is called partial types._
 2. ### Which keyword is used to implement partial class?
-   * _he partial keyword is used to create partial types._
+   * _The partial keyword is used to create partial types._
 3. ### What is the use of partial methods in C#?
    * _A partial method has its signature defined in one part of a partial type, and its implementation defined in another part of the type. Partial methods 
       enable class designers to provide method hooks, similar to event handlers, that developers may decide to implement or not._
