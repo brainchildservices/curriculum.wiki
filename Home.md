@@ -490,9 +490,8 @@ We have Following different streams
 * [Internship Project Rework Task List](ProjectReworkTaskList.md)  
     * [BookMyshow Project Specification & Task List](BookMyshowTaskList.md)  
 
-* [Javascript Q&A](javascript_interview_q&a.md)
-* [C# quiz session](csharp_quiz_session.md)
+    * [Javascript Q&A](javascript_interview_q&a.md)
+    * [C# quiz session](csharp_quiz_session.md)
 
 [SQL](SQL.md)
-  
-    * [Aggregate functions-SQL](Aggregate_functions_SQL.md)
+      *[SQL Aggregate Function](Aggregate_functions_in_SQL.md)
