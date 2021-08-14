@@ -119,6 +119,30 @@ Tasks:
 
 ***
 ### Day 13
+* Delegates https://github.com/brainchildservices/curriculum/wiki/delegates.md
+* Collections https://github.com/brainchildservices/curriculum/wiki/Collections.md
+* Enums
+* Exceptions  
+
+Tasks: 
+1. Quiz
+//
+
+***
+### Day 14
+* ASP.NET https://github.com/brainchildservices/curriculum/wiki/aspdotnet-introduction_.md
+* ASP.NET Core https://github.com/brainchildservices/curriculum/wiki/ASP.NETcore.md
+* How to start with a simple ASP.NET Core Webapp https://github.com/brainchildservices/curriculum/wiki/aspdotnet_webapp.md
+* what is razor page and how it works with get and post https://github.com/brainchildservices/curriculum/wiki/aspdotnet_razor_page.md
+
+Tasks:
+1. Create a Website in .net that includes Navigation bar along with four pages, Home, Login, Register and Gallery. 
+
+***
+
+
+
+
 
 
 
