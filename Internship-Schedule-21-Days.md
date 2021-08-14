@@ -102,6 +102,28 @@ Tasks:
 * Methods https://github.com/brainchildservices/curriculum/wiki/methods.md
 * Access Modifiers https://github.com/brainchildservices/curriculum/wiki/AccessModifiers.md
 
+Tasks:
+1. Check the end of the each slide for exercise. 
+2. Quiz 
+
+***
+### Day 12
+* Method Overloading https://github.com/brainchildservices/curriculum/wiki/methodOverLoading.md
+* Inheritance https://github.com/brainchildservices/curriculum/wiki/Inheritance.md
+* Constructor and Destructor https://github.com/brainchildservices/curriculum/wiki/ConstructorsDestructors.md
+* Method Overriding https://github.com/brainchildservices/curriculum/wiki/methodOverriding.md
+
+Tasks:
+1. Check the end of the each slide for exercise. 
+2. Quiz 
+
+***
+### Day 13
+
+
+
+
+
 
 
 
