@@ -44,6 +44,35 @@ Tasks:
 1. Create a Website that includes Navigation bar along with four pages, Home, Login, Register and Gallery. 
 
 
+***
+### Day 6
+* C# Introduction - Program Structure, Types and Variables, Statements, Expressions, Operators, Boxing and Unboxing, I/O Commands in C#
+
+Tasks:
+1. https://github.com/brainchildservices/curriculum/wiki/cs_basic_dotnetcommands_compilation_errors.md
+2. https://github.com/brainchildservices/curriculum/wiki/csharp_expressions_task.md
+
+
+***
+### Day 7
+* Conditional Statements in C# - If & Switch
+
+Tasks: 
+
+**IF..ELSE**
+1. Find the largest of two numbers
+2. Write a C# program to check whether a number is negative, positive or zero.
+3. Write a C# program to check whether a number is even or odd.
+4. Write a C# program to find minimum between three numbers.
+
+**Switch**
+1. Write a C# program to print day of week name using switch case.
+2. Write a C# program to create Simple Calculator using switch case.
+
+
+
+
+
 
 
 
