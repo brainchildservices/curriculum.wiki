@@ -55,7 +55,7 @@ Tasks:
 
 ***
 ### Day 7
-* Conditional Statements in C# - If & Switch
+* Conditional Branching Statements in C# - If & Switch
 
 Tasks: 
 
@@ -68,6 +68,23 @@ Tasks:
 **Switch**
 1. Write a C# program to print day of week name using switch case.
 2. Write a C# program to create Simple Calculator using switch case.
+
+***
+### Day 8
+* Conditional Looping Statements in C# - For loop, While loop
+
+Tasks: Do all the tasks in for loop as well as while loop
+1. Write a program in C# to display the first 10 natural numbers.
+2. Write a program in C# to display the 'n' odd numbers.(n will be the input)
+3. Write a program in C# to display the multiplication table of a given integer.
+4. Write a program to find the sum of 'n' numbers.
+5. Write a program in C# to check whether a number is a palindrome or not.
+
+
+
+
+
+
 
 
 
