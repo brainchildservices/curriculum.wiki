@@ -82,6 +82,32 @@ Tasks: Do all the tasks in for loop as well as while loop
 
 ***
 ### Day 9
+* Conditional Looping Statements (cont.) - Do While Loop, Foreach Loop
+
+Tasks: 
+//
+
+***
+### Day 10
+* C# Arrays https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md
+
+Tasks:
+1. https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md Check slide 8,9 and 10.
+
+***
+### Day 11
+* C# Classes and Objects https://github.com/brainchildservices/curriculum/wiki/ClassesAndObjects.md
+* C# OOPs Concepts https://github.com/brainchildservices/curriculum/wiki/classesOOP.md
+* Class Members https://github.com/brainchildservices/curriculum/wiki/ClassMembers.md 
+* Methods https://github.com/brainchildservices/curriculum/wiki/methods.md
+* Access Modifiers https://github.com/brainchildservices/curriculum/wiki/AccessModifiers.md
+
+
+
+
+
+
+
 
 
 
