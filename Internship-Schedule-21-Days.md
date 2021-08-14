@@ -139,6 +139,50 @@ Tasks:
 1. Create a Website in .net that includes Navigation bar along with four pages, Home, Login, Register and Gallery. 
 
 ***
+### Day 15
+* what will your e-learn website look like https://github.com/brainchildservices/curriculum/wiki/intern_e-learn_website.md
+
+Tasks:
+1. Create Layout for each Admin, Facilitator and Learner. https://github.com/brainchildservices/curriculum/wiki/intern_layout_e-learn.md
+
+***
+### Day 16
+* Continuation of Day 15 
+* SQL - Introduction to SQL, Database creation, Table creation, CRUD, etc.
+
+Tasks:
+1. Create model object https://github.com/brainchildservices/curriculum/wiki/intern_model_object_requirement.md
+
+
+***
+### Day 17
+
+Tasks:
+1. Create Database https://github.com/brainchildservices/curriculum/wiki/intern_database_requirement.md
+2. https://github.com/brainchildservices/curriculum/wiki/intern_sql_command_test_database.md
+
+***
+### Day 18 
+Tasks:
+1. Make SQL commands for CRUD application of Facilitator, Learner, Course and Course contents respectively. https://github.com/brainchildservices/curriculum/wiki/intern_CRUD_sql_command.md
+
+***
+### Day 19
+Tasks: 
+1. Continuation of Day 18 task.
+
+***
+### Day 20
+* Review on the website
+
+
+
+
+
+
+
+
+
 
 
 
