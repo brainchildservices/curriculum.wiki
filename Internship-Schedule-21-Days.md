@@ -83,13 +83,16 @@ Tasks: Do all the tasks in for loop as well as while loop
 ***
 ### Day 9
 * Conditional Looping Statements (cont.) - Do While Loop, Foreach Loop
+* C# Arrays https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md
 
 Tasks: 
-//
+1. Write a program in C# to display the first 10 natural numbers using do-while loop
+2. Write a program to find the sum of array elements
+3. Write a program to sort an array
 
 ***
 ### Day 10
-* C# Arrays https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md
+* C# Arrays(Continuation) https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md
 
 Tasks:
 1. https://github.com/brainchildservices/curriculum/wiki/CSharpArray.md Check slide 8,9 and 10.
